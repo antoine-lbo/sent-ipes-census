@@ -1,0 +1,17 @@
+{
+  "company_name": "Advanced Communications, L.L.C",
+  "company_id": "advanced-communications",
+  "primary_docket": "21-132",
+  "all_dockets": [
+    "21-132",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-08-09)",
+  "law_firms": [],
+  "attorneys": [
+    "Ron Shelton"
+  ],
+  "filing_count": 6
+}

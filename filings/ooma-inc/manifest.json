@@ -1,0 +1,20 @@
+{
+  "company_name": "Ooma, Inc",
+  "company_id": "ooma",
+  "primary_docket": "20-130",
+  "all_dockets": [
+    "20-130",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-06-19)",
+  "law_firms": [
+    "Lance J.M. Steinhart, PC"
+  ],
+  "attorneys": [
+    "Sharon Warren, Inteserra Consulting Group, Inc.",
+    "Lance J.M. Steinhart"
+  ],
+  "filing_count": 7
+}

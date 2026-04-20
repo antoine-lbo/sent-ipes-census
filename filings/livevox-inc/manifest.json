@@ -1,0 +1,18 @@
+{
+  "company_name": "LiveVox, Inc",
+  "company_id": "livevox",
+  "primary_docket": "20-350",
+  "all_dockets": [
+    "20-350",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-01-29)",
+  "law_firms": [],
+  "attorneys": [
+    "Sharon Warren, Inteserra Consulting Group, Inc.",
+    "Sharon R. Warren"
+  ],
+  "filing_count": 6
+}

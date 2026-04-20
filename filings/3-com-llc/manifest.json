@@ -1,0 +1,16 @@
+{
+  "company_name": "3 Com, LLC",
+  "company_id": "3-com",
+  "primary_docket": "23-130",
+  "all_dockets": [
+    "23-130"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2023-05-24)",
+  "law_firms": [],
+  "attorneys": [
+    "CLA (CliftonLarsonAllen, LLP); Laura Garfinkel Attorney in Fact",
+    "CLA (CliftonLarsonAllen, LLP.): Laura Garfinkel (Attorney in Fact)"
+  ],
+  "filing_count": 5
+}

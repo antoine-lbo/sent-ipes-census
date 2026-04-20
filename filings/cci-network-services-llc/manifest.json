@@ -1,0 +1,15 @@
+{
+  "company_name": "CCI Network Services, LLC",
+  "company_id": "cci-network-services",
+  "primary_docket": "21-75",
+  "all_dockets": [
+    "21-75",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2021-07-21",
+  "law_firms": [],
+  "attorneys": [],
+  "filing_count": 5
+}

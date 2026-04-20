@@ -1,0 +1,18 @@
+{
+  "company_name": "IPTELX, LLC",
+  "company_id": "iptelx",
+  "primary_docket": "18-58",
+  "all_dockets": [
+    "18-58",
+    "02-6",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2018-03-28)",
+  "law_firms": [],
+  "attorneys": [
+    "Jordan R. Dice"
+  ],
+  "filing_count": 7
+}

@@ -1,0 +1,19 @@
+{
+  "company_name": "3 Billiionaires Corp",
+  "company_id": "3-billiionaires",
+  "primary_docket": "20-129",
+  "all_dockets": [
+    "20-129",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-07-27)",
+  "law_firms": [
+    "N/A"
+  ],
+  "attorneys": [
+    "Harold Barr"
+  ],
+  "filing_count": 6
+}

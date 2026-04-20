@@ -1,0 +1,19 @@
+{
+  "company_name": "IP Networked Services, Inc",
+  "company_id": "ip-networked-services",
+  "primary_docket": "20-297",
+  "all_dockets": [
+    "20-297",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-10-27)",
+  "law_firms": [
+    "Hogan Lovells US LLP"
+  ],
+  "attorneys": [
+    "Mark W. Brennan"
+  ],
+  "filing_count": 5
+}

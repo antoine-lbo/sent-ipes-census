@@ -1,0 +1,22 @@
+{
+  "company_name": "CallShaper, LLC",
+  "company_id": "callshaper",
+  "primary_docket": "21-86",
+  "all_dockets": [
+    "21-86",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Order filed 2025-12-03 (likely grant)",
+  "law_firms": [
+    "Benesch, Friedlander, Coplan & Aronoff LLP"
+  ],
+  "attorneys": [
+    "David M. Krueger",
+    "Suzanne M. Alton de Eraso",
+    "David M.Krueger",
+    "Suzanne M. Aton de Erasp"
+  ],
+  "filing_count": 4
+}

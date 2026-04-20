@@ -1,0 +1,17 @@
+{
+  "company_name": "ConnectMe, LLC",
+  "company_id": "connectme",
+  "primary_docket": "21-74",
+  "all_dockets": [
+    "21-74",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-05-03)",
+  "law_firms": [],
+  "attorneys": [
+    "Ron Shelton"
+  ],
+  "filing_count": 8
+}

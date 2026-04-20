@@ -1,0 +1,15 @@
+{
+  "company_name": "ECG, Inc",
+  "company_id": "ecg",
+  "primary_docket": "21-198",
+  "all_dockets": [
+    "21-198",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-06-07)",
+  "law_firms": [],
+  "attorneys": [],
+  "filing_count": 6
+}

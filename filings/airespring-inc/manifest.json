@@ -1,0 +1,16 @@
+{
+  "company_name": "AireSpring, Inc",
+  "company_id": "airespring",
+  "primary_docket": "16-248",
+  "all_dockets": [
+    "16-248",
+    "16-44"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2016-08-23)",
+  "law_firms": [],
+  "attorneys": [
+    "Aelea Christofferson"
+  ],
+  "filing_count": 6
+}

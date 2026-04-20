@@ -1,0 +1,19 @@
+{
+  "company_name": "Skye Telecom, LLC",
+  "company_id": "skye-telecom",
+  "primary_docket": "20-312",
+  "all_dockets": [
+    "20-312",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-10-27)",
+  "law_firms": [
+    "Roth Jackson Gibbons Condlin, PLC"
+  ],
+  "attorneys": [
+    "Joseph P. Bowser"
+  ],
+  "filing_count": 5
+}

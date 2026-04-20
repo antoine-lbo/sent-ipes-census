@@ -1,0 +1,18 @@
+{
+  "company_name": "Local Access, LLC",
+  "company_id": "local-access",
+  "primary_docket": "16-198",
+  "all_dockets": [
+    "16-198",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2017-10-03",
+  "law_firms": [],
+  "attorneys": [
+    "Aelea Christofferson",
+    "Robert Russell"
+  ],
+  "filing_count": 6
+}

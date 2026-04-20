@@ -1,0 +1,18 @@
+{
+  "company_name": "Bare Telecom, LLC",
+  "company_id": "bare-telecom",
+  "primary_docket": "21-454",
+  "all_dockets": [
+    "21-454",
+    "17-70"
+  ],
+  "application_status": "pending",
+  "application_status_signal": "No order or withdrawal filed yet; latest activity 2025-06-10",
+  "law_firms": [
+    "Thomas Lynch & Associates, PC"
+  ],
+  "attorneys": [
+    "Thomas Lynch"
+  ],
+  "filing_count": 2
+}

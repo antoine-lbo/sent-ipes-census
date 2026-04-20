@@ -1,0 +1,19 @@
+{
+  "company_name": "MultiTel, LLC",
+  "company_id": "multitel",
+  "primary_docket": "20-335",
+  "all_dockets": [
+    "20-335",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-11-05)",
+  "law_firms": [
+    "Marashlian & Donahue, PLLC"
+  ],
+  "attorneys": [
+    "Robert H Jackson"
+  ],
+  "filing_count": 5
+}

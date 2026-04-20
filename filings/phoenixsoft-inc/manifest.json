@@ -1,0 +1,21 @@
+{
+  "company_name": "PhoenixSoft, Inc",
+  "company_id": "phoenixsoft",
+  "primary_docket": "21-80",
+  "all_dockets": [
+    "21-80",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2021-10-26",
+  "law_firms": [
+    "Marashlian& Donahue, PLLC",
+    "Marashlian & Donahue, PLLC"
+  ],
+  "attorneys": [
+    "Ronald E. Quirk",
+    "Ronald E. Quirk, Esq."
+  ],
+  "filing_count": 5
+}

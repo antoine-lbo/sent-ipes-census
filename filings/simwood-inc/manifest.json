@@ -1,0 +1,20 @@
+{
+  "company_name": "Simwood Inc",
+  "company_id": "simwood",
+  "primary_docket": "19-96",
+  "all_dockets": [
+    "19-96",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2021-08-24",
+  "law_firms": [
+    "FosterDanowsky"
+  ],
+  "attorneys": [
+    "Jason Danowsky",
+    "Megan K. Fluckiger"
+  ],
+  "filing_count": 10
+}

@@ -1,0 +1,16 @@
+{
+  "company_name": "ConnectTo Communications, Inc",
+  "company_id": "connectto-communications",
+  "primary_docket": "25-112",
+  "all_dockets": [
+    "25-112",
+    "24-217"
+  ],
+  "application_status": "pending",
+  "application_status_signal": "No order or withdrawal filed yet; latest activity 2025-09-25",
+  "law_firms": [],
+  "attorneys": [
+    "Aram Ter-Martirosyan"
+  ],
+  "filing_count": 7
+}

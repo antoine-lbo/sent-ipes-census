@@ -1,0 +1,15 @@
+{
+  "company_name": "PIRATEL, LLC",
+  "company_id": "piratel",
+  "primary_docket": "20-23",
+  "all_dockets": [
+    "20-23"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-05-26)",
+  "law_firms": [],
+  "attorneys": [
+    "Karl Douthit"
+  ],
+  "filing_count": 7
+}

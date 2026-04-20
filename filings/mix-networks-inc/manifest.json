@@ -1,0 +1,19 @@
+{
+  "company_name": "Mix Networks, Inc",
+  "company_id": "mix-networks",
+  "primary_docket": "16-108",
+  "all_dockets": [
+    "16-108",
+    "16-315",
+    "16-44"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2016-05-05)",
+  "law_firms": [
+    "ATL Communications"
+  ],
+  "attorneys": [
+    "Aelea Christofferson"
+  ],
+  "filing_count": 12
+}

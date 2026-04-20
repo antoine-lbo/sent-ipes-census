@@ -1,0 +1,16 @@
+{
+  "company_name": "CallTower, Inc",
+  "company_id": "calltower",
+  "primary_docket": "24-627",
+  "all_dockets": [
+    "24-627",
+    "24-217"
+  ],
+  "application_status": "pending",
+  "application_status_signal": "No order or withdrawal filed yet; latest activity 2025-09-25",
+  "law_firms": [],
+  "attorneys": [
+    "Laura Garfinkel"
+  ],
+  "filing_count": 2
+}

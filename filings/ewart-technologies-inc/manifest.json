@@ -1,0 +1,17 @@
+{
+  "company_name": "Ewart Technologies, Inc",
+  "company_id": "ewart-technologies",
+  "primary_docket": "20-314",
+  "all_dockets": [
+    "20-314",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-05-26)",
+  "law_firms": [],
+  "attorneys": [
+    "Mary Lou Carey, BackUP Telecom Consulting"
+  ],
+  "filing_count": 8
+}

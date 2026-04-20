@@ -1,0 +1,16 @@
+{
+  "company_name": "TELENGY, LLC",
+  "company_id": "telengy",
+  "primary_docket": "16-297",
+  "all_dockets": [
+    "16-297",
+    "16-44"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2017-03-20)",
+  "law_firms": [],
+  "attorneys": [
+    "Gregory Borodiansky"
+  ],
+  "filing_count": 7
+}

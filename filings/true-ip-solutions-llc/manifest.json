@@ -1,0 +1,16 @@
+{
+  "company_name": "True IP Solutions, LLC",
+  "company_id": "true-ip-solutions",
+  "primary_docket": "21-105",
+  "all_dockets": [
+    "21-105"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2024-04-30",
+  "law_firms": [],
+  "attorneys": [
+    "Ron Shelton",
+    "Thomas M Steed"
+  ],
+  "filing_count": 2
+}

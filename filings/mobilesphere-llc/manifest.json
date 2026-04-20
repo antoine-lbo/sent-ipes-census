@@ -1,0 +1,20 @@
+{
+  "company_name": "MobileSphere, LLC",
+  "company_id": "mobilesphere",
+  "primary_docket": "20-262",
+  "all_dockets": [
+    "20-262",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2022-11-03)",
+  "law_firms": [
+    "Law Office of Kristopher E. Twomey, PC"
+  ],
+  "attorneys": [
+    "Kristopher Twomey",
+    "Kristopher E. Twomey"
+  ],
+  "filing_count": 9
+}

@@ -1,0 +1,19 @@
+{
+  "company_name": "Five9, Inc",
+  "company_id": "five9",
+  "primary_docket": "20-309",
+  "all_dockets": [
+    "20-309",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-03-05)",
+  "law_firms": [
+    "Jones Day"
+  ],
+  "attorneys": [
+    "Bruce A. Olcott"
+  ],
+  "filing_count": 7
+}

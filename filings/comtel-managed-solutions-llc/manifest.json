@@ -1,0 +1,19 @@
+{
+  "company_name": "Comtel Managed Solutions, LLC",
+  "company_id": "comtel-managed-solutions",
+  "primary_docket": "20-336",
+  "all_dockets": [
+    "20-336",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-11-19)",
+  "law_firms": [
+    "Bronston Legal PC"
+  ],
+  "attorneys": [
+    "Benjamin W. Bronston"
+  ],
+  "filing_count": 5
+}

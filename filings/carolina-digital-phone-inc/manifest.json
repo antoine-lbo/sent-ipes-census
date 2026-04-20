@@ -1,0 +1,17 @@
+{
+  "company_name": "Carolina Digital Phone, Inc",
+  "company_id": "carolina-digital-phone",
+  "primary_docket": "20-315",
+  "all_dockets": [
+    "20-315",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-01-07)",
+  "law_firms": [],
+  "attorneys": [
+    "Nicky Smith"
+  ],
+  "filing_count": 5
+}

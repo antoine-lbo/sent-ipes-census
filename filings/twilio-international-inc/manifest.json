@@ -1,0 +1,20 @@
+{
+  "company_name": "Twilio International Inc",
+  "company_id": "twilio-international",
+  "primary_docket": "19-353",
+  "all_dockets": [
+    "19-353",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2019-12-17)",
+  "law_firms": [
+    "Harris, Wiltshire & Grannis LLP"
+  ],
+  "attorneys": [
+    "Jennifer P. Bagg",
+    "Rebecca Murphy Thompson"
+  ],
+  "filing_count": 6
+}

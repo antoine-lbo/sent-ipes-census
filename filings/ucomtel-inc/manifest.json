@@ -1,0 +1,18 @@
+{
+  "company_name": "UComTel, Inc",
+  "company_id": "ucomtel",
+  "primary_docket": "20-243",
+  "all_dockets": [
+    "20-243",
+    "02-6",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-09-01)",
+  "law_firms": [],
+  "attorneys": [
+    "Laura Garfinkel: Global Strategic Accountants, LLC (GSA)"
+  ],
+  "filing_count": 6
+}

@@ -1,0 +1,19 @@
+{
+  "company_name": "Midco Voice, LLC",
+  "company_id": "midco-voice",
+  "primary_docket": "20-390",
+  "all_dockets": [
+    "20-390",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-05-03)",
+  "law_firms": [
+    "Cooley LLP"
+  ],
+  "attorneys": [
+    "J.G. Harrington"
+  ],
+  "filing_count": 6
+}

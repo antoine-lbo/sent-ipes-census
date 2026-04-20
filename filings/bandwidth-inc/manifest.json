@@ -1,0 +1,18 @@
+{
+  "company_name": "Bandwidth Inc",
+  "company_id": "bandwidth",
+  "primary_docket": "24-127",
+  "all_dockets": [
+    "24-127"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2024-07-01)",
+  "law_firms": [
+    "Morgan, Lewis & Bockius LLP"
+  ],
+  "attorneys": [
+    "Tamar E. Finn",
+    "Thomas J. Garrity, III"
+  ],
+  "filing_count": 3
+}

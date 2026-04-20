@@ -1,0 +1,19 @@
+{
+  "company_name": "IPitomy Communications, LLC",
+  "company_id": "ipitomy-communications",
+  "primary_docket": "21-85",
+  "all_dockets": [
+    "21-85",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2021-06-14",
+  "law_firms": [
+    "Marashlian & Donahue, PLLC"
+  ],
+  "attorneys": [
+    "Robert H Jackson"
+  ],
+  "filing_count": 4
+}

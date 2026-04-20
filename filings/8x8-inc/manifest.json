@@ -1,0 +1,21 @@
+{
+  "company_name": "8x8, Inc",
+  "company_id": "8x8",
+  "primary_docket": "20-19",
+  "all_dockets": [
+    "20-19",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-04-23)",
+  "law_firms": [
+    "Harris, Wiltshire & Grannis LLP",
+    "Harris Wiltshire & Grannis LLP",
+    "Harris, Wiltshire & Grannis, LLP"
+  ],
+  "attorneys": [
+    "Brita D. Strandberg"
+  ],
+  "filing_count": 11
+}

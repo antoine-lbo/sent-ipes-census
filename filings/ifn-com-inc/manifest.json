@@ -1,0 +1,19 @@
+{
+  "company_name": "IFN.COM, Inc",
+  "company_id": "ifncom",
+  "primary_docket": "21-64",
+  "all_dockets": [
+    "21-64",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-03-19)",
+  "law_firms": [
+    "Marashlian & Donahue, PLLC"
+  ],
+  "attorneys": [
+    "Robert H Jackson"
+  ],
+  "filing_count": 6
+}

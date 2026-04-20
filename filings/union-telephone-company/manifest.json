@@ -1,0 +1,17 @@
+{
+  "company_name": "Union Telephone Company",
+  "company_id": "union-telephone",
+  "primary_docket": "23-310",
+  "all_dockets": [
+    "23-310"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2024-04-03)",
+  "law_firms": [
+    "Lukas, LaFuria, Lantor & Sachs, LLP"
+  ],
+  "attorneys": [
+    "Todd Slamowitz"
+  ],
+  "filing_count": 4
+}

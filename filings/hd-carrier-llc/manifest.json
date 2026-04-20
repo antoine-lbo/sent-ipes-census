@@ -1,0 +1,18 @@
+{
+  "company_name": "HD CARRIER, LLC",
+  "company_id": "hd-carrier",
+  "primary_docket": "17-241",
+  "all_dockets": [
+    "17-241",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2018-03-13)",
+  "law_firms": [],
+  "attorneys": [
+    "Carey Roesel, Consultant to HD Carrier, LLC",
+    "Carey Roesel, Inteserra Consulting Group"
+  ],
+  "filing_count": 6
+}

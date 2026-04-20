@@ -1,0 +1,16 @@
+{
+  "company_name": "Cornfield Voice LLC",
+  "company_id": "cornfield-voice",
+  "primary_docket": "25-155",
+  "all_dockets": [
+    "25-155",
+    "25-12"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2025-06-10)",
+  "law_firms": [],
+  "attorneys": [
+    "Justin Newman"
+  ],
+  "filing_count": 4
+}

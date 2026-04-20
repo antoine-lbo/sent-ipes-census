@@ -1,0 +1,22 @@
+{
+  "company_name": "TRUSTID, Inc",
+  "company_id": "trustid",
+  "primary_docket": "20-132",
+  "all_dockets": [
+    "20-132",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-03-02)",
+  "law_firms": [
+    "FosterDanowsky",
+    "Department of Justice"
+  ],
+  "attorneys": [
+    "Jason Danowsky",
+    "Christopher Clements",
+    "Kathy Smith"
+  ],
+  "filing_count": 8
+}

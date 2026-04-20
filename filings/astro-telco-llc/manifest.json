@@ -1,0 +1,16 @@
+{
+  "company_name": "Astro Telco, LLC",
+  "company_id": "astro-telco",
+  "primary_docket": "20-248",
+  "all_dockets": [
+    "20-248",
+    "02-6",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-09-28)",
+  "law_firms": [],
+  "attorneys": [],
+  "filing_count": 8
+}

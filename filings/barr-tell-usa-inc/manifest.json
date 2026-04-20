@@ -1,0 +1,20 @@
+{
+  "company_name": "BARR TELL USA, INC",
+  "company_id": "barr-tell-usa",
+  "primary_docket": "16-252",
+  "all_dockets": [
+    "22-444",
+    "16-252"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2020-04-15",
+  "law_firms": [
+    "\\",
+    "N/A"
+  ],
+  "attorneys": [
+    "HAROLD BARR",
+    "Harold Barr"
+  ],
+  "filing_count": 9
+}

@@ -1,0 +1,17 @@
+{
+  "company_name": "Intrado IP Communications, Inc",
+  "company_id": "intrado-ip-communications",
+  "primary_docket": "21-179",
+  "all_dockets": [
+    "21-179",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2022-10-20",
+  "law_firms": [],
+  "attorneys": [
+    "Sharon Thomas"
+  ],
+  "filing_count": 7
+}

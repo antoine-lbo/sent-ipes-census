@@ -1,0 +1,19 @@
+{
+  "company_name": "MASH Telecom Inc",
+  "company_id": "mash-telecom",
+  "primary_docket": "21-65",
+  "all_dockets": [
+    "21-65"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2022-12-02)",
+  "law_firms": [
+    "U.S. Department of Justice",
+    "US Department of Justice"
+  ],
+  "attorneys": [
+    "Carey Roesel, Inteserra Consulting Group, Inc.",
+    "Christopher R Clements"
+  ],
+  "filing_count": 6
+}

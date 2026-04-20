@@ -1,0 +1,21 @@
+{
+  "company_name": "OPENSIP.COM, LLC",
+  "company_id": "opensipcom",
+  "primary_docket": "17-89",
+  "all_dockets": [
+    "17-89",
+    "16-44",
+    "17-19",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2017-08-11)",
+  "law_firms": [],
+  "attorneys": [
+    "Anees Elbruki",
+    "Anees Elbruski",
+    "Lesa J. Yeatts, Town Attorney, Town of Herndon, Virginia"
+  ],
+  "filing_count": 13
+}

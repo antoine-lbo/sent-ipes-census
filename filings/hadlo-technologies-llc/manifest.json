@@ -1,0 +1,19 @@
+{
+  "company_name": "HADLO TECHNOLOGIES, LLC",
+  "company_id": "hadlo-technologies",
+  "primary_docket": "18-293",
+  "all_dockets": [
+    "18-293",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2018-11-27)",
+  "law_firms": [
+    "FosterLaw"
+  ],
+  "attorneys": [
+    "Jason Danowsky"
+  ],
+  "filing_count": 5
+}

@@ -1,0 +1,17 @@
+{
+  "company_name": "ActionVox, Inc",
+  "company_id": "actionvox",
+  "primary_docket": "25-203",
+  "all_dockets": [
+    "25-203"
+  ],
+  "application_status": "pending",
+  "application_status_signal": "No order or withdrawal filed yet; latest activity 2026-03-26",
+  "law_firms": [
+    "Potomac Law Group, PLLC"
+  ],
+  "attorneys": [
+    "Katherine Barker Marshall"
+  ],
+  "filing_count": 5
+}

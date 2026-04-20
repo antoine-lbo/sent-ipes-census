@@ -1,0 +1,15 @@
+{
+  "company_name": "TNS Transline, LLC",
+  "company_id": "tns-transline",
+  "primary_docket": "24-95",
+  "all_dockets": [
+    "24-95"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2024-04-18)",
+  "law_firms": [],
+  "attorneys": [
+    "Ronald J Grob"
+  ],
+  "filing_count": 3
+}

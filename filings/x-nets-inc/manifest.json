@@ -1,0 +1,15 @@
+{
+  "company_name": "X-Nets, Inc",
+  "company_id": "x-nets",
+  "primary_docket": "25-258",
+  "all_dockets": [
+    "25-258"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2025-08-29",
+  "law_firms": [],
+  "attorneys": [
+    "Majdi Abdulqader"
+  ],
+  "filing_count": 6
+}

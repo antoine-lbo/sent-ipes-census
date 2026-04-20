@@ -1,0 +1,23 @@
+{
+  "company_name": "Yodel Technologies, LLC",
+  "company_id": "yodel-technologies",
+  "primary_docket": "21-34",
+  "all_dockets": [
+    "21-34",
+    "10-90",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2021-06-02",
+  "law_firms": [
+    "Dingwall Law Group PLLC"
+  ],
+  "attorneys": [
+    "Craig Dingwall, Esq.",
+    "Craig D. Dingwall, Esq.",
+    "Lindsay Brown",
+    "Jessica Rosenworcel"
+  ],
+  "filing_count": 6
+}

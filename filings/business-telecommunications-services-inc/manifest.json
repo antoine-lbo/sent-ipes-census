@@ -1,0 +1,20 @@
+{
+  "company_name": "Business Telecommunications Services, Inc",
+  "company_id": "business-telecommunications-services",
+  "primary_docket": "20-166",
+  "all_dockets": [
+    "20-166",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-10-16)",
+  "law_firms": [
+    "Kelley Drye & Warren LLP",
+    "Kelley Drye & Warren LLC"
+  ],
+  "attorneys": [
+    "Steven A. Augustino"
+  ],
+  "filing_count": 7
+}

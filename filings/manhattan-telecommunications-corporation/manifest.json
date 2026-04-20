@@ -1,0 +1,17 @@
+{
+  "company_name": "Manhattan Telecommunications Corporation",
+  "company_id": "manhattan-telecommunications",
+  "primary_docket": "16-134",
+  "all_dockets": [
+    "16-134",
+    "16-44",
+    "17-108"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2016-06-17)",
+  "law_firms": [],
+  "attorneys": [
+    "Paola Bulloch"
+  ],
+  "filing_count": 8
+}

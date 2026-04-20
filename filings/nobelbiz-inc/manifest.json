@@ -1,0 +1,28 @@
+{
+  "company_name": "NobelBiz, Inc",
+  "company_id": "nobelbiz",
+  "primary_docket": "20-385",
+  "all_dockets": [
+    "20-385",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2021-08-31",
+  "law_firms": [
+    "Kelley Drye & Warren LLP",
+    "Department of Justice",
+    "U.S. Department of Justice",
+    "Kelley Drye & Warren, LLP",
+    "U.S. Departmentof Justice"
+  ],
+  "attorneys": [
+    "Colleen Guffey, Vice President",
+    "Steve Augustino and Winafred Brantl",
+    "Christopher Clements",
+    "Christopher R Clements",
+    "Steven A. Augustino",
+    "Christopher R. CLements"
+  ],
+  "filing_count": 9
+}

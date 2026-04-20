@@ -1,0 +1,19 @@
+{
+  "company_name": "Phone.com, Inc",
+  "company_id": "phonecom",
+  "primary_docket": "21-33",
+  "all_dockets": [
+    "21-33",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-03-19)",
+  "law_firms": [
+    "Potomac Law Group, PLLC"
+  ],
+  "attorneys": [
+    "Katherine Barker Marshall"
+  ],
+  "filing_count": 6
+}

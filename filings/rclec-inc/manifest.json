@@ -1,0 +1,20 @@
+{
+  "company_name": "RCLEC, INC",
+  "company_id": "rclec",
+  "primary_docket": "17-271",
+  "all_dockets": [
+    "17-271",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2017-12-12)",
+  "law_firms": [
+    "Harris, Wiltshire & Grannis LLP"
+  ],
+  "attorneys": [
+    "Traci D. Biswese",
+    "Kristine Laudadio Devine"
+  ],
+  "filing_count": 6
+}

@@ -1,0 +1,17 @@
+{
+  "company_name": "Telebroad, LLC",
+  "company_id": "telebroad",
+  "primary_docket": "20-175",
+  "all_dockets": [
+    "20-175",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Order filed 2025-12-03 (likely grant)",
+  "law_firms": [],
+  "attorneys": [
+    "Harold Barr"
+  ],
+  "filing_count": 4
+}

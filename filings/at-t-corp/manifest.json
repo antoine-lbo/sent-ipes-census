@@ -1,0 +1,17 @@
+{
+  "company_name": "AT&T Corp",
+  "company_id": "at-t",
+  "primary_docket": "16-135",
+  "all_dockets": [
+    "16-135",
+    "16-44",
+    "PRM11ET"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2016-05-12)",
+  "law_firms": [],
+  "attorneys": [
+    "Robert Vitanza"
+  ],
+  "filing_count": 19
+}

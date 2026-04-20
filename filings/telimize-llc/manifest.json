@@ -1,0 +1,18 @@
+{
+  "company_name": "Telimize, LLC",
+  "company_id": "telimize",
+  "primary_docket": "24-656",
+  "all_dockets": [
+    "24-656",
+    "24-135"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2025-03-25)",
+  "law_firms": [
+    "Lerman Senter PLLC"
+  ],
+  "attorneys": [
+    "Jeffrey Carlisle"
+  ],
+  "filing_count": 5
+}

@@ -1,0 +1,19 @@
+{
+  "company_name": "Convoso, Inc",
+  "company_id": "convoso",
+  "primary_docket": "20-400",
+  "all_dockets": [
+    "20-400",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2021-05-22",
+  "law_firms": [
+    "Marashlian & Donahue, PLLC"
+  ],
+  "attorneys": [
+    "Robert H Jackson"
+  ],
+  "filing_count": 4
+}

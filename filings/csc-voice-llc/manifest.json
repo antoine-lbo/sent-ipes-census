@@ -1,0 +1,20 @@
+{
+  "company_name": "CSC Voice, LLC",
+  "company_id": "csc-voice",
+  "primary_docket": "22-330",
+  "all_dockets": [
+    "22-330"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2023-03-15)",
+  "law_firms": [
+    "Jenner & Block LLP"
+  ],
+  "attorneys": [
+    "Luke Platzer",
+    "Cristina Chou",
+    "Jacqui Clary",
+    "Jacqueline Clary"
+  ],
+  "filing_count": 7
+}

@@ -1,0 +1,20 @@
+{
+  "company_name": "TERRA NOVA TELECOM, INC",
+  "company_id": "terra-nova-telecom",
+  "primary_docket": "18-124",
+  "all_dockets": [
+    "18-124",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2018-06-06)",
+  "law_firms": [
+    "Marashlian & Donahue, PLLC"
+  ],
+  "attorneys": [
+    "Mike Ray",
+    "Robert H Jackson"
+  ],
+  "filing_count": 6
+}

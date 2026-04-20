@@ -1,0 +1,19 @@
+{
+  "company_name": "XCast Labs, Inc",
+  "company_id": "xcast-labs",
+  "primary_docket": "21-187",
+  "all_dockets": [
+    "21-187",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2021-11-02",
+  "law_firms": [
+    "Lance J.M. Steinhart, PC"
+  ],
+  "attorneys": [
+    "Lance J.M. Steinhart"
+  ],
+  "filing_count": 4
+}

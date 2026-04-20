@@ -1,0 +1,18 @@
+{
+  "company_name": "AM Communication Labs Inc",
+  "company_id": "am-communication-labs",
+  "primary_docket": "24-628",
+  "all_dockets": [
+    "24-628",
+    "24-135"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2025-03-25)",
+  "law_firms": [
+    "Roth Jackson"
+  ],
+  "attorneys": [
+    "Joseph P. Bowser"
+  ],
+  "filing_count": 5
+}

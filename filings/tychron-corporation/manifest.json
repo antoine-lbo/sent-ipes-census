@@ -1,0 +1,17 @@
+{
+  "company_name": "Tychron Corporation",
+  "company_id": "tychron",
+  "primary_docket": "20-393",
+  "all_dockets": [
+    "20-393",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-01-29)",
+  "law_firms": [],
+  "attorneys": [
+    "Sharon R. Warren"
+  ],
+  "filing_count": 5
+}

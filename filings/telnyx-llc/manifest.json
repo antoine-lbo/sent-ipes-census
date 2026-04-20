@@ -1,0 +1,21 @@
+{
+  "company_name": "TELNYX, LLC",
+  "company_id": "telnyx",
+  "primary_docket": "16-172",
+  "all_dockets": [
+    "16-172",
+    "16-44",
+    "RM-11612"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2016-06-17)",
+  "law_firms": [
+    "Law Office of Mark C. Del Bianco"
+  ],
+  "attorneys": [
+    "Mark Del Bianco",
+    "Mark C. Del Bianco",
+    "Mary Lou Carey"
+  ],
+  "filing_count": 14
+}

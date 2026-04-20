@@ -1,0 +1,17 @@
+{
+  "company_name": "TNC Communications, Inc",
+  "company_id": "tnc-communications",
+  "primary_docket": "20-231",
+  "all_dockets": [
+    "20-231",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-07-22)",
+  "law_firms": [],
+  "attorneys": [
+    "Addam Holdorf"
+  ],
+  "filing_count": 7
+}

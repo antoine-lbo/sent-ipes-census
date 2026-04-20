@@ -1,0 +1,15 @@
+{
+  "company_name": "ULEC, LLC",
+  "company_id": "ulec",
+  "primary_docket": "25-226",
+  "all_dockets": [
+    "25-226"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2026-02-26)",
+  "law_firms": [],
+  "attorneys": [
+    "Ron Grob"
+  ],
+  "filing_count": 5
+}

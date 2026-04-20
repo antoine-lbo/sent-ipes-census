@@ -1,0 +1,19 @@
+{
+  "company_name": "Telcentris, Inc",
+  "company_id": "telcentris",
+  "primary_docket": "20-157",
+  "all_dockets": [
+    "20-157",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-02-19)",
+  "law_firms": [
+    "Law Office of Kristopher E. Twomey, PC"
+  ],
+  "attorneys": [
+    "Kristopher E. Twomey"
+  ],
+  "filing_count": 5
+}

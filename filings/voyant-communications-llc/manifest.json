@@ -1,0 +1,19 @@
+{
+  "company_name": "Voyant Communications, LLC",
+  "company_id": "voyant-communications",
+  "primary_docket": "20-156",
+  "all_dockets": [
+    "20-156",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-06-18)",
+  "law_firms": [
+    "Covington & Burling LLP"
+  ],
+  "attorneys": [
+    "Thomas Parisi"
+  ],
+  "filing_count": 5
+}

@@ -1,0 +1,17 @@
+{
+  "company_name": "EON Telecom, Inc",
+  "company_id": "eon-telecom",
+  "primary_docket": "21-199",
+  "all_dockets": [
+    "21-199",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2021-06-25)",
+  "law_firms": [],
+  "attorneys": [
+    "Ronald J Grob"
+  ],
+  "filing_count": 5
+}

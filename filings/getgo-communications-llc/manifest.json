@@ -1,0 +1,19 @@
+{
+  "company_name": "GETGO COMMUNICATIONS, LLC",
+  "company_id": "getgo-communications",
+  "primary_docket": "17-291",
+  "all_dockets": [
+    "17-291",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2019-09-04",
+  "law_firms": [
+    "Harris, Wiltshire & Grannis LLP"
+  ],
+  "attorneys": [
+    "Brita D. Strandberg"
+  ],
+  "filing_count": 4
+}

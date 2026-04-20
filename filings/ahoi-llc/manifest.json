@@ -1,0 +1,17 @@
+{
+  "company_name": "Ahoi LLC",
+  "company_id": "ahoi",
+  "primary_docket": "25-12",
+  "all_dockets": [
+    "25-12"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2025-06-10)",
+  "law_firms": [
+    "FosterDanowsky"
+  ],
+  "attorneys": [
+    "Jason Danowsky"
+  ],
+  "filing_count": 8
+}

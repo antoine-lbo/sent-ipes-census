@@ -1,0 +1,23 @@
+{
+  "company_name": "Mitel Cloud Solutions, Inc",
+  "company_id": "mitel-cloud-solutions",
+  "primary_docket": "20-149",
+  "all_dockets": [
+    "20-149",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2021-04-14",
+  "law_firms": [
+    "Marashlian & Donahue, PLLC",
+    "Marashlian & Donahue PLLC"
+  ],
+  "attorneys": [
+    "Jaqueline Neff",
+    "Robert H Jackson",
+    "Robert H. Jackson",
+    "Megan K. Fluckiger"
+  ],
+  "filing_count": 16
+}

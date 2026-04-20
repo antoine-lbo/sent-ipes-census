@@ -1,0 +1,16 @@
+{
+  "company_name": "DIALOGA GROUP, LLC",
+  "company_id": "dialoga-group",
+  "primary_docket": "16-280",
+  "all_dockets": [
+    "16-280",
+    "16-44"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2023-09-19)",
+  "law_firms": [],
+  "attorneys": [
+    "David Soto De Santiago"
+  ],
+  "filing_count": 10
+}

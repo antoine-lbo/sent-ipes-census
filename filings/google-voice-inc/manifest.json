@@ -1,0 +1,17 @@
+{
+  "company_name": "Google Voice Inc",
+  "company_id": "google-voice",
+  "primary_docket": "20-72",
+  "all_dockets": [
+    "20-72",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2021-07-20",
+  "law_firms": [],
+  "attorneys": [
+    "Darah Franklin"
+  ],
+  "filing_count": 4
+}

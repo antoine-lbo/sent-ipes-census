@@ -1,0 +1,17 @@
+{
+  "company_name": "CallWorks Corporation",
+  "company_id": "callworks",
+  "primary_docket": "19-142",
+  "all_dockets": [
+    "19-142",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2019-07-23)",
+  "law_firms": [],
+  "attorneys": [
+    "Ronald J Grob"
+  ],
+  "filing_count": 6
+}

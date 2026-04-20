@@ -1,0 +1,20 @@
+{
+  "company_name": "WhiteSky Communications, LLC",
+  "company_id": "whitesky-communications",
+  "primary_docket": "20-160",
+  "all_dockets": [
+    "20-160",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-08-21)",
+  "law_firms": [
+    "Akin Gump Strauss Hauer & Feld LLP"
+  ],
+  "attorneys": [
+    "Laura Garfinkel",
+    "Karen L. Milne"
+  ],
+  "filing_count": 7
+}

@@ -1,0 +1,15 @@
+{
+  "company_name": "First Communications, LLC",
+  "company_id": "first-communications",
+  "primary_docket": "22-445",
+  "all_dockets": [
+    "22-445"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2023-05-08)",
+  "law_firms": [],
+  "attorneys": [
+    "Nelson Fernandez"
+  ],
+  "filing_count": 3
+}

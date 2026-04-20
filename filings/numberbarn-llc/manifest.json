@@ -1,0 +1,30 @@
+{
+  "company_name": "NumberBarn, LLC",
+  "company_id": "numberbarn",
+  "primary_docket": "19-99",
+  "all_dockets": [
+    "19-99"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2024-09-24)",
+  "law_firms": [
+    "Marashlian & Donahue, PLLC",
+    "Michigan Attorney General",
+    "Arizona Corporation Commission",
+    "National Consumer Law Center",
+    "Electronic Privacy Information Center"
+  ],
+  "attorneys": [
+    "Allison D. Rule",
+    "James Bradford Ramsay",
+    "Lara Howley Walt",
+    "Anna B. Stirling",
+    "Maureen A. Scott",
+    "Thomas Van Flein",
+    "Mike Dailey",
+    "Margot Saunders",
+    "Chris Frascella",
+    "James bradford ramsay"
+  ],
+  "filing_count": 21
+}

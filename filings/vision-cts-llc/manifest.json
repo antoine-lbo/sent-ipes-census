@@ -1,0 +1,19 @@
+{
+  "company_name": "VISION CTS, LLC",
+  "company_id": "vision-cts",
+  "primary_docket": "17-288",
+  "all_dockets": [
+    "17-288",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2018-03-21)",
+  "law_firms": [
+    "Telecom Professionals, Inc."
+  ],
+  "attorneys": [
+    "Matt W. Dean"
+  ],
+  "filing_count": 8
+}

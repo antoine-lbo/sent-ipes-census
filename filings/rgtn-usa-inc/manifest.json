@@ -1,0 +1,20 @@
+{
+  "company_name": "RGTN USA, Inc",
+  "company_id": "rgtn-usa",
+  "primary_docket": "23-335",
+  "all_dockets": [
+    "23-335"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2023-12-15)",
+  "law_firms": [
+    "US Department of Justice",
+    "Department of Justice"
+  ],
+  "attorneys": [
+    "Christopher Canter",
+    "Leonardus Herps",
+    "Nadia Asancheyev"
+  ],
+  "filing_count": 14
+}

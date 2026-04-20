@@ -1,0 +1,19 @@
+{
+  "company_name": "RadiantIQ LLC",
+  "company_id": "radiantiq",
+  "primary_docket": "20-119",
+  "all_dockets": [
+    "20-119",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2020-06-05)",
+  "law_firms": [
+    "Covington & Burling LLP"
+  ],
+  "attorneys": [
+    "Thomas G. Parisi"
+  ],
+  "filing_count": 6
+}

@@ -1,0 +1,29 @@
+{
+  "company_name": "ORIGIN NETWORKS, LLC DBA INFOSTRUCTURE",
+  "company_id": "origin-networks-llc-dba-infostructure",
+  "primary_docket": "18-12",
+  "all_dockets": [
+    "18-12",
+    "20-205",
+    "02-6",
+    "20-6",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "granted",
+  "application_status_signal": "Public notices issued, presumed granted (last PN 2018-06-06)",
+  "law_firms": [
+    "Miller Isar, Inc. (Consultants)",
+    "Miller Isar, Inc.",
+    "Miller Isar, Inc. (consultants)",
+    "Cinnamon Mueller"
+  ],
+  "attorneys": [
+    "Andrew O. Isar (Consultant)",
+    "Andrew Isar (Consultant)",
+    "Andrew O. Isar",
+    "Andrew Isar (consultant)",
+    "Bruce E. Beard"
+  ],
+  "filing_count": 27
+}

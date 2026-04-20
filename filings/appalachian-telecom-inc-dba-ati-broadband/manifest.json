@@ -1,0 +1,17 @@
+{
+  "company_name": "Appalachian Telecom, Inc., DBA ATI Broadband",
+  "company_id": "appalachian-telecom-inc-dba-ati-broadband",
+  "primary_docket": "21-133",
+  "all_dockets": [
+    "21-133",
+    "21-68",
+    "20-305"
+  ],
+  "application_status": "withdrawn",
+  "application_status_signal": "Withdrawal filed on 2021-11-06",
+  "law_firms": [],
+  "attorneys": [
+    "David Gilbert"
+  ],
+  "filing_count": 4
+}

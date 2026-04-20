@@ -1,0 +1,18 @@
+{
+  "company_name": "Voyce Telecom LLC",
+  "company_id": "voyce-telecom",
+  "primary_docket": "23-200",
+  "all_dockets": [
+    "23-200"
+  ],
+  "application_status": "pending",
+  "application_status_signal": "No order or withdrawal filed yet; latest activity 2023-05-31",
+  "law_firms": [
+    "Roth Jackson Gibbons Condlin, PLC"
+  ],
+  "attorneys": [
+    "Joseph P. Bowser",
+    "Mitchell N. Roth"
+  ],
+  "filing_count": 1
+}
