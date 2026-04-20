@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 25-258 shows active filings as recently as 2026-03-16 (supplement filed), indicating ongoing regulatory engagement for Interconnected VoIP numbering authorization despite an August 2025 withdrawal of an earlier application version.",
+  "industry_segment": "CPaaS",
+  "product_summary": "X-Nets, Inc. is pursuing FCC Interconnected VoIP numbering authorization under Section 52.15(g)(3), indicating it provides or intends to provide VoIP-based communications services with direct number access. The company appears to be an early-stage VoIP/CPaaS provider seeking the regulatory credentials to obtain telephone numbers directly from the NANP.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25258",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=25-258"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "NobelBiz website (nobelbiz.com) is active as of 2025, showcasing cloud contact center software and telecom carrier services. The company is known in the CCaaS/CPaaS space with ongoing product marketing and industry presence through 2024-2025.",
+  "industry_segment": "CCaaS",
+  "product_summary": "NobelBiz offers cloud-based contact center software (OMNI+) and telecom carrier services including VoIP, SIP trunking, and call center connectivity solutions. Their platform targets outbound and inbound contact center operations with compliance and analytics features.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.nobelbiz.com",
+    "https://www.nobelbiz.com/omni-plus",
+    "https://www.linkedin.com/company/nobelbiz",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1110885808"
+  ]
+}

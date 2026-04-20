@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Voxtelesys website (voxtelesys.com) is active and lists current CPaaS/SMS/voice products; FCC docket 20-131 shows filings as recently as 2025-12-03, and the company maintains an active online presence with documented API and messaging services in 2024-2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Voxtelesys (Computer Telephony Innovations, Inc.) provides cloud-based CPaaS solutions including SIP trunking, SMS/MMS messaging APIs, hosted PBX, and VoIP services targeted at businesses and developers. They offer programmable voice and messaging infrastructure enabling customers to embed communications into applications.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://voxtelesys.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-131",
+    "https://www.linkedin.com/company/voxtelesys"
+  ]
+}

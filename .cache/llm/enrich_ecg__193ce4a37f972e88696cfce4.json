@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "The FCC docket 21-198 shows an Interconnected VoIP Numbering Authorization application granted in 2021, with a latest filing date of 2025-12-03, but that filing appears to be an unrelated FCC order (3.7-4.2 GHz Incumbent Earth Station Waivers) associated with the docket by coincidence rather than ECG activity. The 2025-05-02 filing is a BellSouth copper retirement notice, also not ECG-originated. No independent web presence, branded product, or recent industry mention for 'ECG, Inc.' or 'ECG, Inc. a Division of NG Telecom, Inc.' could be confirmed to establish current operations.",
+  "industry_segment": "CPaaS",
+  "product_summary": "ECG, Inc., operating as a division of NG Telecom, Inc., filed for Interconnected VoIP numbering authorization with the FCC, indicating it provides or resells VoIP telephony services with direct number access. The company appears to be a small VoIP provider or reseller seeking to obtain telephone numbers directly from the North American Numbering Plan administrator.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/results?proceedings_name=21-198",
+    "https://www.fcc.gov/ecfs/document/10329291485085/1"
+  ]
+}

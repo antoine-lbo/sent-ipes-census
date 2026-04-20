@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "TWC IP Enabled Services, LLC is a subsidiary of Charter Communications (formerly Time Warner Cable). Charter Communications continues to operate as a major US cable and broadband provider in 2025. The FCC docket 23-170 shows filings through December 2023, and a related filing under 'Charter IP Enabled Services, LLC' in November 2023 confirms the entity's ongoing regulatory activity under the Charter umbrella. Charter's VoIP services (Spectrum Voice) remain active nationally.",
+  "industry_segment": "UCaaS",
+  "product_summary": "TWC IP Enabled Services, LLC is a Charter Communications subsidiary that provides interconnected VoIP telephone services to residential and business customers under the Spectrum brand (formerly Time Warner Cable). The company holds FCC numbering authorization to obtain telephone numbers directly for its IP-enabled voice services.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/23-170",
+    "https://www.chartercom.com/",
+    "https://www.spectrum.com/services/telephone",
+    "https://ecfs.fcc.gov/application/23-170"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found that 3 Billionaires Corp operates as a going concern in 2025-2026. The 2025 filings in the docket (May 2025 BellSouth copper retirement notice, December 2025 3.7 GHz order) appear to be unrelated FCC proceedings consolidated or mis-associated with docket 20-129, not filings by 3 Billionaires Corp itself. No company website, LinkedIn presence, or industry mentions could be confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "3 Billionaires Corp filed for FCC Interconnected VoIP numbering authorization in 2020, indicating it intended to provide interconnected VoIP telephone services. No further detail about its specific product offerings is publicly available.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-129"
+  ]
+}

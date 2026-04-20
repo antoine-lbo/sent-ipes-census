@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Local Access, LLC is a subsidiary or affiliate of AireSpring, Inc., which is an active CLEC and managed services provider. AireSpring's website (airespring.com) and recent industry coverage confirm ongoing operations in 2025. The FCC docket association with AireSpring further ties Local Access to an active telecom entity.",
+  "industry_segment": "Carrier",
+  "product_summary": "Local Access, LLC, affiliated with AireSpring, Inc., provides interconnected VoIP and telecommunications services, including voice, data, and managed network solutions primarily targeting business customers. AireSpring operates as a CLEC offering UCaaS, SD-WAN, and MPLS services across the United States.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.airespring.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-198",
+    "https://www.linkedin.com/company/airespring"
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "reseller_target",
+  "sent_relevance_reasoning": "IPTELX is a small FCC-authorized interconnected VoIP provider with direct NANPA access but no evident messaging stack, making it a natural white-label reseller target for Sent's unified API to add SMS/WhatsApp/RCS/iMessage to its VoIP offering."
+}

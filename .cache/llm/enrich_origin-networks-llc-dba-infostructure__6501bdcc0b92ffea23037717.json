@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 18-12 shows a latest filing dated 2025-12-03, indicating ongoing regulatory activity. Infostructure (infostructure.com) is a known regional broadband and managed services provider operating in the Pacific Northwest, with a web presence and service offerings visible as of 2024-2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Infostructure (operating as Origin Networks, LLC) provides broadband internet, managed IT, and unified communications services including interconnected VoIP to businesses and communities primarily in the Pacific Northwest. The company offers hosted voice, internet access, and network infrastructure solutions targeting regional business customers.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.infostructure.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/18-12",
+    "https://www.linkedin.com/company/infostructure"
+  ]
+}

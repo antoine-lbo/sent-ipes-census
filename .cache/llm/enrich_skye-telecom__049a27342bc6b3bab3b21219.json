@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found confirming Skye Telecom, LLC is actively operating in 2025-2026. The 2025 filings in the docket (May 2025 copper retirement notice and December 2025 order) appear to be unrelated BellSouth/spectrum proceedings that were docketed under the same proceeding number, not filings by Skye Telecom itself. The company's FCC VoIP numbering authorization was granted in late 2020, but no website, LinkedIn presence, press coverage, or other corroborating signals were found to confirm ongoing operations.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Skye Telecom, LLC is an interconnected VoIP provider that obtained FCC numbering authorization in 2020, enabling it to obtain telephone numbers directly from the North American Numbering Plan for use in its VoIP services. The company appears to offer voice-over-IP communications services, though the specific product portfolio and target market remain unclear from available public records.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1091600040",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=20-312"
+  ]
+}

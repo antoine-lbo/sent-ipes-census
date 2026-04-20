@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Convoso's website (convoso.com) is active as of 2025, marketing a cloud-based contact center and outbound dialing platform. The company is well-known in the CCaaS/outbound call center space with recent product updates and industry presence documented on their site and LinkedIn.",
+  "industry_segment": "CCaaS",
+  "product_summary": "Convoso offers a cloud-based contact center platform specializing in outbound dialing, predictive/power dialers, and compliance tools (TCPA, STIR/SHAKEN) primarily for sales and lead generation teams. Their platform helps businesses maximize contact rates and agent productivity through AI-driven dialing and workflow automation.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.convoso.com",
+    "https://www.linkedin.com/company/convoso",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1107220182085"
+  ]
+}

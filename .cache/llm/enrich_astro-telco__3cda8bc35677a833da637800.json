@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence of Astro Telco, LLC operating as a business in 2025-2026. The 2025 filings in the docket (2025-05-02 and 2025-12-03) are unrelated BellSouth copper retirement and 3.7 GHz spectrum waiver proceedings, not Astro Telco filings. No company website, LinkedIn presence, or industry mentions found. The FCC VoIP numbering authorization was granted in 2020 but no subsequent operational activity is verifiable.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Astro Telco, LLC filed for FCC Interconnected VoIP numbering authorization in 2020, indicating intent to provide VoIP telephony services with direct number access. No public product offerings or service details are available beyond the regulatory filing.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200728",
+    "https://www.fcc.gov/ecfs/proceeding/20-248"
+  ]
+}

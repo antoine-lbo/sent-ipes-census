@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No verifiable evidence of TON80 Communications, LLC operating in 2024-2025. The company's only public record is an FCC Section 52.15(g)(3) Interconnected VoIP numbering authorization application filed in 2019 and granted circa early 2020. No company website, LinkedIn presence, press coverage, or other industry mentions could be confirmed. The name 'Ton80' (a bowling reference to a perfect score) suggests a small or startup-stage VoIP provider, but no active product or service footprint is identifiable.",
+  "industry_segment": "CPaaS",
+  "product_summary": "TON80 Communications, LLC is an Interconnected VoIP provider that obtained FCC numbering authorization to assign telephone numbers to end users, suggesting it offers VoIP-based voice services or resells VoIP connectivity. The company's specific product offerings and target market remain unclear beyond its FCC filing.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-278",
+    "https://www.fcc.gov/ecfs/document/10827220142558/1"
+  ]
+}

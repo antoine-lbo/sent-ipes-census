@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No direct evidence of current operations found. The 2025 filings in the docket (2025-05-02 copper retirement notice, 2025-12-03 spectrum order) appear to be unrelated FCC proceedings that share the same docket number rather than filings by IP Link Telecom itself. The company's VoIP numbering authorization was granted circa 2022, but no independent web presence, recent press, or verifiable business activity for IP Link Telecom, Inc. could be confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "IP Link Telecom, Inc. is an interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), enabling it to obtain telephone numbers directly from the North American Numbering Plan Administrator. The company appears to offer VoIP-based voice services, likely targeting small to mid-sized customers.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-218",
+    "https://www.fcc.gov/ecfs/document/10818318099999/1"
+  ]
+}

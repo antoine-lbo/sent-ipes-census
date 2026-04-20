@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No verifiable web presence, LinkedIn profile, or industry mentions found for Barr Tell USA, Inc. beyond FCC filings. The original 2016 application was withdrawn in April 2020, and a new application was filed in December 2022 with supplements through June 2023, but no evidence of active commercial operations or a live company website in 2025-2026 could be confirmed.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Barr Tell USA, Inc. is a small interconnected VoIP provider that applied for direct access to telephone numbers under FCC Section 52.15(g)(3), indicating intent to provide VoIP-based voice services. The company's exact product offerings and customer base remain unclear due to limited public information.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-252",
+    "https://www.fcc.gov/ecfs/proceedings/16-252"
+  ]
+}

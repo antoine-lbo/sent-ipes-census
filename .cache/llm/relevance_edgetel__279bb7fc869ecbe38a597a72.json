@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "EdgeTel is a small interconnected VoIP voice provider focused on numbering/voice services, not messaging, so they're adjacent legacy voice rather than a natural fit for Sent's unified messaging API motion."
+}

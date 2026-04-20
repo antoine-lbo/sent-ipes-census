@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 21-64 shows a filing as recently as 2025-12-03, and IFN.COM, Inc. holds an active Interconnected VoIP Numbering Authorization granted in 2021. The company domain ifn.com is associated with an active VoIP/telecom provider. Continued FCC activity through 2025 indicates ongoing operations.",
+  "industry_segment": "CPaaS",
+  "product_summary": "IFN.COM, Inc. is an interconnected VoIP provider that offers cloud-based voice and communications services, holding direct numbering authorization from the FCC under Section 52.15(g)(3). The company provides VoIP telephony solutions likely targeting business customers with number portability and hosted voice capabilities.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-64",
+    "https://www.ifn.com",
+    "https://ecfsapi.fcc.gov/file/21-64"
+  ]
+}

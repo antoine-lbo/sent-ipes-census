@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC Interconnected VoIP Numbering Authorization application filed 2026-01-27 (Docket 26-28), with latest activity recorded 2026-01-28, indicating the company is actively pursuing regulatory authorization to operate as a VoIP provider.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Broadband Dynamics, LLC is a VoIP and broadband services provider seeking FCC authorization to obtain telephone numbers for interconnected VoIP services. The company appears to offer voice-over-IP communications solutions, likely bundled with broadband connectivity services.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/26-28",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=26-28"
+  ]
+}

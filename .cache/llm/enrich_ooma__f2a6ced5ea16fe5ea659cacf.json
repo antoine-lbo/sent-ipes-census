@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Ooma filed a letter with the FCC as recently as 2026-03-13 under docket 20-130, confirming ongoing regulatory engagement. Ooma, Inc. (NYSE: OOMA) is a publicly traded company with active products and investor relations as of 2025-2026 (ooma.com).",
+  "industry_segment": "UCaaS",
+  "product_summary": "Ooma offers cloud-based communications services including Ooma Office (a UCaaS platform for small businesses) and Ooma Telo (a residential VoIP service), providing voice, video, and messaging solutions. The company also offers Ooma Enterprise for larger organizations and an AirDial POTS replacement product.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.ooma.com",
+    "https://investor.ooma.com",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ooma",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-130"
+  ]
+}

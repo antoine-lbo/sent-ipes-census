@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Midco (Midcontinent Communications) is an active regional broadband and cable provider headquartered in Sioux Falls, SD. Midco Voice, LLC is its VoIP telephony subsidiary. Midco's corporate website (midco.com) and recent industry coverage confirm ongoing operations in 2025, and the FCC docket shows filings as recently as 2025-12-03 under the same docket number.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Midco Voice, LLC provides interconnected VoIP telephone services to residential and business customers across the Upper Midwest, operating as the voice subsidiary of Midcontinent Communications (Midco), a regional cable and broadband provider. It offers digital home phone and business voice solutions bundled with Midco's internet and cable services.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.midco.com/",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20201105",
+    "https://www.linkedin.com/company/midco/"
+  ]
+}

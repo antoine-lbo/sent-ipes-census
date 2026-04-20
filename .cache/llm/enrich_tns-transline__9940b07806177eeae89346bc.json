@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 24-95 shows filings as recent as 2024-05-17 with application granted status, indicating active regulatory engagement for interconnected VoIP numbering authorization as of mid-2024.",
+  "industry_segment": "CPaaS",
+  "product_summary": "TNS Transline, LLC is a VoIP communications provider seeking direct access to telephone numbers under FCC Section 52.15(g)(3), enabling it to provide interconnected VoIP services. The company appears to operate as a transline/transit communications entity offering voice connectivity or wholesale VoIP services.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10312239917424",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=24-95"
+  ]
+}

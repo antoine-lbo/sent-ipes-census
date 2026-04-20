@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC public notice issued 2024-11-22 for TDS Broadband Service LLC's Interconnected VoIP Numbering Authorization application (docket 24-156), indicating active regulatory engagement. TDS Telecom (parent TDS) is a publicly traded telecom company (NYSE: TDS) with ongoing broadband and voice operations.",
+  "industry_segment": "UCaaS",
+  "product_summary": "TDS Broadband Service, LLC is a subsidiary of Telephone and Data Systems (TDS) that provides broadband internet and interconnected VoIP voice services to residential and business customers, primarily in smaller and mid-sized communities across the United States. The company is seeking direct numbering authorization to support its VoIP service offerings.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.tdstelecom.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10517220552714",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000099780&type=10-K&dateb=&owner=include&count=40"
+  ]
+}

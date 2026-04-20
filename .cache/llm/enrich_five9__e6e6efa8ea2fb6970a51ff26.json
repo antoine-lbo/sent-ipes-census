@@ -1,0 +1,14 @@
+{
+  "is_active": true,
+  "activity_signal": "Five9, Inc. (NASDAQ: FIVN) is a publicly traded company with a 2025-12-03 FCC filing on record and active product offerings visible at five9.com. The company reported Q1 2025 earnings and continues to market its cloud contact center platform, confirming active operations in 2025.",
+  "industry_segment": "CCaaS",
+  "product_summary": "Five9 provides a cloud-based contact center as a service (CCaaS) platform offering AI-powered inbound and outbound voice, digital engagement, workforce optimization, and analytics tools. The platform serves enterprise and mid-market customers seeking to replace on-premises contact center infrastructure with scalable cloud solutions.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.five9.com",
+    "https://investors.five9.com",
+    "https://www.nasdaq.com/market-activity/stocks/fivn",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200916",
+    "https://en.wikipedia.org/wiki/Five9"
+  ]
+}

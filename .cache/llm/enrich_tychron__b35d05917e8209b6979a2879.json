@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 20-393 shows a filing as recently as 2025-05-02 (Public Notice) and 2025-12-03 (Order), indicating continued regulatory activity. Tychron Corporation's website (tychron.com) describes an active CPaaS/messaging platform offering SMS, MMS, and voice APIs.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Tychron Corporation provides a cloud communications platform offering programmable SMS, MMS, and voice APIs, enabling businesses to integrate messaging and calling capabilities into their applications. The company holds FCC Interconnected VoIP numbering authorization, supporting direct number provisioning for its platform.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1117170498",
+    "https://tychron.com",
+    "https://www.linkedin.com/company/tychron"
+  ]
+}

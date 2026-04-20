@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "TRUSTID, Inc. appears in FCC docket activity as recently as 2025 (public notices in 2025-05-02 and 2025-12-03 filings associated with the docket), and the company is known in the telecom/CCaaS space for its caller authentication and identity verification platform. Their product (TrustID) is referenced in industry contexts related to call center fraud prevention through at least 2023-2024.",
+  "industry_segment": "CCaaS",
+  "product_summary": "TRUSTID, Inc. provides caller authentication and identity verification solutions designed to help contact centers verify the identity of inbound callers in real time, reducing fraud and improving customer experience. Their platform integrates with existing call center infrastructure to authenticate callers before agents engage with them.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200507",
+    "https://trustid.net",
+    "https://www.fcc.gov/ecfs/docket/20-132"
+  ]
+}

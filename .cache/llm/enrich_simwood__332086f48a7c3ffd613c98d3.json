@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Simwood is a well-known UK-based wholesale VoIP and SIP trunking carrier. Their website simwood.com remains active and they continue to publish blog posts and product updates as of 2024-2025. The FCC docket shows filings as recently as 2025, though the later entries appear to be unrelated proceedings attached to the same docket. Simwood's UK operations and developer-focused CPaaS platform are well documented in industry sources.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Simwood is a UK wholesale carrier and CPaaS provider offering SIP trunking, telephone number management, SMS, and programmable voice APIs primarily to resellers, developers, and communications service providers. They operate their own network infrastructure and provide direct access to the PSTN via a self-service developer-friendly platform.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://simwood.com",
+    "https://developer.simwood.com",
+    "https://www.linkedin.com/company/simwood",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-96"
+  ]
+}

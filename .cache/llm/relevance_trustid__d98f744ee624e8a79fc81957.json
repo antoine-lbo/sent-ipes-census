@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "TRUSTID does inbound caller authentication for contact centers, which is adjacent voice/fraud tech with no overlap with Sent's outbound unified messaging API or carrier interconnect moat."
+}

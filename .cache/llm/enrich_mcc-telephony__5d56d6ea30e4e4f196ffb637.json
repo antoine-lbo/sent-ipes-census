@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "MCC Telephony, LLC filed an Interconnected VoIP Numbering Authorization with the FCC in October 2022, granted by early 2023. No independent web presence, LinkedIn profile, press coverage, or product listings for 'MCC Telephony, LLC' could be confirmed beyond the FCC docket. Insufficient evidence to confirm active operations in 2025-2026.",
+  "industry_segment": "UCaaS",
+  "product_summary": "MCC Telephony, LLC is an Interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), enabling it to directly obtain telephone numbers for VoIP services. The company's specific product offerings and customer base are not publicly documented beyond the FCC filing.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1028555910085",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=22-385"
+  ]
+}

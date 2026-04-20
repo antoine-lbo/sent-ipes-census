@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "The FCC docket 17-271 shows an interconnected VoIP numbering authorization granted in 2017-2018, and there are filings as recently as 2025, but the 2025 filings (BellSouth copper retirement notice and 3.7-4.2 GHz earth station waiver order) appear to be unrelated proceedings that were associated with this docket number rather than activity by RCLEC, Inc. itself. No independent web presence, branded product, or recent industry mention for RCLEC, Inc. could be confirmed, making active status uncertain.",
+  "industry_segment": "UCaaS",
+  "product_summary": "RCLEC, Inc. is a competitive local exchange carrier (CLEC) that obtained FCC authorization to obtain telephone numbers directly for use with interconnected VoIP services, suggesting it provides voice communications services. The company's name and filing history indicate it operates as a VoIP-enabled CLEC offering telephone number-based voice services.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-271",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=17-271"
+  ]
+}

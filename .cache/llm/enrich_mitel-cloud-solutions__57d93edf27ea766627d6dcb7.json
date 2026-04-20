@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Mitel Networks (parent) continues to operate as of 2025; Mitel Cloud Services (f/k/a Mitel Cloud Solutions) is a subsidiary offering hosted UCaaS. Mitel's brand and cloud products remain active per mitel.com and industry coverage through 2024-2025. The FCC application was withdrawn in 2021 likely due to corporate restructuring (Mitel emerged from bankruptcy in 2022 under Searchlight Capital), but the entity continues operating under the Mitel umbrella.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Mitel Cloud Solutions (now Mitel Cloud Services) provides cloud-hosted unified communications and collaboration services, including hosted PBX, voice, messaging, and conferencing solutions targeted at business customers. It is a subsidiary of Mitel Networks, a global UCaaS and business communications vendor.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.mitel.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-149",
+    "https://www.linkedin.com/company/mitel",
+    "https://www.crunchbase.com/organization/mitel-networks"
+  ]
+}

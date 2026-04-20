@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found that COMPATEL, LLC is actively operating as a telecom provider in 2025-2026. The FCC docket 18-222 application filed in 2018 remains pending with no order or withdrawal. The 2025-06-10 filing listed in the docket appears to be a separate DOCOMO PACIFIC notice appearing in the same proceeding, not evidence of Compatel activity. The ex parte filings from 2020 relate to E-rate/Schools and Libraries proceedings and do not confirm ongoing VoIP operations. No public website, LinkedIn presence, or industry mentions for COMPATEL, LLC could be confirmed.",
+  "industry_segment": "CPaaS",
+  "product_summary": "COMPATEL, LLC filed for Interconnected VoIP numbering authorization with the FCC in 2018, indicating intent to provide VoIP telephony services with direct number access. The company's specific product offerings and operational status remain unclear beyond this regulatory filing.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/18050771218",
+    "https://www.fcc.gov/ecfs/proceedings/18-222"
+  ]
+}

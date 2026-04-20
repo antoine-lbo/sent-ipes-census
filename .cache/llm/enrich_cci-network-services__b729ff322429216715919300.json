@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "The FCC application (Docket 21-75) was withdrawn on 2021-07-21, indicating CCI Network Services, LLC did not proceed with interconnected VoIP numbering authorization. The later filings in the docket (2025) appear to be unrelated proceedings (BellSouth copper retirement and 3.7 GHz waiver orders) associated with the same docket number rather than activity by CCI Network Services. No independent web presence, LinkedIn profile, or industry mentions for CCI Network Services, LLC could be confirmed to establish current operations.",
+  "industry_segment": "UCaaS",
+  "product_summary": "CCI Network Services, LLC applied for FCC interconnected VoIP numbering authorization, suggesting it intended to offer VoIP-based communications services. No further detail on its specific product offerings is publicly available given the withdrawn application.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-75",
+    "https://www.fcc.gov/ecfs/docket/21-75"
+  ]
+}

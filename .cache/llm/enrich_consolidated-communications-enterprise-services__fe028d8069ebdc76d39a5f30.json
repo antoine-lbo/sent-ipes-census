@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Consolidated Communications Enterprise Services, Inc. is a subsidiary of Consolidated Communications Holdings, a publicly traded CLEC/fiber broadband provider (NASDAQ: CNSL). The parent company continues to operate actively in 2025, providing enterprise telecom services. FCC docket 23-6 granted as of late 2023, confirming ongoing regulatory authorization for interconnected VoIP numbering.",
+  "industry_segment": "Carrier",
+  "product_summary": "Consolidated Communications Enterprise Services, Inc. provides interconnected VoIP and enterprise telecommunications services, including voice, data, and managed network solutions, primarily targeting business customers as part of the broader Consolidated Communications Holdings portfolio.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.consolidated.com/business",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CNSL&type=10-K&dateb=&owner=include&count=40",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1219162400000",
+    "https://www.linkedin.com/company/consolidated-communications"
+  ]
+}

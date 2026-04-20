@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "CSC Voice, LLC is associated with Altice USA, a major publicly traded cable and telecom operator. Altice USA (NYSE: ATUS) continues to operate as of 2025, offering voice services under its Optimum brand. The FCC docket 22-330 was granted per public notice dated 2023-05-22, indicating CSC Voice obtained direct numbering authorization as an Altice USA subsidiary. Altice USA's continued operations confirm the entity remains active.",
+  "industry_segment": "UCaaS",
+  "product_summary": "CSC Voice, LLC is a subsidiary of Altice USA formed to obtain FCC interconnected VoIP numbering authorization, enabling direct access to telephone numbers for Altice's residential and business voice-over-IP services delivered under the Optimum brand. It supports Altice USA's strategy to operate as a facilities-based VoIP provider with direct numbering rights rather than relying on third-party carriers.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/22-330",
+    "https://www.alticeusa.com/",
+    "https://www.optimum.com/",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=altice+usa&type=10-K&dateb=&owner=include&count=40"
+  ]
+}

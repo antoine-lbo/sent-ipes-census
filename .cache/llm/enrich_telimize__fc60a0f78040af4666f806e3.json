@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 24-656 shows filings as recently as 2025-04-28 and a public notice dated 2025-03-25 indicating the Interconnected VoIP Numbering Authorization was presumed granted, confirming active regulatory engagement in 2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Telimize, LLC is an interconnected VoIP provider seeking direct access to telephone numbers under FCC Section 52.15(g)(3), indicating it offers cloud-based voice or communications services. The company appears to be building or operating a VoIP platform requiring its own numbering resources.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1126611893527",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=24-656"
+  ]
+}

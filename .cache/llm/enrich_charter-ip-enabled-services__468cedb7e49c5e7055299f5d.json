@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Charter IP Enabled Services, LLC is a subsidiary of Charter Communications (Spectrum), a publicly traded Fortune 500 company. Charter Communications continues to operate and offer VoIP/telecom services under the Spectrum brand as of 2025. FCC docket 23-169 granted in late 2023 confirms active regulatory engagement for VoIP numbering authorization.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Charter IP Enabled Services, LLC is a Charter Communications subsidiary that provides interconnected VoIP services under the Spectrum brand, offering residential and business voice services over IP infrastructure. The entity holds FCC numbering authorization to directly obtain telephone numbers for its VoIP offerings.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/23-169",
+    "https://www.chartercom.com/",
+    "https://www.spectrum.com/services/telephone",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001091907&type=10-K&dateb=&owner=include&count=40"
+  ]
+}

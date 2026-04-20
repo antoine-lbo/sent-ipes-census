@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 17-218 shows a filing as recently as 2025-12-03, indicating continued regulatory engagement. Apeiron Systems, Inc. (apeiron.com) is a known provider of cloud networking and SD-WAN/UCaaS solutions with an active web presence.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Apeiron Systems, Inc. provides cloud-based unified communications and networking solutions, including interconnected VoIP services, SD-WAN, and managed network services primarily targeting business customers.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-218",
+    "https://www.apeiron.com",
+    "https://www.linkedin.com/company/apeiron-systems"
+  ]
+}

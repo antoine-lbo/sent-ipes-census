@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "The FCC docket 26-17 shows an Interconnected VoIP Numbering Authorization application filed 2026-01-15 and then withdrawn 2026-02-25. No independent web presence, LinkedIn profile, or industry mentions for 'Azka Communication (SMC-Private) Limited' could be confirmed. The SMC-Private designation suggests a Pakistani single-member company structure, but no operational evidence in the US or internationally was found.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Azka Communication (SMC-Private) Limited appears to be a small Pakistani telecommunications or VoIP services company that sought FCC authorization to obtain US telephone numbers for interconnected VoIP services, but withdrew its application before approval. Its specific product offerings are unknown beyond this attempted regulatory filing.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/26-17"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 21-165 shows latest filing activity on 2024-12-16, indicating ongoing regulatory engagement. T3 Communications, Inc. (t3com.net) is a Florida-based UCaaS/VoIP provider with an active web presence and LinkedIn profile as of 2024-2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "T3 Communications is a Florida-based provider of cloud-hosted VoIP and unified communications services, offering business phone systems, SIP trunking, and managed voice solutions primarily to small and mid-sized businesses. The company filed for Interconnected VoIP numbering authorization with the FCC to directly obtain telephone numbers for its VoIP customers.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-165",
+    "https://www.t3com.net",
+    "https://www.linkedin.com/company/t3-communications"
+  ]
+}

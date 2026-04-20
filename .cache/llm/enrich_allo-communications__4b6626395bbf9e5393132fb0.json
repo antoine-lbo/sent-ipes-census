@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 24-135 shows active filings through 2025-04-28, with a public notice issued 2025-03-25 and another 2025-04-28, confirming ongoing regulatory activity. ALLO Communications is a known fiber internet and telecom provider operating in Nebraska, Colorado, and Wyoming with active service offerings in 2025.",
+  "industry_segment": "Carrier",
+  "product_summary": "ALLO Communications is a fiber-based telecommunications provider offering residential and business internet, phone, and TV services primarily across Nebraska, Colorado, and Wyoming. The company is pursuing direct VoIP numbering authorization from the FCC to obtain telephone numbers directly rather than through an underlying carrier.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.allocommunications.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/24-135",
+    "https://www.linkedin.com/company/allo-communications"
+  ]
+}

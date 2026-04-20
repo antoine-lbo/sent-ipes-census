@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found that Bright Packet, Inc. is currently operating as a VoIP/telecom business. The FCC docket 18-299 was granted circa 2019, but subsequent filings (2020, 2025) appear to be unrelated proceedings (3.7-4.2 GHz earth station waivers, BellSouth copper retirement notices) that were likely filed in the same docket by other parties or are misattributed. No company website, LinkedIn presence, or industry mentions for Bright Packet, Inc. as an active VoIP provider could be confirmed.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Bright Packet, Inc. filed for FCC Interconnected VoIP numbering authorization in 2018, indicating intent to provide VoIP telephony services with direct access to telephone numbers. The company's specific product offerings and operational scale remain unclear beyond this regulatory filing.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/18-299"
+  ]
+}

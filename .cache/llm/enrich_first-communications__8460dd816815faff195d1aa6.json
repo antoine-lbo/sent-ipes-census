@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "First Communications, LLC website (firstcomm.com) shows active business operations offering cloud communications and networking services as of 2024-2025; FCC docket 22-445 granted with latest PN dated 2023-06-08 confirming ongoing regulatory activity.",
+  "industry_segment": "UCaaS",
+  "product_summary": "First Communications offers cloud-based unified communications, SIP trunking, SD-WAN, and managed network services primarily targeting mid-market and enterprise businesses across the United States. Their portfolio includes hosted VoIP, MPLS, broadband, and contact center solutions delivered over their own nationwide network.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.firstcomm.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1212829093895",
+    "https://www.linkedin.com/company/first-communications"
+  ]
+}

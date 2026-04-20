@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Vonage was acquired by Ericsson in 2022 and continues to operate as a brand under Ericsson. Vonage's CPaaS and UCaaS products remain active in 2025, with ongoing developer API platform and business communications offerings visible at vonage.com. Latest FCC filing activity extends to 2025-12-03.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Vonage (an Ericsson company) provides cloud communications APIs (CPaaS), unified communications as a service (UCaaS), and contact center solutions enabling businesses to embed voice, messaging, and video into applications. Its platform serves developers and enterprises globally through programmable communications APIs and the Vonage Business Communications suite.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.vonage.com",
+    "https://www.ericsson.com/en/vonage",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-49",
+    "https://www.linkedin.com/company/vonage"
+  ]
+}

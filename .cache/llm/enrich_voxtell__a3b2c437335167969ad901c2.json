@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found of Voxtell, LLC operating in 2025-2026. The 2025 filings in the docket (2025-05-02 copper retirement notice and 2025-12-03 order) appear to be unrelated FCC proceedings consolidated into the same docket number rather than Voxtell-specific activity. No company website, LinkedIn presence, or industry mentions for Voxtell LLC could be confirmed.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Voxtell, LLC is an interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), enabling it to obtain telephone numbers directly from the North American Numbering Plan Administrator. The company appears to offer VoIP-based communications services, likely targeting small business or wholesale customers.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1021700040",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=21-58"
+  ]
+}

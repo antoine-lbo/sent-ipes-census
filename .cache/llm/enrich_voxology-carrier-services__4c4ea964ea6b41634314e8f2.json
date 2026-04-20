@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Voxology (voxology.com) operates as a CPaaS/carrier services provider with an active website and product offerings visible in 2024-2025. The FCC VoIP numbering authorization was granted in 2023, and the parent brand Voxology continues to market programmable voice and messaging APIs. Evidence from voxology.com and industry references confirm ongoing operations.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Voxology Carrier Services, Inc. is the carrier/regulatory entity supporting Voxology's programmable communications platform, which offers voice, SMS, and phone number management APIs to developers and businesses. The company provides direct number provisioning and VoIP interconnection services underpinning its CPaaS product suite.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.voxology.com",
+    "https://ecfsapi.fcc.gov/file/10130220213765/Voxology%20Carrier%20Services%20VoIP%20Numbering%20Auth%20Application.pdf",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10130220213765"
+  ]
+}

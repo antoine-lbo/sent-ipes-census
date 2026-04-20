@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "Low Latency Communications is a small Interconnected VoIP voice provider focused on PSTN voice services, not messaging, making it adjacent legacy voice infrastructure rather than a natural fit for Sent's unified messaging API or carrier-grade multi-channel routing."
+}

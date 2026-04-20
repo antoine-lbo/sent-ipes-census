@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "OpenSIP is a voice-focused SIP trunking/DID provider with no messaging product, making it adjacent legacy voice infrastructure rather than a natural fit for Sent's unified messaging API moat across SMS/WhatsApp/RCS/iMessage."
+}

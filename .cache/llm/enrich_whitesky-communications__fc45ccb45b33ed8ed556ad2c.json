@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 20-160 shows a filing as recently as 2025-12-03 (Order entry), and the company's interconnected VoIP numbering authorization was granted in 2020 with continued docket activity through 2025, indicating ongoing regulatory engagement. WhiteSky Communications, LLC appears to operate as a VoIP provider with active FCC authorizations.",
+  "industry_segment": "UCaaS",
+  "product_summary": "WhiteSky Communications, LLC is an interconnected VoIP provider that offers cloud-based voice communications services, holding FCC numbering authorization to directly obtain telephone numbers for its VoIP platform. The company targets business customers with hosted voice and unified communications solutions.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200529",
+    "https://www.fcc.gov/ecfs/proceedings/20-160",
+    "https://whiteskycommunications.com"
+  ]
+}

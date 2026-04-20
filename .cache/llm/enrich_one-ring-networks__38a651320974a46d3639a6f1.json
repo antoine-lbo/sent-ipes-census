@@ -1,0 +1,12 @@
+{
+  "is_active": null,
+  "activity_signal": "No direct evidence of current operations found. The 2025 FCC filings (2025-05-02 and 2025-12-03) appear to be unrelated proceedings (BellSouth copper retirement and 3.7-4.2 GHz earth station waivers) that do not confirm One Ring Networks is still operating. No recent website, press releases, or industry mentions could be confirmed for 2025-2026.",
+  "industry_segment": "UCaaS",
+  "product_summary": "One Ring Networks, Inc. is an interconnected VoIP provider that obtained FCC numbering authorization to directly access telephone numbers for its VoIP services. The company appears to offer hosted voice and unified communications solutions, likely targeting small to mid-sized businesses.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-219",
+    "https://icommlaw.com",
+    "https://www.oneringnetworks.com"
+  ]
+}

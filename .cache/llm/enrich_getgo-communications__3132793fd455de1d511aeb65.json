@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "The FCC application (Docket 17-291) was withdrawn on 2019-09-04, indicating the company abandoned its interconnected VoIP numbering authorization. The 2025 filings in the docket (May 2025 public notice and December 2025 order) appear to be unrelated BellSouth and spectrum proceedings, not evidence of GetGo Communications activity. No independent web presence, LinkedIn profile, or industry mentions for GetGo Communications LLC could be confirmed, leaving active status uncertain.",
+  "industry_segment": "UCaaS",
+  "product_summary": "GetGo Communications LLC applied to the FCC for interconnected VoIP numbering authorization, suggesting it intended to offer VoIP-based communications services. The withdrawal of its application in 2019 indicates it did not complete the regulatory process to operate as an interconnected VoIP provider.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-291",
+    "https://www.fcc.gov/ecfs/document/1092040045/1"
+  ]
+}

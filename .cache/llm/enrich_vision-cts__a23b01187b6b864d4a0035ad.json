@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found confirming Vision CTS, LLC is actively operating in 2025-2026. The 2025 filings in the docket (May 2025 copper retirement notice and December 2025 order) appear to be unrelated FCC proceedings that were docketed alongside the original case, not filings by Vision CTS itself. No company website, LinkedIn profile, or industry mentions could be confirmed for Vision CTS, LLC.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Vision CTS, LLC is an interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), indicating it offers VoIP-based communications services with direct access to telephone numbers. The specific product portfolio is not publicly documented beyond the FCC filing record.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17288",
+    "https://www.fcc.gov/ecfs/docket/17-288"
+  ]
+}

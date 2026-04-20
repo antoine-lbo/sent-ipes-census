@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "The FCC application (docket 20-346) was withdrawn on 2022-08-02, indicating the company did not complete its Interconnected VoIP numbering authorization. The 2025 filings in the docket (copper retirement notice and 3.7 GHz waiver order) appear to be unrelated regulatory proceedings that were associated with the same docket number rather than actions by Bluetone Communications itself. No independent web presence, LinkedIn profile, or industry mentions for Bluetone Communications, LLC could be confirmed, leaving active status uncertain.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Bluetone Communications, LLC applied to the FCC for Interconnected VoIP numbering authorization, suggesting it intended to offer VoIP-based voice services. No confirmed commercial product or service offering has been identified beyond this regulatory filing.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1019855523",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10802027048"
+  ]
+}

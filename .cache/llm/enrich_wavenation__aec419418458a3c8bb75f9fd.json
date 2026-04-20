@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found that WaveNation, LLC operates as a going concern in 2025-2026. The FCC docket 20-402 shows a VoIP numbering authorization granted circa early 2021, and the 2025 filings in the docket appear to be unrelated BellSouth copper retirement and 3.7-4.2 GHz earth station waiver notices co-filed in the same proceeding rather than WaveNation activity. No company website, LinkedIn profile, press coverage, or other corroborating sources for WaveNation, LLC were found.",
+  "industry_segment": "CPaaS",
+  "product_summary": "WaveNation, LLC filed for FCC Interconnected VoIP numbering authorization in 2020, indicating it intended to provide or resell VoIP-based communications services with direct access to telephone numbers. The specific product offering beyond interconnected VoIP is unknown due to lack of public-facing company information.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-402"
+  ]
+}

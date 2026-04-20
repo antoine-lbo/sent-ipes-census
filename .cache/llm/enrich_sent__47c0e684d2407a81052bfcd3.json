@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 26-35 shows an Interconnected VoIP Numbering Authorization application filed 2026-02-04 with a supplement filed 2026-03-12, indicating active regulatory engagement in early 2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Sent, Inc. appears to be an early-stage communications platform company seeking FCC authorization to obtain telephone numbers directly as an Interconnected VoIP provider, likely to support messaging or voice API services. The company is represented by Polsinelli, PC and is pursuing numbering rights consistent with a CPaaS or business messaging product.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/26020434901",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/26031234901",
+    "https://polsinelli.com"
+  ]
+}

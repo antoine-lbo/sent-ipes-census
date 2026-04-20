@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "RCLEC is a voice-focused CLEC/VoIP operator, not a messaging CPaaS or high-volume messaging sender, so it falls outside Sent's unified messaging API motion and carrier-status advantage."
+}

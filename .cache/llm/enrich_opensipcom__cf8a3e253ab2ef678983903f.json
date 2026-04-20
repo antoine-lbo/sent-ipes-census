@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No direct evidence of current operations found. The FCC docket filings after 2017 are unrelated to OpenSIP.com LLC (they appear to be misassociated filings from other proceedings). The company domain opensip.com shows historical SIP trunking/VoIP services but no verifiable 2025-2026 operational signals could be confirmed. Latest filing attributed to the company itself is from 2017.",
+  "industry_segment": "CPaaS",
+  "product_summary": "OpenSIP.com LLC is a SIP trunking and interconnected VoIP provider that offers direct inward dialing (DID) numbers and SIP-based voice services, enabling businesses to connect PBX systems and VoIP applications to the public switched telephone network.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-89",
+    "https://opensip.com"
+  ]
+}

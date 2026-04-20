@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "Clear Rate is a regional SMB VoIP/UCaaS provider focused on business phone systems and broadband, not a messaging-centric operator — they could theoretically embed Sent's API but legacy voice/UC resellers rarely drive meaningful SMS/WhatsApp/RCS volume that would leverage Sent's carrier-status routing moat."
+}

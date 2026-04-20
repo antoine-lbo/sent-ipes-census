@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "CallShaper maintains an active website at callshaper.com offering cloud-based call center software, and the FCC docket 21-86 shows ongoing activity with filings as recently as 2025. The company's interconnected VoIP numbering authorization was granted, indicating continued telecom operations.",
+  "industry_segment": "CCaaS",
+  "product_summary": "CallShaper offers a cloud-based call center platform providing predictive dialing, inbound/outbound call management, lead management, and compliance tools primarily for contact center operations. Their software-as-a-service solution targets businesses running high-volume outbound and blended call center campaigns.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.callshaper.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1031086",
+    "https://www.linkedin.com/company/callshaper"
+  ]
+}

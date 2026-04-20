@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Intrado (formerly West Corporation) rebranded to Notified in 2023 and continues to operate its communications and safety services divisions. The parent entity Intrado remains active in 2024-2025 under various brand names including Notified and West Safety Services. See intrado.com and notified.com for current operations.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Intrado IP Communications, Inc. provides interconnected VoIP and unified communications services, offering cloud-based voice, collaboration, and communications solutions primarily to enterprise customers. The company is part of the broader Intrado (formerly West Corporation) portfolio that includes safety, notifications, and enterprise communications services.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.intrado.com",
+    "https://www.notified.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1042099613",
+    "https://www.linkedin.com/company/intrado"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FracTel's website (fractel.net) is active as of 2025, listing cloud communications and UCaaS/CPaaS services. The company appears in recent telecom industry directories and maintains an active online presence with product offerings for business VoIP and cloud phone systems.",
+  "industry_segment": "UCaaS",
+  "product_summary": "FracTel, LLC provides cloud-based business communications services including hosted VoIP, UCaaS, and CPaaS solutions. The company offers direct inward dialing (DID) numbers, SIP trunking, and cloud phone systems primarily targeting small to mid-sized businesses.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://fractel.net",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-282",
+    "https://www.linkedin.com/company/fractel"
+  ]
+}

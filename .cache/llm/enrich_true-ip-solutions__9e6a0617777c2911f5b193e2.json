@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "The FCC interconnected VoIP numbering authorization application (docket 21-105) was withdrawn on 2024-04-30, suggesting the company either ceased operations or abandoned its VoIP numbering ambitions. No independent web presence, LinkedIn profile, or industry mentions for 'True IP Solutions, LLC' could be confirmed to establish 2025-2026 activity. Insufficient evidence to determine current operational status.",
+  "industry_segment": "CPaaS",
+  "product_summary": "True IP Solutions, LLC appears to have been pursuing interconnected VoIP services, seeking FCC authorization to obtain telephone numbers directly as a VoIP provider. The company's specific product offerings and customer base remain unclear given the limited public footprint and withdrawn FCC application.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-105"
+  ]
+}

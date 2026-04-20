@@ -1,0 +1,14 @@
+{
+  "is_active": true,
+  "activity_signal": "Flowroute was acquired by West Technology Group (now Intrado) in 2018 and continues to operate as a CPaaS brand. The company's website flowroute.com remains active and its services are marketed as part of Intrado's portfolio. FCC docket 16-265 shows filings as recently as 2019, and Flowroute's SIP trunking and DID services are still referenced in industry sources through 2024-2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Flowroute provides cloud-based communications services including SIP trunking, direct inward dialing (DID) numbers, and SMS/MMS APIs, enabling businesses and developers to build voice and messaging applications. The company is known for its developer-friendly platform and intelligent call routing technology.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.flowroute.com",
+    "https://www.intrado.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-265",
+    "https://www.crunchbase.com/organization/flowroute",
+    "https://www.linkedin.com/company/flowroute"
+  ]
+}

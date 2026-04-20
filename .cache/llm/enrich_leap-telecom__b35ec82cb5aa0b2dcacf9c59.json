@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found for Leap Telecom, LLC operating in 2025-2026. The FCC docket 20-308 shows an initial VoIP numbering authorization application from 2020 and a 2025-12-03 order entry, but that order appears to relate to 3.7-4.2 GHz incumbent earth station waivers and is likely a docket artifact rather than Leap Telecom activity. No company website, LinkedIn profile, press coverage, or other corroborating sources found to confirm ongoing operations.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Leap Telecom, LLC filed for FCC Interconnected VoIP numbering authorization in 2020, indicating it offers or planned to offer VoIP-based voice services with direct number access. The company's specific product portfolio and customer base remain unclear from available public records.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200904",
+    "https://www.fcc.gov/ecfs/docket/20-308"
+  ]
+}

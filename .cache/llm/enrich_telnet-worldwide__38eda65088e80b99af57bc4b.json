@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "TelNet Worldwide's website (telnetworldwide.com) shows active UCaaS and hosted VoIP services as of 2024-2025, and the company has an FCC filing as recently as 2025-12-03 (though that specific order appears to be a broader FCC proceeding). The company's FCC Interconnected VoIP Numbering Authorization was granted in 2021, and TelNet Worldwide continues to market cloud communications services to businesses.",
+  "industry_segment": "UCaaS",
+  "product_summary": "TelNet Worldwide, Inc. provides cloud-based unified communications and hosted VoIP services, including business phone systems, SIP trunking, and collaboration tools primarily targeting small to mid-sized businesses. The company holds FCC Interconnected VoIP numbering authorization, enabling it to obtain telephone numbers directly from number administrators.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.telnetworldwide.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10330085523",
+    "https://www.linkedin.com/company/telnet-worldwide"
+  ]
+}

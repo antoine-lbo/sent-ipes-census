@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Active FCC docket 25-297 with latest filing dated 2026-03-27, and Comcast Corporation (parent) is a publicly traded Fortune 500 company actively offering Xfinity Voice and business phone services in California as of 2025-2026.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Comcast Phone of California, LLC is a subsidiary of Comcast Corporation providing residential and business VoIP telephone services under the Xfinity Voice brand, seeking direct access to telephone numbers as an Interconnected VoIP provider in California.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25-297",
+    "https://www.xfinity.com/voice",
+    "https://corporate.comcast.com/",
+    "https://www.fcc.gov/consumers/guides/voip-and-911-service"
+  ]
+}

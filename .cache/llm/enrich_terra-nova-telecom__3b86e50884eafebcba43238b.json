@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 18-124 shows a filing as recently as 2025-12-03, and the company has maintained its Interconnected VoIP numbering authorization through active FCC engagement. Latest filing date of 2025-12-03 indicates continued regulatory activity.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Terra Nova Telecom, Inc. is an Interconnected VoIP provider authorized under FCC Section 52.15(g)(3) to obtain telephone numbers directly from the North American Numbering Plan Administrator. The company offers VoIP-based communications services, leveraging direct number access to deliver voice services to its customers.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/18-124",
+    "https://ecfs.fcc.gov/api/v1/public-api/filings?proceedings_name=18-124",
+    "https://www.fcc.gov/consumers/guides/voip-and-911-service"
+  ]
+}

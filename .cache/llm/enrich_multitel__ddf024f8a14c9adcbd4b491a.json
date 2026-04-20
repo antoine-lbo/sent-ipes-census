@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "The FCC docket 20-335 shows a 2020 VoIP numbering authorization filing that was granted, and a 2025-12-03 order appears in the docket but relates to 3.7-4.2 GHz incumbent earth station waivers — not MultiTel activity. No independent web presence, LinkedIn profile, or industry mentions for MultiTel, LLC could be confirmed. The 2025 filings in the docket appear to be unrelated proceedings co-filed or associated administratively. Insufficient evidence to confirm ongoing operations.",
+  "industry_segment": "UCaaS",
+  "product_summary": "MultiTel, LLC is an interconnected VoIP provider that obtained FCC numbering authorization in 2020 under Section 52.15(g)(3), enabling it to obtain telephone numbers directly from the North American Numbering Plan Administrator. The company appears to offer VoIP-based voice services, though the specific product portfolio and customer base are not publicly documented.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/results?proceedings_name=20-335",
+    "https://ecfsapi.fcc.gov/file/1006220041620/MultiTel%20VoIP%20Numbering%20Auth%20Application.pdf"
+  ]
+}

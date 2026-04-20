@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No evidence found of LP Telecom, LLC d/b/a Landing Point Telecom operating in 2025-2026. The only known record is a pending FCC Interconnected VoIP numbering authorization application filed 2020-11-03 with no subsequent orders, withdrawals, or public web presence identified. No website, LinkedIn, or industry mentions could be confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "LP Telecom, LLC doing business as Landing Point Telecom appears to be an interconnected VoIP provider seeking FCC numbering authorization to offer voice over IP services. The specific product portfolio and target customer base are not publicly documented beyond the FCC filing.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-368"
+  ]
+}

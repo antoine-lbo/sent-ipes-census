@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for Affiliated Technology Solutions, LLC. The 2025 filings in the docket (May 2025 copper retirement notice, December 2025 order) appear to be unrelated FCC proceedings consolidated under the same docket number rather than filings by this company. No direct evidence of ongoing operations in 2025-2026 can be confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Affiliated Technology Solutions, LLC filed for FCC Interconnected VoIP numbering authorization in 2021, indicating it provides or planned to provide VoIP-based communications services. The specific product offerings and customer base remain unclear from available public records.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/results?proceedings_name=21-81",
+    "https://www.fcc.gov/ecfs/document/10305052543085/1"
+  ]
+}

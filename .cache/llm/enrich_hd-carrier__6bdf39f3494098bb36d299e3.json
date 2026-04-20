@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for HD Carrier, LLC. The 2025 filings in the docket (May 2025 copper retirement notice and December 2025 order) appear to be unrelated FCC proceedings that were docketed under the same proceeding number rather than filings by HD Carrier itself. No direct evidence of ongoing operations in 2025-2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "HD Carrier, LLC is a small interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), enabling it to obtain telephone numbers directly from the North American Numbering Plan Administrator. The company appears to operate as a VoIP carrier or reseller offering voice services over IP infrastructure.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-241"
+  ]
+}

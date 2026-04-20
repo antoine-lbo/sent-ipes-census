@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "DayStarr is a rural Michigan ISP/VoIP provider focused on residential broadband and voice, not a high-volume messaging sender or CPaaS player, so Sent's unified messaging API and carrier interconnects don't map to their core business."
+}

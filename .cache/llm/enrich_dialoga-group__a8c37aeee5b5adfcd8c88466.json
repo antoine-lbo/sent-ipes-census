@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 16-280 shows a public notice as recently as 2023-11-08, and Dialoga Group's website (dialoga.com) advertises cloud contact center and CPaaS solutions with active product listings as of 2024. The company is a Spain-headquartered provider with US LLC registration active through recent FCC filings.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Dialoga Group offers cloud-based communications services including CPaaS and contact center solutions, providing businesses with voice, SMS, and omnichannel customer engagement tools. The company targets enterprises seeking to integrate communications capabilities into their workflows via APIs and managed services.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-280",
+    "https://www.dialoga.com",
+    "https://www.linkedin.com/company/dialoga-group"
+  ]
+}

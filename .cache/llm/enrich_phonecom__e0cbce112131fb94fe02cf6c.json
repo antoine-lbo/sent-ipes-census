@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Phone.com maintains an active website at phone.com offering cloud-based business phone services, and the FCC docket shows filings as recently as 2025-12-03 (though later filings appear to be unrelated BellSouth/FCC proceedings appended to the docket). Phone.com is a well-known UCaaS brand actively marketed in 2024-2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Phone.com provides cloud-based business phone systems and unified communications services, offering virtual phone numbers, VoIP calling, SMS, video conferencing, and call management features primarily targeted at small businesses and entrepreneurs.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.phone.com",
+    "https://www.linkedin.com/company/phone-com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1012800028880"
+  ]
+}

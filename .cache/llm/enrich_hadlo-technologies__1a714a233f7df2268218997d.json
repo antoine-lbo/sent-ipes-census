@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found confirming Hadlo Technologies, LLC is actively operating in 2025-2026. The FCC docket 18-293 shows a 2018 VoIP numbering authorization application that was granted, and the 2025 filings in the docket appear to be unrelated FCC proceedings (BellSouth copper retirement notice and a 3.7-4.2 GHz waiver order) that were associated with the docket administratively rather than filed by Hadlo. No company website, LinkedIn presence, or industry mentions for Hadlo Technologies could be confirmed.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Hadlo Technologies, LLC filed for FCC Interconnected VoIP numbering authorization in 2018, indicating it operates or planned to operate as an interconnected VoIP provider with direct access to telephone numbers. The company's specific product offerings beyond VoIP telephony services are not publicly documented.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1091300040",
+    "https://www.fcc.gov/ecfs/proceedings/18-293"
+  ]
+}

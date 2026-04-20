@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Electric Lightwave, LLC is a subsidiary of Integra Telecom / Lumen Technologies (formerly CenturyLink). The brand continues to operate as a fiber network and managed services provider in the Pacific Northwest and Western US. Lumen/Integra acquired Electric Lightwave and the brand has been maintained for regional fiber services. FCC docket 18-206 shows filings as recently as 2025, and Lumen Technologies (parent) is an active public company (NYSE: LUMN) with ongoing operations in 2025.",
+  "industry_segment": "Carrier",
+  "product_summary": "Electric Lightwave, LLC is a fiber-based competitive carrier providing enterprise-grade data, voice, and managed network services primarily across the Pacific Northwest and Western United States. It offers dedicated internet access, MPLS, Ethernet, and hosted/interconnected VoIP services to business and enterprise customers.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.electriclightwave.com",
+    "https://www.lumen.com",
+    "https://ecfsapi.fcc.gov/file/10529855604.pdf",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/18-206"
+  ]
+}

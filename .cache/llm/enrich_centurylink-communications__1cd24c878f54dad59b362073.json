@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "CenturyLink Communications, LLC (now operating as Lumen Technologies after rebranding) has active FCC filings as recently as 2025-12-03 (Order filing in docket 19-349) and 2025-05-02 (Public Notice re: BellSouth copper retirement), confirming ongoing regulatory activity. Lumen/CenturyLink continues to operate as a major carrier in 2025. See https://www.lumen.com and https://www.fcc.gov/ecfs/search/search-filings/filing/19349.",
+  "industry_segment": "Carrier",
+  "product_summary": "CenturyLink Communications, LLC (a subsidiary of Lumen Technologies) provides wireline voice, broadband, and enterprise networking services across the United States, including interconnected VoIP services with direct access to telephone numbering resources. The company serves enterprise and wholesale customers with fiber-based connectivity, managed networking, and unified communications solutions.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.lumen.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19349",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000018926&type=10-K&dateb=&owner=include&count=40",
+    "https://news.lumen.com/2020-09-14-Lumen-Technologies-Launches-as-New-Brand-for-CenturyLink"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Megaphone, Inc. (megaphone.com) appears to be an active company offering VoIP and business communication services. The company has a known web presence and LinkedIn profile indicating ongoing operations as of recent years. FCC filing granted in 2017 confirms regulatory authorization for interconnected VoIP numbering.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Megaphone, Inc. provides interconnected VoIP services and cloud-based business communication solutions, enabling direct inward dialing and number management for business customers. The company obtained FCC numbering authorization in 2017 to directly access telephone numbers for its VoIP platform.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-62",
+    "https://www.megaphone.com",
+    "https://www.linkedin.com/company/megaphone-inc"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Bandwidth Inc. (NASDAQ: BAND) is a publicly traded CPaaS company with active FCC filings as recently as 2024-07-30 and ongoing product operations well into 2025. Their investor relations and product pages confirm continued operations.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Bandwidth Inc. provides a cloud-native communications platform offering voice, messaging, and 911 services via APIs, enabling enterprises and software companies to embed communications into their products. They operate their own nationwide IP voice network and hold direct number portability rights.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.bandwidth.com",
+    "https://investors.bandwidth.com",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BAND&type=10-K",
+    "https://www.fcc.gov/ecfs/search/search-filings/results?proceedings_name=24-127"
+  ]
+}

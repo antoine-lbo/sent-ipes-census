@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "partner_candidate",
+  "sent_relevance_reasoning": "Convoso's outbound contact center platform relies heavily on SMS/voice messaging for lead engagement, and Sent's carrier status + unified API could power their messaging layer more cheaply and across richer channels (RCS/WhatsApp/iMessage) than their current CPaaS stack."
+}

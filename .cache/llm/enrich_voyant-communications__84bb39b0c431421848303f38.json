@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Voyant Communications is an active UCaaS/cloud communications provider. Their website (voyant.com) and LinkedIn presence confirm ongoing operations. The FCC docket shows a filing as recently as 2025-12-03, and Voyant is known in the market as a provider of cloud voice and unified communications services to enterprises and channel partners.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Voyant Communications offers cloud-based unified communications and voice services, including hosted PBX, SIP trunking, and SD-WAN solutions, primarily targeting mid-market and enterprise customers through direct and channel partner sales. The company provides interconnected VoIP services with direct number access via FCC authorization.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.voyant.com",
+    "https://www.linkedin.com/company/voyant-communications",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1052215040000",
+    "https://ecfsapi.fcc.gov/file/1052215040000.pdf"
+  ]
+}

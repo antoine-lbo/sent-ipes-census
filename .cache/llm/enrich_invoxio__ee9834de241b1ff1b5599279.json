@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No evidence found of Invoxio, Inc. operating in 2025-2026. The company's only known public record is its FCC Section 52.15(g)(3) interconnected VoIP numbering authorization filings from 2017. No active website, LinkedIn presence, press coverage, or recent industry mentions could be confirmed. The company may have been a short-lived startup or rebranded.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Invoxio, Inc. filed for interconnected VoIP numbering authorization with the FCC in 2017, indicating it was building or operating a VoIP-based communications service. Based on the filing type, the company likely offered hosted or cloud-based voice services requiring direct number access.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-217"
+  ]
+}

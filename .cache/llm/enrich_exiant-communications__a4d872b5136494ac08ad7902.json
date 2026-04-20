@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No evidence found of Exiant Communications LLC operating in 2025-2026. The only public record is the 2017 FCC Section 52.15(g)(3) VoIP numbering authorization filing. No company website, LinkedIn presence, press coverage, or recent industry mentions could be identified to confirm ongoing operations.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Exiant Communications LLC is an interconnected VoIP provider that obtained FCC numbering authorization in 2017, enabling it to obtain telephone numbers directly from the North American Numbering Plan for use in its VoIP services. The company's specific product offerings beyond basic interconnected VoIP are not publicly documented.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-202"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "is_active": true,
+  "activity_signal": "Active FCC docket 25-203 with multiple amendments filed through 2026-03-26, indicating ongoing regulatory engagement and operational intent as an Interconnected VoIP provider.",
+  "industry_segment": "CPaaS",
+  "product_summary": "ActionVox, Inc. is seeking FCC authorization to directly access telephone numbers as an Interconnected VoIP provider, suggesting it offers or plans to offer VoIP-based voice communications services. The company appears to be in the process of establishing direct number portability and assignment capabilities.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25-203"
+  ]
+}

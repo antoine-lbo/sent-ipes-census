@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "A 2024-01-17 comment filing in FCC docket 19-189 indicates some continued engagement with the FCC process, but no public website, LinkedIn presence, press coverage, or other independent evidence of active commercial operations in 2025-2026 could be confirmed. The alias 'The Spartan Group Inc.' adds ambiguity about corporate identity. Insufficient evidence to confirm active status.",
+  "industry_segment": "CPaaS",
+  "product_summary": "The Voice Application Network LLC is an interconnected VoIP provider that obtained FCC numbering authorization to offer voice application services, likely providing hosted or cloud-based voice solutions. The company appears to be a small or niche VoIP operator with limited public market presence.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-189",
+    "https://www.fcc.gov/ecfs/docket/19-189"
+  ]
+}

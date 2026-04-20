@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "PhoenixSoft, Inc. filed an Interconnected VoIP Numbering Authorization application in March 2021 but withdrew it in October 2021. The 2025 filings in the same docket (BellSouth copper retirement notice and a 3.7 GHz order) appear to be unrelated FCC proceedings consolidated under the same docket number, not activity by PhoenixSoft. No independent web presence, product listings, LinkedIn profile, or industry mentions for PhoenixSoft, Inc. as a VoIP/telecom company could be confirmed, leaving current operational status unknown.",
+  "industry_segment": "UCaaS",
+  "product_summary": "PhoenixSoft, Inc. applied to the FCC for Interconnected VoIP numbering authorization, indicating intent to offer VoIP-based communications services, but withdrew the application before authorization was granted. No confirmed commercial product or service offering is publicly documented.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1030326523",
+    "https://www.fcc.gov/ecfs/proceedings/21-80"
+  ]
+}

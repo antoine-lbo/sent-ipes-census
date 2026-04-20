@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "BluIP's website (bluip.com) remains active as of 2025, listing cloud communications and UCaaS products. The company is known in the UCaaS/hosted PBX space and continues to appear in industry directories and partner listings.",
+  "industry_segment": "UCaaS",
+  "product_summary": "BluIP, Inc. provides cloud-based unified communications and hosted VoIP services, including hosted PBX, SIP trunking, and collaboration tools targeted at business customers. The company obtained FCC interconnected VoIP numbering authorization in 2017 to directly access telephone numbers for its services.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.bluip.com",
+    "https://ecfsapi.fcc.gov/file/10623170219085/BluIP%20VoIP%20Numbering%20Application.pdf",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-191"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 25-154 shows active filings through 2025-09-25, with public notices issued as recently as 2025-08-25 and 2025-09-25. Ritter Communications operates at rittercommunications.com as a regional fiber and broadband provider in Arkansas and surrounding states.",
+  "industry_segment": "Carrier",
+  "product_summary": "Ritter Communications (operating also as RightFiber) is a regional telecommunications carrier based in Arkansas offering fiber broadband, voice, and managed services to residential and business customers. The company is seeking FCC Interconnected VoIP numbering authorization to directly obtain telephone numbers for its VoIP services.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.rittercommunications.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25154",
+    "https://www.rightfiber.com"
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "Voxtell is a small interconnected VoIP provider focused on voice/numbering rather than high-volume messaging, so it's adjacent legacy-voice territory rather than a natural fit for Sent's unified messaging API and carrier-routing moat."
+}

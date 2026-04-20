@@ -1,0 +1,14 @@
+{
+  "is_active": true,
+  "activity_signal": "Zoom Voice Communications, Inc. is a subsidiary of Zoom Video Communications, Inc. (NASDAQ: ZM), which continues to operate its Zoom Phone UCaaS product as of 2025. The FCC docket 20-419 shows a latest filing dated 2025-12-03, and Zoom Phone remains an actively marketed product on zoom.com. Zoom obtained FCC Interconnected VoIP numbering authorization (granted ~2021) to directly obtain telephone numbers for its Zoom Phone service.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Zoom Voice Communications, Inc. is the FCC-licensed VoIP entity of Zoom Video Communications, providing cloud-based business phone services (Zoom Phone) with direct number provisioning, calling, SMS, and PSTN connectivity integrated into the broader Zoom unified communications platform.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.zoom.com/en/products/zoom-phone/",
+    "https://ecfsapi.fcc.gov/file/1209162273009/Zoom%20Voice%20Communications%20VoIP%20Numbering%20Application.pdf",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-419",
+    "https://investors.zoom.us/",
+    "https://www.linkedin.com/company/zoom-video-communications"
+  ]
+}

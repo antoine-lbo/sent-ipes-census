@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 18-204 shows a filing as recently as 2025-12-03, indicating the entity remains active in regulatory proceedings. The company also filed an Interconnected VoIP numbering authorization that was granted in 2018 and continues to appear in FCC records through 2025.",
+  "industry_segment": "Carrier",
+  "product_summary": "Enhanced Communications of Northern New England, Inc. d/b/a Consolidated Long Distance is a regional telecommunications carrier providing interconnected VoIP and long-distance voice services primarily in northern New England. The company holds FCC numbering authorization to offer VoIP-based telephone services to end users.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/18-204",
+    "https://www.fcc.gov/ecfs/docket/18-204"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No evidence found of Whisl Telecom, LLC operating in 2025-2026. The FCC docket 20-247 shows only a single filing from 2020-07-23 with no subsequent order or withdrawal, and no public web presence, LinkedIn profile, or industry mentions for this company could be confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Whisl Telecom, LLC filed for Interconnected VoIP numbering authorization with the FCC in 2020, indicating intent to provide VoIP-based telecommunications services. No further details about their specific product offerings are publicly available.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-247"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No evidence found of 200 Networks, LLC operating in 2025-2026. The FCC docket 20-244 shows only a single filing from 2020-07-23 with no subsequent order or withdrawal, and no branded product, website, or industry mentions could be confirmed for this entity.",
+  "industry_segment": "CPaaS",
+  "product_summary": "200 Networks, LLC filed for Interconnected VoIP numbering authorization with the FCC in 2020, suggesting intent to provide VoIP-based communications services. No further product details or public-facing offerings have been identified.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20244"
+  ]
+}

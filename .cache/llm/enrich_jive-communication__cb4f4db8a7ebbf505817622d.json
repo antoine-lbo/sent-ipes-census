@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Jive Communications was acquired by LogMeIn in 2018 and rebranded as GoTo Connect (part of GoTo Group). GoTo Connect continues to operate as an active UCaaS product in 2025. See https://www.goto.com/connect and https://www.businesswire.com/news/home/20180116005722/en/LogMeIn-Acquires-Jive-Communications",
+  "industry_segment": "UCaaS",
+  "product_summary": "Jive Communications (now GoTo Connect) provides cloud-based unified communications and VoIP phone systems, offering hosted PBX, video conferencing, and collaboration tools primarily to small and mid-sized businesses. The platform enables direct number provisioning via interconnected VoIP numbering authorization.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.goto.com/connect",
+    "https://www.businesswire.com/news/home/20180116005722/en/LogMeIn-Acquires-Jive-Communications",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-154",
+    "https://jive.com"
+  ]
+}

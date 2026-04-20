@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Opentact.com website is live as of 2025, offering CPaaS/VoIP API services. FCC numbering authorization granted (docket 21-305, last PN 2022-12-02) confirms active telecom operations. Company appears in developer/CPaaS community references.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Opentact, Inc. provides a cloud-based CPaaS platform offering programmable VoIP, SIP trunking, and telephony APIs enabling developers and businesses to embed voice and messaging capabilities into their applications. The company holds FCC Interconnected VoIP numbering authorization, allowing direct number provisioning.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.opentact.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10716220522498",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=21-305"
+  ]
+}

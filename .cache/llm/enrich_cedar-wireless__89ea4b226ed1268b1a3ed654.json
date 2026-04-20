@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC application for Interconnected VoIP Numbering Authorization was withdrawn on 2024-04-30, suggesting the company abandoned its VoIP numbering pursuit. No independent web presence, LinkedIn profile, news coverage, or other evidence of active operations in 2025-2026 could be confirmed for Cedar Wireless, Inc. The withdrawal of the FCC filing and absence of corroborating sources leaves operational status uncertain.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Cedar Wireless, Inc. appears to have been pursuing Interconnected VoIP services, seeking FCC numbering authorization to provide voice-over-IP communications. No detailed product portfolio or active service offerings have been publicly documented.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-117"
+  ]
+}

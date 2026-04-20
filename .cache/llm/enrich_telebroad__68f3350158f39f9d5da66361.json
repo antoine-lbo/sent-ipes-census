@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Telebroad.com is an active website offering cloud-based VoIP PBX services; FCC docket 20-175 shows filings as recently as 2020 and the company maintains a public web presence with product offerings as of 2024-2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Telebroad offers cloud-hosted VoIP PBX and unified communications services for businesses, including virtual phone systems, auto-attendants, and mobile integration. Their platform targets small and mid-sized businesses seeking hosted telephony without on-premise hardware.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.telebroad.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-175",
+    "https://www.linkedin.com/company/telebroad"
+  ]
+}

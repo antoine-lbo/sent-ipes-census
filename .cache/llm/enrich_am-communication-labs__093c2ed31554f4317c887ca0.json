@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 24-628 shows active filings through 2025-04-28, with a public notice issued 2025-03-25 for AM Communication Labs Inc.'s Interconnected VoIP Numbering Authorization application, indicating ongoing regulatory engagement in 2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "AM Communication Labs Inc. is an interconnected VoIP provider seeking direct access to telephone numbers under FCC Section 52.15(g)(3), likely offering cloud-based voice communication services or VoIP infrastructure solutions. The company appears to be in early-stage deployment of numbering-enabled VoIP services.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1030006803",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=24-628"
+  ]
+}

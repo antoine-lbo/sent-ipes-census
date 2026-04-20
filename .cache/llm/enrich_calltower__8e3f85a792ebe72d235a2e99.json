@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "CallTower's FCC VoIP numbering authorization application was filed 2024-11-08 (docket 24-627) and remains active with latest activity 2025-09-25. CallTower's website (calltower.com) and LinkedIn confirm ongoing operations, product launches, and partnerships in 2024-2025, including Microsoft Teams Direct Routing, Cisco Webex, and UCaaS offerings.",
+  "industry_segment": "UCaaS",
+  "product_summary": "CallTower is a cloud-based unified communications provider offering hosted Microsoft Teams Direct Routing, Cisco Webex Calling, Zoom Phone, and contact center solutions. It delivers integrated voice, collaboration, and connectivity services primarily to mid-market and enterprise customers globally.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.calltower.com",
+    "https://www.linkedin.com/company/calltower",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1110823523085",
+    "https://ecfsapi.fcc.gov/file/1110823523085.pdf"
+  ]
+}

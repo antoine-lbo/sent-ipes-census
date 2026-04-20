@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found that CallWorks Corporation is actively operating in 2025-2026. The FCC docket 19-142 filings from 2025 (BellSouth copper retirement notice and 3.7 GHz waiver order) appear to be unrelated proceedings that landed in the same docket view and do not reference CallWorks. The company's own filings are limited to 2019, and no website, LinkedIn presence, press coverage, or product listings for 'CallWorks Corporation' could be confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "CallWorks Corporation applied for FCC Interconnected VoIP numbering authorization in 2019, indicating it offers or planned to offer VoIP-based communications services with direct number access. The company appears to be a small VoIP provider seeking to obtain telephone numbers directly rather than through a carrier intermediary.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-142",
+    "https://www.fcc.gov/ecfs/document/1041723020857/1"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "MetTel (Manhattan Telecommunications Corporation) maintains an active web presence at mettel.net and is widely recognized as a major enterprise telecom and managed services provider. As of 2024-2025, MetTel continues to win government and enterprise contracts, including GSA and DoD awards, confirming ongoing operations.",
+  "industry_segment": "UCaaS",
+  "product_summary": "MetTel (Manhattan Telecommunications Corporation) provides unified communications, managed network services, SD-WAN, and VoIP solutions primarily to enterprise and government clients. The company acts as a full-service telecom provider offering voice, data, mobility, and cloud communications under a single managed services umbrella.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.mettel.net",
+    "https://www.linkedin.com/company/mettel",
+    "https://www.gsa.gov/about-us/newsroom/news-releases/mettel",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-134"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "The FCC application (docket 21-34) was withdrawn on 2021-06-02, indicating the company did not complete its Interconnected VoIP numbering authorization. Subsequent filings in the docket appear to be unrelated regulatory proceedings (BellSouth copper retirement, C-band waivers, congressional correspondence) rather than Yodel Technologies activity. No independent web presence, LinkedIn profile, or industry mentions for 'Yodel Technologies, LLC' as a VoIP/CPaaS provider could be confirmed, leaving active status uncertain.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Yodel Technologies, LLC applied for FCC Interconnected VoIP numbering authorization, suggesting it intended to offer VoIP-based communications services, likely in the CPaaS or hosted voice space. No confirmed commercial product or service offering has been identified beyond this withdrawn application.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1020135978",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=21-34"
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "Mitel is a legacy enterprise UCaaS/hosted PBX vendor focused on voice and collaboration, not high-volume application messaging, so Sent's unified messaging API and carrier-routing moat don't map cleanly to their business motion."
+}

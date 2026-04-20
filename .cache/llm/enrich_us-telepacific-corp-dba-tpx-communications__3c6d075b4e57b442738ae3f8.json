@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "TPx Communications (tpx.com) continues to operate as of 2025; the company has an active website, ongoing FCC filings as recently as 2025-12-03 in docket 21-268, and is a well-known UCaaS/managed services provider with documented presence in industry coverage through 2024-2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "TPx Communications offers unified communications as a service (UCaaS), managed IT, SD-WAN, and business internet solutions primarily targeting mid-market and enterprise customers across the United States. The company provides hosted voice, collaboration tools, and managed network services under the TPx brand.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.tpx.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1061720220000",
+    "https://www.linkedin.com/company/tpx-communications",
+    "https://www.crunchbase.com/organization/telepacific-communications"
+  ]
+}

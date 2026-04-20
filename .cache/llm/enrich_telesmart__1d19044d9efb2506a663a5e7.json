@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found that TeleSmart, Inc. is currently operating in 2025-2026. The FCC docket 17-125 remains pending with the most recent substantive activity from 2018; the 2025-06-10 public notice appears to be an unrelated DOCOMO Pacific filing appearing in the same docket feed. No verifiable company website, LinkedIn presence, or industry mentions for TeleSmart, Inc. as an active VoIP provider could be confirmed.",
+  "industry_segment": "CPaaS",
+  "product_summary": "TeleSmart, Inc. filed for FCC Interconnected VoIP numbering authorization under Section 52.15(g)(3), indicating it sought direct access to telephone numbers to provide interconnected VoIP services. The company appears to be a small VoIP provider or reseller seeking to obtain numbering resources independently rather than through a carrier intermediary.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-125",
+    "https://www.fcc.gov/ecfs/docket/17-125"
+  ]
+}

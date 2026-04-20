@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found for IP Networked Services, Inc. operating in 2025-2026. The FCC docket shows a 2020 VoIP numbering authorization application (granted) and a latest filing date of 2025-12-03, but the recent filings listed are unrelated FCC proceedings (BellSouth copper retirement notice, 3.7-4.2 GHz earth station waivers) that appear to be docket artifacts rather than filings by this company. No company website, LinkedIn profile, or industry mentions could be confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "IP Networked Services, Inc. is an interconnected VoIP provider that obtained FCC numbering authorization in 2020, enabling it to obtain telephone numbers directly from the North American Numbering Plan administrator. The company appears to offer IP-based voice communications services, though the specific product portfolio and customer base are not publicly documented.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1090927963",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=20-297"
+  ]
+}

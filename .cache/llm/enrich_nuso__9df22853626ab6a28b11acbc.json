@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "NUSO, LLC has a latest FCC filing dated 2025-12-03 and an active web presence at nuso.cloud offering UCaaS and CCaaS services. The company is known in the telecom reseller/UCaaS market and has ongoing FCC docket activity through 2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "NUSO, LLC is a cloud communications provider offering UCaaS, CCaaS, and CPaaS solutions including hosted voice, contact center, and messaging services primarily through a channel partner model. They provide white-label and branded communications platforms to resellers and enterprise customers.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://nuso.cloud",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20201019",
+    "https://www.linkedin.com/company/nuso-llc"
+  ]
+}

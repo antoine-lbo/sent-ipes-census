@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "IntelePeer's website (intelepeer.com) and LinkedIn presence confirm active operations in 2025. The company has been actively marketing its AI-powered communications platform and CPaaS solutions, with recent industry coverage and product announcements in 2024-2025. FCC latest filing date of 2025-12-03 also indicates continued regulatory engagement.",
+  "industry_segment": "CPaaS",
+  "product_summary": "IntelePeer offers a cloud-based Communications Platform as a Service (CPaaS) that enables enterprises to integrate AI-driven voice, messaging, and omnichannel communications into their business workflows and applications. Their platform, branded as Atmosphere, provides programmable communications APIs, contact center integrations, and intelligent automation capabilities.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.intelepeer.com",
+    "https://www.linkedin.com/company/intelepeer",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-356",
+    "https://www.crunchbase.com/organization/intelepeer"
+  ]
+}

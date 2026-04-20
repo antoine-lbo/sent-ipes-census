@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 25-155 shows an Interconnected VoIP Numbering Authorization application filed 2025-04-01, supplemented 2025-04-28, and granted per public notice 2025-06-10, confirming active regulatory engagement in 2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Cornfield Voice LLC is an interconnected VoIP provider that has obtained FCC numbering authorization under Section 52.15(g)(3), enabling it to directly access telephone numbers for VoIP-based voice services. The company appears to be an early-stage provider likely offering hosted or cloud-based voice communications.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25-155",
+    "https://www.fcc.gov/ecfs/docket/25-155"
+  ]
+}

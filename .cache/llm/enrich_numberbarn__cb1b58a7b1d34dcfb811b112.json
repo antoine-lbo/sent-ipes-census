@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 19-99 shows filings as recently as 2025-09-02, and the NumberBarn website (numberbarn.com) is a known active consumer/SMB phone number marketplace. Public notices issued through late 2024 confirm ongoing regulatory engagement.",
+  "industry_segment": "CPaaS",
+  "product_summary": "NumberBarn is an online marketplace that allows individuals and businesses to search, purchase, park, and port phone numbers, including vanity and toll-free numbers. It provides self-serve number management tools and VoIP-based call forwarding and voicemail services.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.numberbarn.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-99",
+    "https://ecfsapi.fcc.gov/file/10410099999999.pdf"
+  ]
+}

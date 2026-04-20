@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Telnyx is a well-known CPaaS provider actively operating as of 2025; their website telnyx.com is live, they have published blog posts and product updates in 2024-2025, and they are widely covered in industry media as an active competitor to Twilio and Bandwidth.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Telnyx is a cloud communications platform offering programmable voice, SMS, SIP trunking, elastic SIP, messaging, fax, and networking APIs to developers and enterprises. They operate their own global IP network and provide direct carrier interconnections, enabling businesses to build real-time communications applications.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://telnyx.com",
+    "https://www.linkedin.com/company/telnyx",
+    "https://techcrunch.com/2021/09/14/telnyx-raises-500m-at-a-1-8b-valuation/",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1051523400968"
+  ]
+}

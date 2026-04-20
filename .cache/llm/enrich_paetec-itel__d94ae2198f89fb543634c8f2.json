@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 20-416 shows active filings through November 2023, with public notices issued as recently as 2023-11-08. PAETEC iTEL is a subsidiary entity connected to PAETEC Communications (acquired by Windstream in 2011), and the continued FCC VoIP numbering authorization filings indicate ongoing regulatory maintenance of telecom operations under the Windstream/PAETEC umbrella.",
+  "industry_segment": "UCaaS",
+  "product_summary": "PAETEC iTEL, LLC is a subsidiary VoIP and telecommunications entity associated with the PAETEC Communications brand, offering interconnected VoIP services and numbering resources to business customers. It operates under the broader Windstream Communications corporate family following PAETEC's 2011 acquisition, providing hosted voice and unified communications solutions primarily to enterprise and mid-market clients.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-416",
+    "https://www.windstream.com",
+    "https://en.wikipedia.org/wiki/PAETEC_Communications",
+    "https://lermansenter.com"
+  ]
+}

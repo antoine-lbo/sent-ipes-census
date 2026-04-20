@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for RadiantIQ LLC. The 2025 filings in the docket (May 2025 copper retirement notice, December 2025 order) appear to be unrelated proceedings consolidated in the same FCC docket number (20-119) rather than filings by RadiantIQ itself. The company's own filings are limited to 2020, and no branded product, press coverage, or corporate website can be confirmed.",
+  "industry_segment": "CPaaS",
+  "product_summary": "RadiantIQ LLC filed for FCC Interconnected VoIP numbering authorization in 2020, indicating it intended to provide VoIP-based communications services with direct access to telephone numbers. No further public product details or commercial offerings have been identified.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/results?proceedings_name=20-119&q=%22RadiantIQ%22",
+    "https://ecfsapi.fcc.gov/file/10312049925765/RadiantIQ%20LLC%20VoIP%20Numbering%20Application.pdf"
+  ]
+}

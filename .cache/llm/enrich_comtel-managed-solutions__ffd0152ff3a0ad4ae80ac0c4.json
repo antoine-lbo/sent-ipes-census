@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "The FCC docket shows a 2020 VoIP numbering authorization application that was granted, and a latest filing date of 2025-12-03, but the 2025 filings (BellSouth copper retirement notice and 3.7-4.2 GHz earth station waiver order) appear to be unrelated FCC proceedings that were merely associated with the same docket number, not evidence of Comtel Managed Solutions' own activity. No independent web presence, LinkedIn profile, or industry mentions for Comtel Managed Solutions, LLC could be confirmed, making active status uncertain.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Comtel Managed Solutions, LLC is an interconnected VoIP provider that obtained FCC numbering authorization in 2020, suggesting it offers managed voice and communications services over IP networks. The company appears to be a small managed solutions provider delivering VoIP-based telephony services to business customers.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1008577418",
+    "https://www.fcc.gov/ecfs/docket/20-336"
+  ]
+}

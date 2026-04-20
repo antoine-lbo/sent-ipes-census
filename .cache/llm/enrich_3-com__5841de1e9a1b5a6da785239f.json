@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for '3 Com, LLC' as a VoIP/telecom entity distinct from the legacy 3Com Corporation (networking hardware, acquired by HP in 2010). The FCC docket 23-130 shows a 2023 application and a 2023-10-31 comment filing, but no evidence of active operations in 2024-2025 can be confirmed from available sources.",
+  "industry_segment": "CPaaS",
+  "product_summary": "3 Com, LLC appears to be a small interconnected VoIP provider that filed for FCC numbering authorization in 2023, seeking the ability to obtain telephone numbers directly from the North American Numbering Plan administrator for VoIP services. No detailed product information is publicly available.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10308170017832",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=23-130"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC docket 17-88 has been pending since 2017 with no order or withdrawal; latest activity on 2024-12-16 appears to be a public notice related to a different company (Backbone Communications Inc.), not direct activity by Freeway Communications. No independent web presence, LinkedIn profile, or recent industry mention found to confirm current operations in 2025-2026.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Freeway Communications, LLC applied to the FCC for Interconnected VoIP numbering authorization under Section 52.15(g)(3), indicating it sought to provide VoIP-based voice services with direct access to telephone numbers. The company's specific product offerings and customer base remain unclear from available public records.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-88"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC application granted circa mid-2023 based on public notices, but no independent web presence, press coverage, or product listings for Vested Networks LLC can be confirmed for 2025-2026. Insufficient evidence to assert ongoing operations.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Vested Networks, LLC is an interconnected VoIP provider that obtained FCC numbering authorization to directly access telephone numbers, likely offering hosted voice or VoIP services to business customers. The company's specific product portfolio is not publicly documented beyond its FCC filing activity.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1011879218048",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=22-358"
+  ]
+}

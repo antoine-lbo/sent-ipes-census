@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for Number Sentry, LLC. The 2025 filings in the docket (2025-05-02 and 2025-12-03) appear to be unrelated proceedings (BellSouth copper retirement and 3.7 GHz waiver orders) that were docketed under the same proceeding number, not evidence of Number Sentry activity. No direct evidence of ongoing operations in 2025-2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Number Sentry, LLC is an interconnected VoIP provider that applied for direct access to telephone numbers under FCC Section 52.15(g)(3), suggesting it offers VoIP-based communications services or number management solutions. The company's name implies a focus on telephone number monitoring, porting, or fraud-prevention services.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1230009912",
+    "https://www.fcc.gov/ecfs/proceedings/22-22"
+  ]
+}

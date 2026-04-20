@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No public web presence, press coverage, or regulatory history found beyond this pending FCC docket 26-76 filed 2026-03-28 with latest activity 2026-04-08. Insufficient evidence to confirm active operations.",
+  "industry_segment": "Carrier",
+  "product_summary": "Knot Networks, LLC appears to be a telecommunications carrier or network services provider seeking numbering resources or related authorizations via FCC Section 52.15(g)(3) filing, though specific product details are not publicly available.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing?q=26-76"
+  ]
+}

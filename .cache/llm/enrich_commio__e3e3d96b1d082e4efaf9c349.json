@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Commio (commio.com) is an active CPaaS provider as of 2024-2025, offering cloud-based voice and messaging APIs. Their website and LinkedIn presence confirm ongoing operations, product updates, and customer activity well into 2024.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Commio is a CPaaS company providing programmable voice (SIP trunking, call termination/origination) and SMS/messaging APIs to developers, enterprises, and communications service providers. They offer direct number provisioning and carrier-grade routing through a self-service platform.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://commio.com",
+    "https://www.linkedin.com/company/commio",
+    "https://fcc.report/ECFS/16-196"
+  ]
+}

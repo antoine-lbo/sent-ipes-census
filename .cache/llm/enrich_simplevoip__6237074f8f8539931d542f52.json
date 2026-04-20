@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC docket 23-408 shows a pending application filed 2023-11-10 with latest activity 2024-12-16, but no order or approval has been issued. No independent web presence, LinkedIn profile, or industry mentions for 'SimpleVoip, LLC' could be confirmed to establish active operations in 2025-2026. The 2024-12-16 filing appears to be a public notice referencing a different company (Backbone Communications Inc.), not direct activity by SimpleVoip. Insufficient evidence to confirm active status.",
+  "industry_segment": "UCaaS",
+  "product_summary": "SimpleVoip, LLC is an interconnected VoIP provider seeking direct numbering authorization from the FCC under Section 52.15(g)(3), indicating it offers or intends to offer VoIP-based voice services to end users. The specific product portfolio and customer base are not publicly documented beyond the FCC filing.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1110023408",
+    "https://www.fcc.gov/ecfs/docket/23-408"
+  ]
+}

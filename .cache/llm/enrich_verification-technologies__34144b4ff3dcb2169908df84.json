@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC docket 24-132 shows an Interconnected VoIP Numbering Authorization application filed 2024-04-19 and granted by mid-2024, with the latest public notice dated 2024-08-16. However, no independent web presence, LinkedIn profile, press coverage, or product information for 'Verification Technologies, LLC' could be confirmed to establish ongoing operations into 2025-2026. The company name suggests identity verification or call authentication services, but no corroborating evidence was found.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Verification Technologies, LLC appears to be a newly authorized Interconnected VoIP provider, likely offering voice or communications-based verification services. The company obtained FCC numbering authorization in 2024, suggesting it intends to operate VoIP services potentially related to identity or call verification.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/24-132",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=24-132"
+  ]
+}

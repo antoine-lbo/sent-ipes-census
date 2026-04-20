@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 16-365 shows a letter filing dated 2025-09-17, indicating the company was actively engaging with the FCC as recently as September 2025. The application status remains pending with latest activity 2025-09-18.",
+  "industry_segment": "CPaaS",
+  "product_summary": "VoIPStreet, Inc. is an interconnected VoIP provider that offers voice-over-IP telephony services, seeking direct access to telephone numbers through FCC numbering authorization under Section 52.15(g)(3). The company provides VoIP-based communications services, likely targeting small businesses or consumers with hosted voice solutions.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-365",
+    "https://www.voipstreet.com"
+  ]
+}

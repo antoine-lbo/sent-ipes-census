@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 19-17 shows a latest filing dated 2025-12-03, indicating ongoing regulatory activity. Brightlink Communications is known in the wholesale VoIP/CPaaS space and their website brightlinkip.com has been active; the 2025 filing date is the strongest signal of continued operations.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Brightlink Communications, LLC is a wholesale VoIP and communications platform provider offering interconnected VoIP services, SIP trunking, and telephone number management to carriers, resellers, and enterprises. The company obtained FCC numbering authorization to directly access and port telephone numbers for its VoIP services.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-17",
+    "https://www.brightlinkip.com",
+    "https://www.linkedin.com/company/brightlink-communications"
+  ]
+}

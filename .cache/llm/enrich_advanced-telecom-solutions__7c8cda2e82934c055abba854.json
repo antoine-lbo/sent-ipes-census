@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "The FCC docket 17-342 was granted in 2018 for interconnected VoIP numbering authorization. The 2025 filings in the docket (2025-05-02 and 2025-12-03) appear to be unrelated proceedings (BellSouth copper retirement and 3.7-4.2 GHz waiver orders) that were docketed alongside this record rather than actions by Advanced Telecom Solutions, LLC itself. No independent web presence, branded product, press coverage, or recent industry mention for Advanced Telecom Solutions, LLC could be confirmed, making active status uncertain.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Advanced Telecom Solutions, LLC is an interconnected VoIP provider that obtained FCC numbering authorization in 2018, enabling it to directly obtain telephone numbers and offer VoIP-based voice services. The company appears to target business customers with hosted or managed voice communications solutions.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-342",
+    "https://www.fcc.gov/ecfs/document/1011010003/1"
+  ]
+}

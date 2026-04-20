@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Alaska Communications Internet, LLC has a latest FCC filing dated 2025-12-03, indicating continued regulatory activity. Alaska Communications (parent company) is a well-known Alaskan telecom provider with an active web presence at alaskacommunications.com offering broadband and VoIP services as of 2025.",
+  "industry_segment": "Carrier",
+  "product_summary": "Alaska Communications Internet, LLC is a subsidiary of Alaska Communications Systems Group that provides interconnected VoIP and broadband internet services primarily to residential and business customers in Alaska. The entity holds FCC numbering authorization to assign telephone numbers to VoIP subscribers.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.alaskacommunications.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-117",
+    "https://www.linkedin.com/company/alaska-communications"
+  ]
+}

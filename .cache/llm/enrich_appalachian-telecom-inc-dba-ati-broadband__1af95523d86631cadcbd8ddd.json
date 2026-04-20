@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "ATI Broadband (atibroadband.com) appears to be an active regional broadband and telecom provider in Appalachian regions; the FCC docket shows filings as recently as 2025 (though the 2025 entries relate to BellSouth copper retirement and C-band waivers, not ATI directly). The company's withdrawal of its VoIP numbering application in 2021 suggests it may have pursued numbering through other means rather than ceasing operations. Regional ISP/telecom presence consistent with ongoing operations.",
+  "industry_segment": "Carrier",
+  "product_summary": "Appalachian Telecom, Inc. DBA ATI Broadband is a regional telecommunications and broadband provider serving communities in the Appalachian region, offering internet access and related connectivity services. The company filed for Interconnected VoIP numbering authorization in 2021, indicating it provides or planned to provide VoIP-based voice services alongside its broadband offerings.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21133",
+    "https://atibroadband.com",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=21-133"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No evidence of current operations found beyond FCC filings (last substantive activity 2020-04-14 letter). No identifiable public website, LinkedIn presence, or industry mentions for Inter Vista Networking, Inc. as of 2025. The alias 'Invoxio' may indicate a rebranding but no corroborating active presence confirmed.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Inter Vista Networking, Inc. is an interconnected VoIP provider that applied for FCC numbering authorization under Section 52.15(g)(3), indicating it offers or planned to offer VoIP telephony services requiring direct access to telephone numbers. The company appears to be a small VoIP/CPaaS operator with limited public footprint.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-44",
+    "https://www.fcc.gov/ecfs/docket/17-44"
+  ]
+}

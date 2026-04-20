@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 21-454 remains pending with latest activity recorded on 2025-06-10, indicating the application is still live and the company has not withdrawn. No order has been issued, suggesting ongoing regulatory engagement.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Bare Telecom, LLC is an interconnected VoIP provider seeking FCC numbering authorization under Section 52.15(g)(3), indicating it offers or plans to offer VoIP-based voice services with direct number access. The company appears to be an early-stage or niche telecom operator targeting VoIP numbering capabilities.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1116021017085",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=21-454"
+  ]
+}

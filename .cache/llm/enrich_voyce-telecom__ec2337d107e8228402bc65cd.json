@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "Only evidence is a single FCC Interconnected VoIP Numbering Authorization application filed 2023-05-31 (Docket 23-200), which remains pending with no subsequent filings, orders, or withdrawals. No corroborating web presence, LinkedIn profile, press coverage, or product listings found to confirm active operations in 2025-2026.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Voyce Telecom LLC appears to be an early-stage interconnected VoIP provider seeking direct number access from the FCC, likely intending to offer voice over IP telephony services. No public product details or customer-facing offerings have been identified beyond the regulatory filing.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10531220547513",
+    "https://rothlaw.com"
+  ]
+}

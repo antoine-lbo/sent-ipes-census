@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for VoIP Stir PR, LLC. The FCC docket 23-409 remains pending with latest activity on 2024-05-02 and no order or withdrawal filed, indicating the application is unresolved. Insufficient evidence to confirm active operations in 2025-2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "VoIP Stir PR, LLC is an applicant seeking FCC interconnected VoIP numbering authorization under Section 52.15(g)(3), suggesting it intends to provide VoIP-based communications services, likely in Puerto Rico given the 'PR' designation. No publicly available product details or service offerings have been identified.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/23-409"
+  ]
+}
