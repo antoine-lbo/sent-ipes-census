@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Active FCC docket 25-297 with latest activity on 2026-03-27, and Comcast Phone of California, LLC is a subsidiary of Comcast Corporation, a publicly traded major US telecommunications provider actively offering Xfinity Voice and business phone services in California as of 2025-2026.",
+  "industry_segment": "Carrier",
+  "product_summary": "Comcast Phone of California, LLC is a subsidiary of Comcast Corporation that provides interconnected VoIP telephone services to residential and business customers in California under the Xfinity brand, including local and long-distance voice services delivered over Comcast's cable broadband network.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25297",
+    "https://www.xfinity.com/voice",
+    "https://corporate.comcast.com/",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=comcast&CIK=&type=10-K&dateb=&owner=include&count=40"
+  ]
+}

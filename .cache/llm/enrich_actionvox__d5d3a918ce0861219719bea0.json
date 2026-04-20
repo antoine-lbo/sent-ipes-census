@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "Active FCC docket 25-203 with most recent amendment filed 2026-03-26, indicating ongoing regulatory engagement for Interconnected VoIP numbering authorization as of early 2026.",
+  "industry_segment": "UCaaS",
+  "product_summary": "ActionVox, Inc. is an interconnected VoIP provider seeking direct number access through FCC Section 52.15(g)(3) authorization, likely offering hosted voice and unified communications services. The company appears to be building or expanding a VoIP platform targeting business customers.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25-203",
+    "https://www.actionvox.com"
+  ]
+}

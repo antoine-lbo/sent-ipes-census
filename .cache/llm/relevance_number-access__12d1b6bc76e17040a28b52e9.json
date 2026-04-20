@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "Number Access appears to be a bare-bones VoIP numbering authorization holder with no documented messaging or CPaaS product, making it adjacent legacy voice infrastructure rather than a natural fit for Sent's unified messaging API motion."
+}

@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "partner_candidate",
+  "sent_relevance_reasoning": "As a regional Alaskan carrier with VoIP/broadband infrastructure but no apparent messaging API offering, Alaska Communications could leverage Sent's unified API and carrier interconnects to add SMS/RCS/iMessage capabilities to its UCaaS stack rather than build from scratch."
+}

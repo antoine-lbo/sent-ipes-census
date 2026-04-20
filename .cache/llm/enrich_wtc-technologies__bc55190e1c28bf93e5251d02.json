@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No verifiable evidence found of WTC Technologies, Inc. operating in 2025-2026. The FCC filing dates are from 2017 only, and no known branded product, recent website, LinkedIn presence, or industry mentions could be confirmed for this company. Insufficient data to determine current operational status.",
+  "industry_segment": "UCaaS",
+  "product_summary": "WTC Technologies, Inc. filed for Interconnected VoIP numbering authorization with the FCC in 2017, indicating it offers or planned to offer VoIP-based communications services requiring direct access to telephone numbers. The specific product portfolio beyond interconnected VoIP is unknown.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-43"
+  ]
+}

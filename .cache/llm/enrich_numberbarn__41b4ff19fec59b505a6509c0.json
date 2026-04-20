@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC filing activity as recently as 2025-09-02 (latest supplement) and active public notices through November 2024 confirm ongoing operations. NumberBarn.com is a known active consumer/SMB phone number marketplace with a live website offering number search, porting, and VoIP services.",
+  "industry_segment": "CPaaS",
+  "product_summary": "NumberBarn is an online marketplace and VoIP service provider that allows individuals and businesses to search, purchase, park, and port phone numbers, including vanity and toll-free numbers, with optional voice and SMS features. The company operates as an interconnected VoIP provider seeking direct access to telephone number resources from the North American Numbering Plan.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.numberbarn.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-99",
+    "https://www.linkedin.com/company/numberbarn"
+  ]
+}

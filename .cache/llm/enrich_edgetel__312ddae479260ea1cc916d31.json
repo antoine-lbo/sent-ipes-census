@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "A 2024-09-26 letter filing with the FCC indicates some continued regulatory engagement, but no public website, LinkedIn presence, press releases, or industry mentions for EdgeTel, LLC could be confirmed to establish active commercial operations in 2025-2026. The filing may reflect administrative correspondence rather than active service expansion.",
+  "industry_segment": "CPaaS",
+  "product_summary": "EdgeTel, LLC is an interconnected VoIP provider authorized under FCC Section 52.15(g)(3) to obtain telephone numbers directly from numbering administrators, suggesting it offers VoIP-based communications services. The company's specific product offerings and customer base are not publicly documented.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/18-138",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=18-138"
+  ]
+}

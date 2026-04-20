@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Vonage was acquired by Ericsson in 2022 and continues to operate as a brand under Ericsson. Vonage's CPaaS and UCaaS products remain active in 2025 per Ericsson's product pages and industry coverage (vonage.com, ericsson.com). FCC docket shows filings as recently as 2025-12-03.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Vonage (now part of Ericsson) offers a cloud communications platform spanning CPaaS APIs (voice, SMS, video), UCaaS (Vonage Business Communications), and CCaaS solutions. Its API platform enables developers and enterprises to embed real-time communications into applications.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.vonage.com",
+    "https://www.ericsson.com/en/portfolio/vonage",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-49",
+    "https://www.crunchbase.com/organization/vonage"
+  ]
+}

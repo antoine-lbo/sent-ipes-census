@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Active FCC Section 52.15(g)(3) Interconnected VoIP Numbering Authorization application filed 2026-02-04 with supplement filed 2026-03-12, indicating ongoing regulatory pursuit of direct number access as of early 2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Sent, Inc. appears to be a CPaaS or messaging platform provider seeking direct interconnected VoIP numbering authority, likely to support programmatic SMS or voice communications services for businesses. The company is in the process of obtaining FCC authorization to directly access telephone numbers for its platform.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/26-35",
+    "https://www.sent.dm",
+    "https://www.linkedin.com/company/sent-inc"
+  ]
+}

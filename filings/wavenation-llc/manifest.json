@@ -11,5 +11,6 @@
   "application_status_signal": "Public notices issued, presumed granted (last PN 2021-02-05)",
   "law_firms": [],
   "attorneys": [],
-  "filing_count": 7
+  "filing_count": 7,
+  "no_application_filing_found": false
 }

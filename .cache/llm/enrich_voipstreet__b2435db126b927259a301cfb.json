@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 16-365 shows a letter filing dated 2025-09-17, indicating the company is still actively maintaining its Interconnected VoIP numbering authorization application as recently as September 2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "VoIPStreet, Inc. provides interconnected VoIP services, offering voice-over-IP telephony solutions to customers requiring direct access to the public switched telephone network (PSTN) via FCC-authorized numbering resources. The company appears to target small-to-medium businesses with hosted VoIP and business phone services.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-365",
+    "https://www.voipstreet.com"
+  ]
+}

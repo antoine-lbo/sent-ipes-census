@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC filing activity as recently as 2025-06-10 (Public Notice for Interconnected VoIP Numbering Authorization) confirms ongoing regulatory engagement. DOCOMO Pacific is a well-known wireless and broadband carrier operating in Guam and the CNMI (Saipan), a subsidiary of NTT DOCOMO.",
+  "industry_segment": "Carrier",
+  "product_summary": "DOCOMO Pacific (Saipan), Inc. is a telecommunications carrier providing wireless voice, data, and broadband services in the Commonwealth of the Northern Mariana Islands (CNMI), operating as a subsidiary of NTT DOCOMO. The company offers mobile and fixed-line services to residential and business customers in the Pacific region.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.docomopacific.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17030785220",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=17-70"
+  ]
+}

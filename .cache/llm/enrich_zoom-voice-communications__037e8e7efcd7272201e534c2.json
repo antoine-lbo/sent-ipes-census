@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Zoom Video Communications acquired Zoom Phone capabilities and operates Zoom Voice Communications as part of its UCaaS platform. The FCC docket 20-419 shows a latest filing dated 2025-12-03, indicating continued regulatory activity. Zoom's broader UCaaS platform including voice/phone services is actively marketed and sold as of 2025 (zoom.com/en/products/zoom-phone/).",
+  "industry_segment": "UCaaS",
+  "product_summary": "Zoom Voice Communications, Inc. is the FCC-authorized VoIP telephony subsidiary of Zoom Video Communications, providing interconnected VoIP and cloud phone services (Zoom Phone) to businesses. It holds direct numbering authorization to assign and port telephone numbers as part of Zoom's unified communications platform.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.zoom.com/en/products/zoom-phone/",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-419",
+    "https://www.linkedin.com/company/zoom-video-communications",
+    "https://investors.zoom.us/news-releases/news-release-details/zoom-reports-fourth-quarter-and-fiscal-year-2025-financial-results"
+  ]
+}

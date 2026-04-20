@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC docket 21-317 remains pending with latest activity on 2024-12-16, but that filing appears to reference Backbone Communications Inc. rather than Digital Network Access Communications, Inc. directly. No independent web presence, LinkedIn profile, or industry mentions for 'Digital Network Access Communications, Inc.' could be confirmed, leaving operational status uncertain.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Digital Network Access Communications, Inc. is an interconnected VoIP provider that filed for FCC numbering authorization, suggesting it offers voice-over-IP services with direct number access capabilities. The specific product portfolio and customer base remain unclear from available public records.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1073021317",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=21-317"
+  ]
+}

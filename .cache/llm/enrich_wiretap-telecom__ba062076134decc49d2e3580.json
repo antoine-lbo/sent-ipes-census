@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for Wiretap Telecom, LLC. The 2025 filings in the docket (May 2025 copper retirement notice and December 2025 earth station waiver order) appear to be unrelated FCC proceedings that were docketed alongside the original case, not filings by Wiretap Telecom itself. No direct evidence of ongoing operations in 2025-2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Wiretap Telecom, LLC is an interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), enabling it to obtain telephone numbers directly from the North American Numbering Plan Administrator. The company appears to offer VoIP-based communications services, though the specific product portfolio is not publicly documented.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-84"
+  ]
+}

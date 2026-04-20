@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Voyant Communications is a known UCaaS/CPaaS provider that was acquired by Intrado (formerly West Corporation) and later rebranded; the FCC docket shows a latest filing dated 2025-12-03, indicating continued regulatory activity. Voyant's brand and services have been referenced in industry sources through 2024-2025 as part of Intrado's communications portfolio.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Voyant Communications provides cloud-based unified communications and voice services, including SIP trunking, hosted PBX, and SD-WAN solutions primarily targeting enterprise and mid-market customers. The company operates as part of Intrado's communications services portfolio, delivering managed voice and connectivity services.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.voyant.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-156",
+    "https://www.linkedin.com/company/voyant-communications",
+    "https://www.intrado.com"
+  ]
+}

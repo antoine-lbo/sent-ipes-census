@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC docket 18-222 remains pending with no order or withdrawal; the 2025-06-10 filing listed is a public notice for a different company (DOCOMO PACIFIC SAIPAN), not Compatel LLC activity. No independent web presence, LinkedIn profile, or industry mention for Compatel LLC could be confirmed to establish 2025-2026 operations.",
+  "industry_segment": "Carrier",
+  "product_summary": "Compatel LLC filed for Interconnected VoIP numbering authorization with the FCC in 2018, indicating it sought to operate as a VoIP telephony provider with direct access to telephone numbers. No further public product or service details are available.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1805073218",
+    "https://www.fcc.gov/ecfs/proceedings/18-222"
+  ]
+}

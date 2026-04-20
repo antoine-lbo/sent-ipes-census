@@ -11,5 +11,6 @@
   "attorneys": [
     "Aelea Christofferson"
   ],
-  "filing_count": 5
+  "filing_count": 5,
+  "no_application_filing_found": false
 }

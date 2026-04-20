@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 24-218 granted with public notices as recently as 2024-09-13, indicating active regulatory standing. BHN IP Enabled Services, LLC is associated with Bright House Networks / Charter Communications (Spectrum), a major cable operator with ongoing VoIP services.",
+  "industry_segment": "UCaaS",
+  "product_summary": "BHN IP Enabled Services, LLC is a subsidiary of Charter Communications (formerly Bright House Networks) that provides interconnected VoIP telephone services to residential and business customers under the Spectrum brand. The entity holds FCC numbering authorization to directly obtain and manage telephone numbers for its IP-enabled voice services.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/24-218",
+    "https://www.spectrum.com/phone",
+    "https://corporate.charter.com/",
+    "https://ecfs.fcc.gov/application/24-218"
+  ]
+}

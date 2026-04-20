@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "CSC Voice, LLC received FCC interconnected VoIP numbering authorization (docket 22-330, granted ~2023). No independent web presence, branded product, or post-2023 industry mentions found for 'CSC Voice, LLC' as a standalone entity. The name may relate to CSC (Corporation Service Company) or another parent, but no confirmed operational evidence in 2025-2026 is available.",
+  "industry_segment": "UCaaS",
+  "product_summary": "CSC Voice, LLC is an interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), enabling it to directly obtain telephone numbers for VoIP services. The company appears to offer voice communications services, though the specific product portfolio and end-customer focus are not publicly documented.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/22-330",
+    "https://www.fcc.gov/ecfs/docket/22-330"
+  ]
+}

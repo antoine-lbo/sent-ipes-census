@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "The 2025 filings in the docket (2025-05-02 and 2025-12-03) appear to be unrelated FCC proceedings (BellSouth copper retirement and 3.7 GHz earth station waivers) that were consolidated or cross-referenced in the same docket, not filings by this company. No independent web presence, recent press, or operational evidence for Enhanced Communications of Northern New England / Consolidated Long Distance could be confirmed. The original VoIP numbering authorization was granted in 2018, but no post-2018 activity attributable to this entity is evident.",
+  "industry_segment": "Carrier",
+  "product_summary": "Enhanced Communications of Northern New England, doing business as Consolidated Long Distance, is a regional interconnected VoIP provider that obtained FCC numbering authorization to offer VoIP telephone services in northern New England. The company appears to provide local and long-distance voice services under the Consolidated Long Distance brand.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/18-204",
+    "https://www.fcc.gov/ecfs/docket/18-204"
+  ]
+}

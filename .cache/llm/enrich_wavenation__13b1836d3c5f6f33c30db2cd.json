@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for WaveNation, LLC. The 2025 filings in the docket (May 2025 copper retirement notice and December 2025 C-band waiver order) appear to be unrelated proceedings that landed in the same docket number rather than filings by WaveNation itself. The original FCC VoIP numbering authorization was granted circa early 2021, but no corroborating evidence of ongoing operations, a company website, or recent branded activity has been identified.",
+  "industry_segment": "CPaaS",
+  "product_summary": "WaveNation, LLC filed for FCC Interconnected VoIP numbering authorization in 2020, indicating it operates or planned to operate as an interconnected VoIP provider seeking direct access to telephone numbers. The company's specific product offerings and customer base are not publicly documented beyond the regulatory filing.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1123754220",
+    "https://www.fcc.gov/ecfs/proceedings/20-402"
+  ]
+}

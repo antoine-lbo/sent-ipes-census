@@ -16,5 +16,6 @@
   "attorneys": [
     "Brita D. Strandberg"
   ],
-  "filing_count": 9
+  "filing_count": 9,
+  "no_application_filing_found": false
 }

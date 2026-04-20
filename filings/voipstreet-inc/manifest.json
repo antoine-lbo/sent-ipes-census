@@ -11,5 +11,6 @@
   "attorneys": [
     "Sharon R. Warren"
   ],
-  "filing_count": 4
+  "filing_count": 4,
+  "no_application_filing_found": false
 }

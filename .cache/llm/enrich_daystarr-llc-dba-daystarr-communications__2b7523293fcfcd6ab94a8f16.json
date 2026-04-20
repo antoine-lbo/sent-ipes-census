@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 25-118 shows filings as recently as 2026-01-02 (Public Notice), and the company website daystarr.com indicates an active ISP/VoIP provider in Michigan. The withdrawal of the numbering authorization application does not indicate the company ceased operations.",
+  "industry_segment": "UCaaS",
+  "product_summary": "DayStarr Communications is a Michigan-based internet service provider and VoIP provider offering broadband internet, voice, and communications services primarily to residential and small business customers in rural Michigan communities.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.daystarr.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25021773220",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=25-118"
+  ]
+}

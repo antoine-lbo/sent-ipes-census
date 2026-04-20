@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Mitel Networks (parent of Mitel Cloud Solutions) continues to operate as a UCaaS/cloud communications vendor. Mitel was acquired by Searchlight Capital and merged with Unify in 2023, rebranding efforts ongoing. Mitel's cloud platform (MiCloud) remains marketed to enterprise customers as of 2024-2025 per mitel.com. The FCC application withdrawal in 2021 likely reflects a strategic pivot to obtain numbering through a carrier partner rather than company dissolution.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Mitel Cloud Solutions, Inc. is a subsidiary of Mitel Networks offering cloud-based unified communications services, including hosted PBX, voice, messaging, and collaboration tools primarily targeting enterprise and mid-market customers. Its MiCloud platform provides scalable VoIP and UCaaS solutions delivered via public and private cloud deployments.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.mitel.com",
+    "https://www.linkedin.com/company/mitel",
+    "https://ecfsapi.fcc.gov/file/10519085818.pdf",
+    "https://www.crunchbase.com/organization/mitel-networks"
+  ]
+}

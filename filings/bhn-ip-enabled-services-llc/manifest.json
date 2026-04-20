@@ -13,5 +13,6 @@
   "attorneys": [
     "Charles A. Hudak"
   ],
-  "filing_count": 3
+  "filing_count": 3,
+  "no_application_filing_found": false
 }

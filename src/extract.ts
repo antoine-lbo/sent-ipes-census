@@ -19,18 +19,18 @@ const QUERIES = [
 
 function extractCompanyFromDescription(desc: string): string | null {
   if (!desc) return null;
-  // Reject discontinuance proceedings (not IPES applications)
   if (/discontinue/i.test(desc)) return null;
   if (/comments\s+invited/i.test(desc)) return null;
-  // Match: "...Filed By {COMPANY} Pursuant To Section 52.15(g)..."
-  // Handles variable whitespace and "Application Filed By" or "APPLICATION FILED BY"
-  const m = desc.match(/Filed\s+By\s+(.+?)\s+Pursuant\s+To/i);
+  // Primary: "Filed By {COMPANY} Pursuant To Section 52.15(g)..."
+  // Uses [\s\S] and non-greedy + tolerant whitespace around Pursuant to handle
+  // edge cases like "CommunicationsPursuant" (missing space in FCC description).
+  const m = desc.match(/Filed\s+By\s+([\s\S]+?)\s*Pursuant\s*To/i);
   if (m) {
     const name = m[1].trim().replace(/\.$/, '');
     if (name.length > 0 && name.length < 200) return name;
   }
-  // Older format: "...FILED BY {COMPANY}." (no "Pursuant To" tail)
-  const m2 = desc.match(/VOIP NUMBERING AUTHORIZATION APPLICATION FILED\s+BY\s+(.+?)\.?\s*$/i);
+  // Older format with no "Pursuant To" trailer: "...FILED BY {COMPANY}."
+  const m2 = desc.match(/VOIP NUMBERING AUTHORIZATION APPLICATION FILED\s+BY\s+([\s\S]+?)(?:Pursuant\s*To|\.?\s*$)/i);
   if (m2) {
     const name = m2[1].trim().replace(/\.$/, '');
     if (name.length > 0 && name.length < 200) return name;

@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Simwood Inc is the US subsidiary of Simwood eSMS Ltd (UK-based carrier/CPaaS provider). Simwood's main website (simwood.com) shows active operations as of 2025, offering wholesale voice, SIP trunking, and communications APIs. The company is well-known in the UK telecom/CPaaS space and continues to publish blog posts and product updates in 2024-2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Simwood provides wholesale voice, SIP trunking, and communications platform-as-a-service (CPaaS) solutions, primarily targeting developers, resellers, and businesses needing carrier-grade telephony infrastructure. Their offerings include number management, SMS, and programmable voice APIs.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://simwood.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1908260028",
+    "https://www.linkedin.com/company/simwood"
+  ]
+}

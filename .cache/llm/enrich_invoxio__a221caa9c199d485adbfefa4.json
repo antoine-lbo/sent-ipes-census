@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No verifiable evidence of Invoxio, Inc. operating in 2024-2025. The company's FCC filings are limited to 2017, and no active website, LinkedIn presence, recent press coverage, or industry mentions could be confirmed. The domain invoxio.com appears to have no substantive public presence, making current operational status unclear.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Invoxio, Inc. filed for FCC Interconnected VoIP numbering authorization in 2017, indicating it offered or planned to offer VoIP-based voice communications services. The company appears to have been an early-stage provider seeking direct number access for interconnected VoIP services.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-217",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=17-217"
+  ]
+}

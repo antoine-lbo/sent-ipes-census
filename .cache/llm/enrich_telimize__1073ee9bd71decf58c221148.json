@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 24-656 granted with public notice issued 2025-03-25 and a subsequent filing on 2025-04-28, confirming active regulatory engagement through early 2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Telimize, LLC is an interconnected VoIP provider seeking direct number access under FCC Section 52.15(g)(3), likely offering cloud-based voice or communications platform services. The company appears to be in early-stage buildout of a VoIP or CPaaS offering leveraging direct number portability rights.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1126611895898",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=24-656",
+    "https://telimize.com"
+  ]
+}

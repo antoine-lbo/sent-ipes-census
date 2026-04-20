@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "AT&T Corp is a wholly-owned subsidiary of AT&T Inc., one of the largest telecommunications companies in the world. AT&T Inc. continues to operate actively in 2025 as a publicly traded company (NYSE: T) with ongoing service offerings. Latest FCC filing in this docket dated 2024-02-27 confirms continued regulatory engagement. See https://www.att.com and https://investors.att.com.",
+  "industry_segment": "Carrier",
+  "product_summary": "AT&T Corp is the legacy wireline and long-distance subsidiary of AT&T Inc., providing voice, data, and interconnected VoIP services to enterprise and consumer customers across the United States. It holds numbering authorizations and operates as a facilities-based carrier offering a broad portfolio of communications services.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.att.com",
+    "https://investors.att.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-135",
+    "https://en.wikipedia.org/wiki/AT%26T_Corp"
+  ]
+}

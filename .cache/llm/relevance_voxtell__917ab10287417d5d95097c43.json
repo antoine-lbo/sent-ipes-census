@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "Voxtell is a VoIP voice provider with no indication of messaging operations, making it adjacent legacy voice rather than a natural fit for Sent's unified messaging API motion."
+}

@@ -13,5 +13,6 @@
   "attorneys": [
     "Robert Vitanza"
   ],
-  "filing_count": 19
+  "filing_count": 19,
+  "no_application_filing_found": false
 }

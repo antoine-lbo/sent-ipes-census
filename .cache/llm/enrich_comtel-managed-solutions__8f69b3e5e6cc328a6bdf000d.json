@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "The FCC docket shows a 2020 VoIP numbering authorization application that was granted, and a 2025-12-03 filing appears in the docket but relates to a 3.7-4.2 GHz earth station waiver order unrelated to Comtel specifically. No independent web presence, LinkedIn profile, press coverage, or branded product evidence for Comtel Managed Solutions, LLC could be confirmed. Insufficient evidence to determine active operations in 2025-2026.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Comtel Managed Solutions, LLC is an interconnected VoIP provider that obtained FCC numbering authorization to offer managed voice and communications services. The company appears to provide hosted or managed VoIP solutions, likely targeting business customers.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1008820029",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=20-336"
+  ]
+}

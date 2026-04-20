@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 17-218 shows a filing as recently as 2025-12-03 (Order entry), and the company maintains an active web presence at apeiron.net offering cloud networking and SD-WAN services. Latest FCC activity in 2025 indicates continued regulatory engagement.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Apeiron Systems, Inc. provides cloud-based networking, SD-WAN, and VoIP/unified communications services, enabling businesses to connect branch offices and remote users over managed wide-area networks. The company holds FCC Interconnected VoIP numbering authorization, indicating it offers hosted voice services alongside its connectivity portfolio.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.apeiron.net",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-218",
+    "https://www.linkedin.com/company/apeiron-systems"
+  ]
+}

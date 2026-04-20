@@ -9,5 +9,6 @@
   "application_status_signal": "No order or withdrawal filed yet; latest activity 2026-03-27",
   "law_firms": [],
   "attorneys": [],
-  "filing_count": 6
+  "filing_count": 6,
+  "no_application_filing_found": false
 }

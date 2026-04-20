@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Noble Systems Corporation (parent) is a well-known contact center technology vendor with an active web presence at noblesystems.com and ongoing product marketing through 2024-2025. The FCC docket shows a filing as recently as 2025-12-03, and Noble Systems has been consistently referenced in CCaaS/contact center industry coverage through 2024.",
+  "industry_segment": "CCaaS",
+  "product_summary": "Noble Systems Communications, LLC is the VoIP/communications subsidiary of Noble Systems Corporation, which provides cloud-based contact center solutions including predictive dialing, omnichannel routing, workforce management, and analytics platforms. Their products are sold primarily to enterprise and mid-market contact center operators.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.noblesystems.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-159",
+    "https://www.linkedin.com/company/noble-systems-corporation"
+  ]
+}

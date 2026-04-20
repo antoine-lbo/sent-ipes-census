@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 18-12 shows a latest filing dated 2025-12-03, indicating ongoing regulatory activity. Infostructure (formerly Origin Networks) operates as a regional broadband and managed services provider; their website infostructure.com remains active and references current service offerings.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Infostructure (dba Origin Networks) provides managed broadband, fiber connectivity, and unified communications services primarily to businesses and anchor institutions in underserved markets. Their offerings include VoIP/interconnected voice, internet access, and managed IT services.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.infostructure.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/18-12",
+    "https://www.linkedin.com/company/infostructure"
+  ]
+}

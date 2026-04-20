@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "reseller_target",
+  "sent_relevance_reasoning": "Telimize is an early-stage interconnected VoIP provider just obtaining direct number access — too small to compete with Sent's unified messaging API, but a plausible reseller/white-label target who could layer Sent's carrier-status-backed SMS/RCS/iMessage on top of their voice offering."
+}

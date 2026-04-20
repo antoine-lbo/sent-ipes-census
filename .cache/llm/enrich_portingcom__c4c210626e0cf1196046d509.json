@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 24-217 shows latest activity on 2025-09-25 (Public Notice filing), indicating the company is actively pursuing its Interconnected VoIP numbering authorization as recently as September 2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Porting.com, LLC appears to offer number porting and VoIP numbering services, likely providing automated or API-driven telephone number porting solutions for carriers, VoIP providers, and enterprises. The company is seeking FCC authorization to directly access the North American Numbering Plan resources as an Interconnected VoIP provider.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/24-217",
+    "https://porting.com",
+    "https://www.fcc.gov/ecfs/docket/24-217"
+  ]
+}

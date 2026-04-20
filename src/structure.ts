@@ -109,8 +109,24 @@ async function main() {
       });
     }
     const c = byCompany.get(companyId)!;
+    // Aliases: only from the applicant's own filings. Reject bureau names,
+    // public commenters, and any name that shares zero significant words with
+    // the canonical applicant.
+    const ALIAS_TYPES = new Set(['APPLICATION', 'AMENDMENT', 'SUPPLEMENT', 'WITHDRAWAL']);
+    const NOISE_RX = /(bureau|fcc|wireline|consumer\s+and\s+governmental|department\s+of\s+justice|public\s+notice|^order$|^petition$|^reply\s+|^comments?\s+(of|on)|^letter\s+from)/i;
+    const STOPWORDS = new Set(['the', 'and', 'for', 'inc', 'llc', 'corp', 'ltd', 'pllc', 'llp', 'co', 'company']);
+    const applicantWords = new Set(applicant.toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !STOPWORDS.has(w)));
+    const sharesApplicantWord = (name: string) => {
+      const words = name.toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !STOPWORDS.has(w));
+      return words.some(w => applicantWords.has(w));
+    };
     c.aliases.add(applicant);
-    if (f.filer_name && f.filer_name !== applicant) c.aliases.add(f.filer_name);
+    if (ALIAS_TYPES.has(f.submission_type) && f.filer_name && f.filer_name !== applicant) {
+      const cand = f.filer_name.trim();
+      if (cand.length >= 2 && cand.length <= 80 && !NOISE_RX.test(cand) && sharesApplicantWord(cand)) {
+        c.aliases.add(cand);
+      }
+    }
     c.all_dockets.add(f.proceeding_name);
     for (const a of f.author_names ?? []) {
       if (a && !/wireline|FCC|wireless|bureau/i.test(a)) c.attorneys.add(a);
@@ -141,11 +157,13 @@ async function main() {
       const hasApp = c.filings.some((f: any) => f.proceeding_name === d && f.submission_type === 'APPLICATION');
       if (hasApp) primaryDocket = d;
     }
-    if (!dockets.some(d => c.filings.some((f: any) => f.proceeding_name === d && f.submission_type === 'APPLICATION'))) {
+    const hasAnyApplicationFiling = c.filings.some((f: any) => f.submission_type === 'APPLICATION');
+    if (!hasAnyApplicationFiling) {
       // fallback: docket with most filings
       primaryDocket = dockets.sort((a, b) => (dockFilingCount.get(b) ?? 0) - (dockFilingCount.get(a) ?? 0))[0];
     }
     companies.push({
+      no_application_filing_found: !hasAnyApplicationFiling,
       company_id: c.company_id,
       company_name: c.company_name,
       aliases: [...c.aliases],

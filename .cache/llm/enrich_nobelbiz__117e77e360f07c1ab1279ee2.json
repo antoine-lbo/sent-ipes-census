@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "NobelBiz website (nobelbiz.com) is active as of 2025, showcasing cloud contact center software and omnichannel solutions. The company is regularly mentioned in industry publications and maintains an active blog and product presence through 2024-2025.",
+  "industry_segment": "CCaaS",
+  "product_summary": "NobelBiz provides cloud-based contact center software including an omnichannel platform (OMNI+) and a carrier-grade voice network (NobelBiz VOICE) designed for outbound and inbound call center operations. Their solutions target call centers needing compliant dialing, CRM integrations, and managed voice services.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.nobelbiz.com",
+    "https://www.nobelbiz.com/omni-plus",
+    "https://www.nobelbiz.com/nobelbiz-voice",
+    "https://www.linkedin.com/company/nobelbiz"
+  ]
+}

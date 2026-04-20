@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No direct evidence of current operations found. The 2025 filings (2025-05-02 and 2025-12-03) in the docket appear to be unrelated regulatory proceedings (BellSouth copper retirement notice and 3.7-4.2 GHz earth station waivers) that do not confirm Vision CTS, LLC's own activity. No company website, LinkedIn profile, or industry mentions for Vision CTS, LLC could be confirmed. The FCC VoIP numbering authorization was granted circa 2018 but no subsequent operational evidence is available.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Vision CTS, LLC is an interconnected VoIP provider that obtained FCC numbering authorization in 2018, suggesting it offers hosted voice or unified communications services. The specific product portfolio and target customer base are not publicly documented.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17288",
+    "https://ecfsapi.fcc.gov/file/10001000000000001/vision-cts-application.pdf"
+  ]
+}

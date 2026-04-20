@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No evidence found of Waddell Solutions Group, LLC operating in 2025-2026. The only traceable activity is the FCC Section 52.15(g)(3) Interconnected VoIP numbering authorization filing from 2023 (docket 23-124, granted ~May 2023). No company website, LinkedIn profile, press coverage, or other public presence was identified to confirm ongoing operations.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Waddell Solutions Group, LLC is an Interconnected VoIP provider that obtained FCC numbering authorization in 2023, indicating it offers or resells VoIP-based communications services with direct access to telephone numbers. The company's specific product offerings and customer base are not publicly documented.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10119237243194",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=23-124"
+  ]
+}

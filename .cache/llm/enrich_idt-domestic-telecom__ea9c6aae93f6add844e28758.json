@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "IDT Domestic Telecom, Inc. is a subsidiary of IDT Corporation (NYSE: IDT), a publicly traded telecom company. IDT Corporation reported active operations and revenues in its FY2024 and FY2025 filings. The FCC waiver filing as recently as 2024-01-16 confirms ongoing regulatory engagement. IDT Corporation's investor relations page and SEC filings confirm continued operations through 2025.",
+  "industry_segment": "Carrier",
+  "product_summary": "IDT Domestic Telecom, Inc. is a domestic telecom subsidiary of IDT Corporation that provides voice and VoIP telephony services, including interconnected VoIP numbering, leveraging IDT's broader carrier infrastructure for domestic and international calling services. The entity holds FCC numbering authorizations enabling direct access to telephone numbers for VoIP service delivery.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.idt.net",
+    "https://www.idtcorporation.com",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=IDT&type=10-K",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1206859182085"
+  ]
+}

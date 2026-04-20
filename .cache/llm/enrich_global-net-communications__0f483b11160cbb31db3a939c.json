@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC docket 21-409 remains pending with no order or withdrawal; latest activity was 2022-01-27. No independent web presence, LinkedIn profile, or industry mentions for 'Global Net Communications, Inc.' as a VoIP/telecom provider could be confirmed for 2025-2026. The name is generic and may overlap with unrelated entities, making confident identification impossible.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Global Net Communications, Inc. filed for FCC Interconnected VoIP numbering authorization, indicating intent to provide VoIP-based communications services with direct number access. The specific product portfolio and target market remain unclear from available public records.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1007219993085",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=21-409"
+  ]
+}

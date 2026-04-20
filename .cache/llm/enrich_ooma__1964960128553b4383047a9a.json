@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC filing dated 2026-03-13 (letter re Interconnected VoIP Numbering Authorization) confirms ongoing regulatory activity. Ooma is a publicly traded company (NYSE: OOMA) with active product lines including Ooma Office and Ooma Telo as of 2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Ooma, Inc. provides cloud-based communications services including Ooma Office (a UCaaS platform for small and mid-sized businesses) and Ooma Telo (a residential VoIP service), offering voice, video, and messaging solutions. The company also serves enterprise customers through its Ooma Enterprise platform.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.ooma.com",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ooma&type=10-K&dateb=&owner=include&count=40",
+    "https://www.fcc.gov/ecfs/search/search-filings/results?proceedings_name=20-130",
+    "https://investor.ooma.com"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Alaska Communications is a well-known Alaska-based telecom provider. Its parent entity Alaska Communications Systems Group has been active through 2024-2025, and the FCC docket shows a filing as recently as 2025-12-03 (though that specific order relates to 3.7-4.2 GHz waivers, it confirms ongoing FCC engagement). Alaska Communications Internet, LLC is a subsidiary providing internet and VoIP services under the Alaska Communications brand, which continues to operate per its corporate website (alaskacommunications.com).",
+  "industry_segment": "UCaaS",
+  "product_summary": "Alaska Communications Internet, LLC is a subsidiary of Alaska Communications that provides interconnected VoIP and broadband internet services primarily to residential and business customers in Alaska. The company offers unified communications solutions including voice, internet, and managed services tailored to the Alaskan market.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.alaskacommunications.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-117",
+    "https://www.linkedin.com/company/alaska-communications"
+  ]
+}

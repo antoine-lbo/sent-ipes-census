@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "RGTN USA, Inc. filed a Petition for Waiver with the FCC on 2025-10-16 under docket 23-335, indicating active regulatory engagement as of late 2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "RGTN USA, Inc. is an interconnected VoIP provider authorized under FCC Section 52.15(g)(3) to obtain telephone numbers directly from number administrators. The company appears to offer VoIP-based communications services in the U.S. market, likely targeting business customers.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/23335",
+    "https://www.fcc.gov/ecfs/docket/23-335"
+  ]
+}

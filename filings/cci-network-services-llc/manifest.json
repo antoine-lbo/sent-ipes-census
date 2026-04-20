@@ -11,5 +11,6 @@
   "application_status_signal": "Withdrawal filed on 2021-07-21",
   "law_firms": [],
   "attorneys": [],
-  "filing_count": 5
+  "filing_count": 5,
+  "no_application_filing_found": false
 }

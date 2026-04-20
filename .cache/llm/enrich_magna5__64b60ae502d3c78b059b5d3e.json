@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Magna5 LLC maintains an active web presence at magna5.com as a managed IT and unified communications provider; LinkedIn and industry sources confirm ongoing operations through 2024-2025, including managed services and cloud communications offerings for mid-market businesses.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Magna5 provides managed IT services and unified communications solutions, including hosted VoIP, SD-WAN, and cloud connectivity, primarily targeting mid-market enterprises across the United States. The company aggregates and manages voice, data, and security services for business customers.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.magna5.com",
+    "https://www.linkedin.com/company/magna5",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1081420190968"
+  ]
+}

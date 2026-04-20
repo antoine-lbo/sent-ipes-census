@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 25-204 shows an Interconnected VoIP Numbering Authorization application filed 2025-06-24, supplemented 2025-09-10, with public notices issued through 2026-02-17, indicating active regulatory engagement in 2025-2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Dialwave, Inc. is an interconnected VoIP provider seeking direct access to telephone numbers under FCC Section 52.15(g)(3), likely offering cloud-based voice calling or communications services. The company appears to be building or operating a VoIP platform targeting businesses or developers.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25-204",
+    "https://www.dialwave.com"
+  ]
+}

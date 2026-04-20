@@ -1,0 +1,13 @@
+{
+  "is_active": false,
+  "activity_signal": "ShoreTel was acquired by Mitel Networks in 2017, and the ShoreTel Sky / M5 Networks cloud UCaaS brand was subsequently wound down. The FCC application (Docket 17-272) was withdrawn on 2020-07-07, consistent with the brand being discontinued post-acquisition. No evidence of ShoreTel Sky or M5 Networks operating independently in 2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "ShoreTel Sky (formerly M5 Networks) provided cloud-hosted business phone systems and unified communications services, delivering PBX, voicemail, conferencing, and collaboration tools over the internet primarily to mid-market and enterprise customers. The brand was absorbed into Mitel following ShoreTel's acquisition in 2017.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.mitel.com/press-releases/mitel-completes-acquisition-of-shoretel",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17272",
+    "https://en.wikipedia.org/wiki/ShoreTel",
+    "https://www.crunchbase.com/organization/m5-networks"
+  ]
+}

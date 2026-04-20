@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Carolina Digital Phone's website (carolinadigitalphone.com) is active and shows current hosted VoIP and UCaaS offerings. The FCC docket shows a filing as recently as 2025-12-03, and the company's latest filing date of 2025-12-03 indicates continued regulatory engagement.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Carolina Digital Phone, Inc. provides hosted VoIP and unified communications services primarily to businesses in the Carolinas and surrounding regions, offering cloud-based phone systems, SIP trunking, and related business communication solutions. The company targets small to mid-sized businesses with scalable hosted PBX and VoIP services.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://carolinadigitalphone.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200926",
+    "https://www.linkedin.com/company/carolina-digital-phone"
+  ]
+}

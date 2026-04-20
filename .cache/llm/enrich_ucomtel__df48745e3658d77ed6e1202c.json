@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for UComTel, Inc. The FCC docket 20-243 shows an interconnected VoIP numbering authorization granted in 2020, and subsequent filings in 2025 appear to be unrelated FCC proceedings (BellSouth copper retirement notice and a 3.7 GHz earth station waiver order) that were docketed alongside this record rather than filed by UComTel. No direct evidence of active operations in 2025-2026 could be confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "UComTel, Inc. is a small interconnected VoIP provider that obtained FCC numbering authorization in 2020, enabling it to obtain telephone numbers directly from the North American Numbering Plan administrator. The company appears to offer VoIP-based communications services, likely targeting small businesses or residential customers.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200719",
+    "https://www.fcc.gov/ecfs/proceeding/20-243"
+  ]
+}

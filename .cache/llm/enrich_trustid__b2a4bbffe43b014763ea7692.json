@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "TRUSTID, Inc. (trustid.com) is a caller authentication and identity verification company. Their website and LinkedIn presence confirm ongoing operations as of 2024-2025, offering call center authentication solutions. The FCC docket shows filings as recently as 2025, and the company has been referenced in industry press around STIR/SHAKEN and caller ID authentication markets.",
+  "industry_segment": "CCaaS",
+  "product_summary": "TRUSTID provides real-time caller authentication and identity verification solutions for contact centers, using phone network signals to verify caller identity before agents answer, reducing fraud and improving customer experience. Their platform integrates with IVR and contact center infrastructure to authenticate inbound calls without requiring customers to answer knowledge-based questions.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.trustid.com",
+    "https://www.linkedin.com/company/trustid-inc",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200507",
+    "https://ecfs.fcc.gov/api/v1/public-api/filings?proceedings_name=20-132"
+  ]
+}

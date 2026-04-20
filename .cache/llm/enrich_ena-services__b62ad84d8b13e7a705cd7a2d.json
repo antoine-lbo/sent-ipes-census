@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "ENA Services, LLC has filings as recently as 2025-12-03 (FCC Order docket activity) and 2025-07-21 (Comment filing), indicating continued regulatory engagement. ENA (Education Networks of America) is a well-known managed network and technology services provider for K-12 schools, actively operating as of 2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "ENA Services, LLC provides managed network, cloud communications, and VoIP services primarily to K-12 educational institutions and libraries, offering broadband connectivity, unified communications, and related managed IT services. The company obtained FCC Interconnected VoIP numbering authorization to directly access telephone numbers for its VoIP service offerings.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.ena.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-1",
+    "https://www.linkedin.com/company/ena-education-networks-of-america"
+  ]
+}

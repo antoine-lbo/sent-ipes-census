@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "XCast Labs operates xcastlabs.com and markets hosted VoIP and UCaaS services; the company's website and product pages remain active as of 2025, and they continue to appear in telecom reseller/partner directories. The FCC application was withdrawn in 2021 but this reflects a procedural decision, not cessation of operations.",
+  "industry_segment": "UCaaS",
+  "product_summary": "XCast Labs provides cloud-based hosted VoIP and unified communications services, including business phone systems, SIP trunking, and white-label VoIP solutions targeted at SMBs and channel partners. They offer a reseller/white-label program enabling partners to brand and resell their hosted PBX and UCaaS platform.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.xcastlabs.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1043026523",
+    "https://www.linkedin.com/company/xcast-labs"
+  ]
+}

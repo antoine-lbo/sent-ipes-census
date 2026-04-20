@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "8x8, Inc. is a publicly traded company (NASDAQ: EGHT) with active product lines and recent FCC filings as late as 2025-12-03. Their website at 8x8.com shows current UCaaS/CCaaS product offerings and press releases into 2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "8x8, Inc. provides cloud-based unified communications as a service (UCaaS) and contact center as a service (CCaaS) solutions, including voice, video, chat, and contact center capabilities delivered via its XCaaS platform. The company serves businesses globally with integrated communications and collaboration tools.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.8x8.com",
+    "https://investors.8x8.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20191220",
+    "https://www.linkedin.com/company/8x8-inc-"
+  ]
+}

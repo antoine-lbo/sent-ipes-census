@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "RCLEC, Inc. filed an Interconnected VoIP numbering authorization application in 2017 (docket 17-271, granted). The 2025 filings in the docket (May 2025 copper retirement notice and December 2025 C-band waiver order) appear to be incidental FCC proceedings associated with the docket number rather than direct filings by RCLEC itself. No independent web presence, branded product, or recent industry mention for RCLEC, Inc. could be confirmed, leaving active status uncertain.",
+  "industry_segment": "Carrier",
+  "product_summary": "RCLEC, Inc. is a competitive local exchange carrier (CLEC) that obtained FCC authorization to obtain telephone numbers directly for use with its Interconnected VoIP services. The company appears to operate as a facilities-based or resale carrier providing voice services under CLEC and VoIP numbering authority.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-271",
+    "https://www.fcc.gov/ecfs/docket/17-271"
+  ]
+}

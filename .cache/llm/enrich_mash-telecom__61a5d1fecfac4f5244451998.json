@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC docket 21-65 shows filings through 2023-08-10 and a granted interconnected VoIP numbering authorization, but no independent web presence, branded product, press coverage, or 2024-2025 activity could be confirmed for MASH Telecom Inc. The involvement of the U.S. Department of Justice as law firm is unusual and may indicate a government-affiliated or law-enforcement-related entity, further limiting public information. Insufficient evidence to confirm active operations in 2025-2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "MASH Telecom Inc. is an interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), enabling it to directly obtain telephone numbers for VoIP services. The company's specific product offerings and customer base are not publicly documented.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-65",
+    "https://www.fcc.gov/ecfs/docket/21-65"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC docket 20-262 shows filings through 2022 for the VoIP numbering authorization, but the 2025 filings in the docket (BellSouth copper retirement notice and 3.7 GHz earth station waiver order) appear to be unrelated proceedings that landed in the same docket view rather than MobileSphere activity. No independent web presence, LinkedIn profile, press coverage, or branded product evidence for MobileSphere LLC could be confirmed to establish 2025-2026 operational status.",
+  "industry_segment": "CPaaS",
+  "product_summary": "MobileSphere, LLC is an interconnected VoIP provider that obtained FCC numbering authorization to directly access telephone numbers, suggesting it offers VoIP-based communications services or platforms. The company's specific product offerings are not publicly documented beyond its FCC regulatory filings.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-262",
+    "https://www.fcc.gov/ecfs/document/10807207912/1"
+  ]
+}

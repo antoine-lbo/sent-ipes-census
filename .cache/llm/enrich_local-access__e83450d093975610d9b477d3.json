@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Local Access, LLC operates localaccessllc.com and is known as a wholesale telecom carrier and reseller providing voice, data, and cloud communications services. The company appears in industry directories and has an active web presence as of 2024-2025, suggesting continued operations despite the FCC VoIP numbering application withdrawal in 2017.",
+  "industry_segment": "Reseller",
+  "product_summary": "Local Access, LLC is a wholesale telecommunications provider offering voice, data, and cloud-based communication services to businesses and carriers. They resell and broker telecom capacity including long-distance, toll-free, and VoIP services primarily to SMB and mid-market customers.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.localaccessllc.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1006168",
+    "https://www.linkedin.com/company/local-access-llc"
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "ECG appears to be a VoIP/UCaaS-focused entity with no visible messaging product or scale indicator, making it adjacent voice infrastructure rather than a natural fit for Sent's unified messaging API or carrier-powered channel routing."
+}

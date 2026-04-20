@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "partner_candidate",
+  "sent_relevance_reasoning": "ALLO is a regional fiber/VoIP carrier pursuing direct numbering authorization, so they could plug into Sent's unified messaging API to offer SMS/RCS/iMessage to their business customers without building a CPaaS stack themselves."
+}

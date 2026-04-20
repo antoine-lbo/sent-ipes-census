@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Manhattan Telecommunications Corporation (MetTel) is a well-known US telecom and managed communications provider with an active web presence at mettel.net and continued industry presence through 2024-2025, including government contracts and enterprise deals. The FCC docket 16-134 aligns with MetTel's known VoIP expansion activities.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Manhattan Telecommunications Corporation (MetTel) provides managed telecommunications and unified communications services including VoIP, SD-WAN, mobility management, and cloud communications primarily to enterprise and government clients across the United States.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.mettel.net",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16134",
+    "https://www.linkedin.com/company/mettel",
+    "https://www.crunchbase.com/organization/mettel"
+  ]
+}

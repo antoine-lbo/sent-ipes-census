@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No public website, LinkedIn profile, or industry mentions found for Piratel LLC beyond FCC filings. The 2024-04-17 comment filing indicates some continued engagement with the FCC docket, but this alone is insufficient to confirm active commercial operations in 2025-2026. No branded product or customer-facing presence identified.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Piratel LLC is an interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), indicating it offers or planned to offer VoIP-based communications services requiring direct access to telephone numbers. The specific product portfolio and target market remain unclear from available public information.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-23"
+  ]
+}

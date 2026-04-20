@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for Perfect Pitch Technology, LLC. The 2025 filings in the docket (BellSouth copper retirement notice and 3.7-4.2 GHz earth station waiver order) appear to be unrelated proceedings that landed in the same docket number, not evidence of company activity. The original VoIP numbering authorization was granted in 2021, but no subsequent company-specific activity is confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Perfect Pitch Technology, LLC is an interconnected VoIP provider that obtained FCC numbering authorization in 2021, suggesting it offers hosted voice or unified communications services. The company's specific product offerings and target market remain unclear due to limited public information.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1041500040000",
+    "https://www.fcc.gov/ecfs/docket/21-175"
+  ]
+}

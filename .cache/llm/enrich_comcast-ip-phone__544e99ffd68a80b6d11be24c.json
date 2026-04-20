@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Comcast IP Phone, LLC is a subsidiary of Comcast Corporation, which continues to offer Xfinity Voice (residential VoIP) and Comcast Business Voice services as of 2025. Comcast's 10-K filings and official product pages confirm ongoing VoIP service operations. FCC docket 18-298 shows a filing as recently as 2025-12-03, indicating continued regulatory engagement.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Comcast IP Phone, LLC is the legal entity through which Comcast provides interconnected VoIP telephone services, including Xfinity Voice for residential customers and Comcast Business Voice Edge for business customers. The company offers hosted voice, unified communications, and bundled broadband-plus-voice packages across the United States.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.xfinity.com/voice",
+    "https://business.comcast.com/enterprise/products-services/voice",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/18-298",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=comcast&type=10-K"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Twilio International Inc. is the international subsidiary of Twilio Inc. (NYSE: TWLO), a publicly traded CPaaS company. Latest FCC filing dated 2025-12-03 confirms ongoing regulatory activity. Twilio's main site (twilio.com) and investor relations pages confirm active operations in 2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Twilio International Inc. is the international arm of Twilio Inc., providing cloud communications APIs and platform services—including programmable voice, SMS, messaging, video, and email—enabling developers and enterprises to embed communications into their applications globally.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.twilio.com",
+    "https://investors.twilio.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-353",
+    "https://www.linkedin.com/company/twilio"
+  ]
+}

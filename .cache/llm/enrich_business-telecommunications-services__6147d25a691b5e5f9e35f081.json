@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No direct evidence of current operations found for Business Telecommunications Services, Inc. as a standalone VoIP provider in 2025-2026. The 2025 filings in the docket (May 2025 copper retirement notice and December 2025 order) appear to be unrelated FCC proceedings co-filed or associated with the docket number rather than actions by this company. No company website, LinkedIn profile, or recent industry mentions could be confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Business Telecommunications Services, Inc. is an interconnected VoIP provider that obtained FCC numbering authorization in 2020, enabling it to directly obtain telephone numbers from the North American Numbering Plan for VoIP services. The company appears to offer business telecommunications solutions including VoIP-based voice services.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1061224220",
+    "https://www.fcc.gov/ecfs/proceedings/20-166"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "The 2025 filings (2025-05-02 and 2025-12-03) in the docket appear to be unrelated third-party notices (BellSouth copper retirement and a 3.7 GHz earth station waiver order) rather than activity by ConnectMe, LLC itself. No independent web presence, LinkedIn profile, or industry mention for ConnectMe, LLC as an interconnected VoIP provider could be confirmed. Insufficient evidence to determine current operational status.",
+  "industry_segment": "UCaaS",
+  "product_summary": "ConnectMe, LLC is an interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), indicating it offers VoIP-based voice services with direct access to the PSTN numbering system. The specific product portfolio and target customer base are not publicly documented.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-74",
+    "https://www.fcc.gov/ecfs/docket/21-74"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "IntelePeer's corporate website (intelepeer.com) and LinkedIn profile show active operations in 2025, including product announcements and job postings. The parent brand IntelePeer (formerly IntelePeer Cloud Communications) continues to market its AI-powered communications platform. FCC docket 20-356 shows a filing as recently as 2025-12-03, and the company has maintained its interconnected VoIP numbering authorization.",
+  "industry_segment": "CPaaS",
+  "product_summary": "IntelePeer Networks, LLC is the network/carrier subsidiary of IntelePeer, a CPaaS provider offering AI-powered communications automation, programmable voice and messaging APIs, and cloud communications services. The company enables enterprises to automate customer interactions through its SmartFlows platform and direct number provisioning capabilities.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.intelepeer.com",
+    "https://www.linkedin.com/company/intelepeer",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-356",
+    "https://www.crunchbase.com/organization/intelepeer"
+  ]
+}

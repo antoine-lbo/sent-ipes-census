@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "partner_candidate",
+  "sent_relevance_reasoning": "FracTel is a CPaaS/UCaaS provider offering SIP trunking and DIDs but likely lacks unified multi-channel messaging, making them a candidate to embed Sent's carrier-direct API to add SMS/WhatsApp/RCS/iMessage to their voice-centric stack."
+}

@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 24-502 shows a public notice dated 2025-01-10 for TDS Metrocom LLC's Interconnected VoIP Numbering Authorization application, confirming active regulatory engagement in 2025. TDS Metrocom is a subsidiary of Telephone and Data Systems (TDS), a publicly traded telecom holding company.",
+  "industry_segment": "Carrier",
+  "product_summary": "TDS Metrocom, LLC is a competitive local exchange carrier (CLEC) and subsidiary of Telephone and Data Systems (TDS) that provides wireline voice, broadband, and business telecom services primarily in Midwestern and other regional U.S. markets. The company is seeking interconnected VoIP numbering authority to expand its VoIP-based service offerings.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1011829524",
+    "https://www.tdsinc.com/",
+    "https://www.tdsmetro.com/"
+  ]
+}

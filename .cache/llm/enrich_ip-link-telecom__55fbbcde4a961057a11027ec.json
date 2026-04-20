@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No direct evidence of current operations found. The FCC docket 21-218 shows an interconnected VoIP numbering authorization granted around 2022, with a 2025-12-03 filing that appears to be an unrelated FCC order (3.7-4.2 GHz spectrum waiver), not evidence of IP Link Telecom's own activity. No verifiable web presence, LinkedIn profile, or recent industry mentions for IP Link Telecom, Inc. could be confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "IP Link Telecom, Inc. is an interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), indicating it offers VoIP-based voice services with direct access to telephone numbers. The company appears to be a small VoIP service provider, though specific product details are not publicly documented.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-218",
+    "https://www.fcc.gov/ecfs/docket/21-218"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for '3 Billiionaires Corp'. The 2025 filings in the docket (BellSouth copper retirement notice and a 3.7 GHz earth station waiver order) appear to be unrelated proceedings that landed in the same FCC docket number, not evidence of the company's own activity. Insufficient evidence to confirm ongoing operations.",
+  "industry_segment": "CPaaS",
+  "product_summary": "3 Billiionaires Corp filed for FCC Interconnected VoIP numbering authorization under Section 52.15(g)(3), indicating it sought direct access to telephone numbers to provide VoIP-based communications services. No further product details are publicly available.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200413",
+    "https://www.fcc.gov/ecfs/proceedings/20-129"
+  ]
+}

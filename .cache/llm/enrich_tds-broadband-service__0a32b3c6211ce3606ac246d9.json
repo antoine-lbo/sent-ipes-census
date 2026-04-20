@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 24-156 shows filings as recently as 2024-11-22, and TDS Telecom (parent, Telephone and Data Systems) is a publicly traded company (NYSE: TDS) with active broadband and voice services operations confirmed on tds.com in 2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "TDS Broadband Service, LLC is a subsidiary of Telephone and Data Systems (TDS) that provides residential and business broadband internet and interconnected VoIP telephone services, primarily in smaller and rural markets across the United States. The company is seeking direct numbering authorization to obtain telephone numbers for its VoIP service offerings.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.tds.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1051700000000",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000099780&type=10-K&dateb=&owner=include&count=40",
+    "https://tdstelecom.com"
+  ]
+}

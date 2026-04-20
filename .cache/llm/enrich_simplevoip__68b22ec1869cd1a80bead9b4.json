@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC docket 23-408 remains pending with latest activity on 2024-12-16, but that public notice references Backbone Communications Inc., not SimpleVoip LLC directly. No independent web presence, LinkedIn profile, or industry mention for SimpleVoip LLC could be confirmed to establish active operations in 2025-2026. Insufficient evidence to assert active status.",
+  "industry_segment": "UCaaS",
+  "product_summary": "SimpleVoip, LLC appears to be an interconnected VoIP service provider seeking direct access to telephone numbers via FCC Section 52.15(g)(3) authorization. The company likely offers VoIP-based voice services, potentially targeting small businesses or residential customers.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1110023408",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=23-408"
+  ]
+}

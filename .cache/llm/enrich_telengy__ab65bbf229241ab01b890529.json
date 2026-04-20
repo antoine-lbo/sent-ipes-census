@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No verifiable evidence found of Telengy, LLC operating in 2025-2026. FCC filings are from 2016-2017 and the company has no prominent web presence, LinkedIn profile, or industry mentions discoverable. The latest filing activity is ambiguous (a 2017-05-09 comment appears to be a misfiled/unrelated document). Insufficient data to confirm ongoing operations.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Telengy, LLC filed for FCC Interconnected VoIP numbering authorization under Section 52.15(g)(3), indicating it provides or planned to provide interconnected VoIP services with direct access to PSTN numbering resources. The company appears to be a small VoIP provider or reseller seeking number portability rights.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-297"
+  ]
+}

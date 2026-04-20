@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "partner_candidate",
+  "sent_relevance_reasoning": "As a VoIP-based verification/authentication provider with FCC numbering authorization, they likely send high-volume OTPs and could benefit from Sent's carrier-direct unified API to power SMS/RCS/WhatsApp verification at 30-60% lower cost than traditional CPaaS."
+}

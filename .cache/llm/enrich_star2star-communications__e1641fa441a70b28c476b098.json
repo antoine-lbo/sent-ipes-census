@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Star2Star Communications was acquired by Sangoma Technologies in 2021, and the Star2Star brand continued operating as part of Sangoma's UCaaS portfolio. Sangoma remains an active public company (TSX: STC) as of 2025, and the Star2Star product line is referenced in Sangoma's ongoing business. See https://www.sangoma.com and https://www.star2star.com.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Star2Star Communications offers cloud-based unified communications solutions including hosted VoIP, business phone systems, and collaboration tools targeted at small to mid-sized businesses. Following its 2021 acquisition by Sangoma Technologies, its platform was integrated into Sangoma's broader UCaaS portfolio.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.star2star.com",
+    "https://www.sangoma.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1020816801",
+    "https://www.businesswire.com/news/home/20210601005524/en/Sangoma-Technologies-Completes-Acquisition-of-Star2Star-Communications"
+  ]
+}

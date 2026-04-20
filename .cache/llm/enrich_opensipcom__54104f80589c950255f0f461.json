@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No direct evidence of current operations found. The FCC docket filings after 2017 are unrelated to OpenSIP.com LLC (e.g., BellSouth copper retirement, 3.7 GHz waiver orders appear as incidental docket entries). The company domain opensip.com provides no verifiable public-facing product or service information confirmable from available sources, and no recent industry mentions or press coverage were found to confirm 2025-2026 activity.",
+  "industry_segment": "CPaaS",
+  "product_summary": "OpenSIP.com LLC is an interconnected VoIP provider that obtained FCC numbering authorization to offer SIP-based voice services, likely providing SIP trunking or hosted VoIP solutions to business customers. The company's name suggests a focus on open SIP protocol-based communications services.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-89",
+    "https://opensip.com"
+  ]
+}

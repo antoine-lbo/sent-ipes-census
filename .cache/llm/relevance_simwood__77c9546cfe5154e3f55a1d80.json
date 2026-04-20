@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "direct_competitor",
+  "sent_relevance_reasoning": "Simwood is a CPaaS offering SMS and voice APIs with their own carrier infrastructure, overlapping directly with Sent's unified messaging API and carrier-status positioning, though they skew more voice/SIP-heavy than Sent's multi-channel messaging focus."
+}

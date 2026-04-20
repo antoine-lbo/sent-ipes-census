@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found confirming TNC Communications, Inc. is actively operating in 2025-2026. The 2025 filings in the docket (May 2025 copper retirement notice and December 2025 C-band waiver order) appear to be unrelated FCC proceedings that were docketed alongside the original VoIP numbering case rather than filings by TNC Communications itself. No company website, LinkedIn presence, or industry mentions could be confirmed for this entity.",
+  "industry_segment": "UCaaS",
+  "product_summary": "TNC Communications, Inc. filed for FCC Interconnected VoIP numbering authorization, indicating it provides or planned to provide VoIP-based telephone services. The company appears to be a small VoIP service provider seeking direct access to telephone numbers under Section 52.15(g)(3).",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200709",
+    "https://www.fcc.gov/ecfs/proceedings/20-231"
+  ]
+}

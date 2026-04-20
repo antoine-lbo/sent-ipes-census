@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "Telengy is a small interconnected VoIP provider focused on PSTN numbering/voice services, not messaging, making it adjacent legacy voice rather than a natural fit for Sent's unified messaging API or carrier-powered channel routing."
+}

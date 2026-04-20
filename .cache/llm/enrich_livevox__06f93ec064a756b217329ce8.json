@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "LiveVox was acquired by NICE Ltd in 2022 and continues to operate as a CCaaS platform. The FCC docket shows a filing as recently as 2025-12-03, and LiveVox's product suite remains listed on NICE's portfolio at nice.com/livevox. The company is well-documented in industry analyst coverage through 2024-2025.",
+  "industry_segment": "CCaaS",
+  "product_summary": "LiveVox is a cloud-based contact center platform offering omnichannel customer engagement, AI-powered automation, workforce management, and compliance-focused outbound dialing solutions. It serves enterprise and mid-market clients primarily in financial services, healthcare, and BPO verticals.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.livevox.com",
+    "https://www.nice.com/resources/livevox",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-350",
+    "https://www.linkedin.com/company/livevox"
+  ]
+}

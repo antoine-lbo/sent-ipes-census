@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 23-310 shows filings as recently as 2024-05-03, and Union Telephone Company is a well-known rural ILEC serving Wyoming (Big Horn, Hot Springs, Park, and Washakie counties) with an active web presence at uniontelephone.com. The FCC granted their Interconnected VoIP Numbering Authorization, indicating ongoing telecom operations.",
+  "industry_segment": "Carrier",
+  "product_summary": "Union Telephone Company is a rural incumbent local exchange carrier (ILEC) based in Wyoming that provides voice, broadband, and related telecommunications services to residential and business customers in rural communities. They are expanding into Interconnected VoIP services, as evidenced by their FCC Section 52.15(g)(3) numbering authorization filing.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.uniontelephone.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10911220219024",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=23-310"
+  ]
+}

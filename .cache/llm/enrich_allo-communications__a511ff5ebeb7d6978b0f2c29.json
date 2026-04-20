@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC Public Notice issued 2025-04-28 (docket 24-135) confirming active VoIP numbering authorization proceedings; ALLO Communications operates as a fiber-based ISP and telecom provider with active service in Nebraska, Colorado, and other Midwest states as of 2025 (allocommunications.com).",
+  "industry_segment": "UCaaS",
+  "product_summary": "ALLO Communications is a fiber-optic internet, TV, and phone service provider offering residential and business broadband, VoIP phone services, and unified communications solutions primarily across Nebraska, Colorado, and surrounding Midwest markets. The company is pursuing direct interconnected VoIP numbering authorization to manage telephone number resources independently.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.allocommunications.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/24-135",
+    "https://www.linkedin.com/company/allo-communications"
+  ]
+}

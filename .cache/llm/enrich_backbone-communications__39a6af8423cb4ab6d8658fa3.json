@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 16-361 shows a public notice filing dated 2024-12-16 for an Interconnected VoIP Numbering Authorization application, indicating the company was actively engaging with the FCC as recently as December 2024.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Backbone Communications Inc. is an Interconnected VoIP provider seeking direct access to telephone numbers under FCC Section 52.15(g)(3), offering voice communications services over IP infrastructure. The company appears to operate as a VoIP carrier or reseller providing telephony services to business or wholesale customers.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-361",
+    "https://www.fcc.gov/ecfs/docket/16-361"
+  ]
+}

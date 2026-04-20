@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "TPx Communications (tpx.com) actively markets UCaaS, SD-WAN, and managed IT services as of 2025. FCC filing activity extends to 2025-12-03, and the company's website and LinkedIn presence confirm ongoing operations. TPx was acquired by Siris Capital and has continued operating under the TPx brand through 2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "TPx Communications offers unified communications as a service (UCaaS), SD-WAN, managed security, and IT services primarily to mid-market and enterprise businesses across the United States. Their portfolio includes hosted voice, contact center, internet, and managed network solutions delivered over their own fiber and partner infrastructure.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.tpx.com",
+    "https://www.linkedin.com/company/tpx-communications",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-268",
+    "https://www.crunchbase.com/organization/telepacific-communications"
+  ]
+}

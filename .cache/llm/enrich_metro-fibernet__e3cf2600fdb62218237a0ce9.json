@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "Active FCC docket with filings as recently as 2025-05-02 (Public Notice) and 2025-12-03 (Order) under docket 19-100; original Interconnected VoIP Numbering Authorization granted, indicating ongoing regulatory standing.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Metro Fibernet, LLC is a regional fiber-based network provider offering interconnected VoIP and broadband services, leveraging its own fiber infrastructure to deliver voice and data connectivity to customers. The company holds FCC numbering authorization to provide VoIP telephony services directly.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-100",
+    "https://www.fcc.gov/ecfs/docket/19-100"
+  ]
+}

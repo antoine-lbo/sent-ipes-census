@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "TNS Transline is a VoIP voice/transit carrier focused on interconnected voice services and number access, not messaging, so it's adjacent legacy voice rather than a natural fit for Sent's unified messaging API and cross-channel carrier routing moat."
+}

@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "EON Telecom, Inc. filed an Interconnected VoIP Numbering Authorization application in April 2021 (FCC Docket 21-199), which was granted. The 2025 filings in the docket appear to be unrelated FCC proceedings (BellSouth copper retirement notice and a 3.7-4.2 GHz earth station waiver order) that do not confirm EON Telecom's own continued operations. No independent web presence, LinkedIn profile, or industry mentions for EON Telecom, Inc. could be confirmed to establish 2025-2026 activity.",
+  "industry_segment": "UCaaS",
+  "product_summary": "EON Telecom, Inc. is an interconnected VoIP provider authorized by the FCC to obtain telephone numbers directly from the North American Numbering Plan administrator, suggesting it offers VoIP-based voice communication services. The specific product portfolio and target customer base are not publicly documented in available sources.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1041300040",
+    "https://www.fcc.gov/ecfs/docket/21-199"
+  ]
+}

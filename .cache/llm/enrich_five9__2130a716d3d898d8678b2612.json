@@ -1,0 +1,14 @@
+{
+  "is_active": true,
+  "activity_signal": "Five9, Inc. (NASDAQ: FIVN) is a publicly traded company with a 2025-12-03 FCC filing on record and active product offerings visible at five9.com. The company reported 2024 annual revenue exceeding $600M and continues to be widely covered in industry analyst reports (Gartner Magic Quadrant for CCaaS) through 2025.",
+  "industry_segment": "CCaaS",
+  "product_summary": "Five9 is a leading cloud-based contact center software provider offering an Intelligent Cloud Contact Center platform with AI-powered features including virtual agents, workforce optimization, analytics, and omnichannel routing. The platform serves enterprise and mid-market customers seeking to replace legacy on-premises contact center infrastructure.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://www.five9.com",
+    "https://investor.five9.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200916",
+    "https://www.gartner.com/en/documents/magic-quadrant-for-contact-center-as-a-service",
+    "https://www.linkedin.com/company/five9"
+  ]
+}

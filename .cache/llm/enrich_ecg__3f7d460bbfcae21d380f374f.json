@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No direct evidence of ECG, Inc. operating as an active VoIP/telecom provider in 2025-2026. The 2025 filings in the docket (BellSouth copper retirement notice and a 3.7-4.2 GHz earth station waiver order) appear to be unrelated proceedings that landed in the same docket number, not ECG-specific activity. No identifiable company website, LinkedIn profile, or industry mention could be confirmed for an 'ECG, Inc.' in the interconnected VoIP space.",
+  "industry_segment": "UCaaS",
+  "product_summary": "ECG, Inc. filed for FCC Interconnected VoIP numbering authorization in 2021, indicating it offers or planned to offer VoIP-based communications services requiring direct access to telephone numbers. The specific product portfolio and customer base remain unclear from available public records.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/21-198"
+  ]
+}

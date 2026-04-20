@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Opentact.com website is live as of 2025, offering CPaaS/VoIP API services. The company appears to be an active provider with a public-facing product and documentation portal at opentact.com.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Opentact, Inc. provides a cloud-based CPaaS platform offering programmable voice and VoIP APIs, enabling developers and businesses to integrate telephony capabilities such as SIP trunking, call routing, and number management into their applications.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.opentact.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10716220522413",
+    "https://www.linkedin.com/company/opentact"
+  ]
+}

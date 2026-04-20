@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 25-226 shows active filings from 2025-07-03 through 2026-03-30, with a public notice issued 2026-02-26 and a subsequent public notice 2026-03-30, indicating the company is actively pursuing interconnected VoIP numbering authorization as recently as early 2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "ULEC, LLC is an interconnected VoIP provider seeking direct access to telephone numbers under FCC Section 52.15(g)(3), indicating it provides voice-over-IP communications services. The company appears to be building or operating a VoIP platform requiring its own numbering resources.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25226",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=25-226"
+  ]
+}

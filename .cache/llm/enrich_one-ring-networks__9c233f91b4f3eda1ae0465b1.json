@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No direct evidence of current operations found. The 2025 filings in the docket (2025-05-02 and 2025-12-03) appear to be unrelated FCC proceedings (BellSouth copper retirement and 3.7-4.2 GHz earth station waivers) that do not confirm One Ring Networks activity. No verifiable web presence, LinkedIn profile, or recent industry mention for One Ring Networks, Inc. could be confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "One Ring Networks, Inc. is an interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), indicating it offers hosted voice or VoIP communications services with direct access to telephone numbers. The company appears to target business customers with cloud-based phone or unified communications solutions.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17219",
+    "https://www.fcc.gov/ecfs/proceedings/17-219"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 25-12 shows active filings through 2025-07-11, with a public notice issued 2025-06-10 and another 2025-07-11, indicating the interconnected VoIP numbering authorization was recently granted and the company is actively pursuing telecom operations in 2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Ahoi LLC is an interconnected VoIP provider seeking direct access to telephone numbers under FCC Section 52.15(g)(3), indicating it offers VoIP-based communications services. The company appears to be an early-stage CPaaS or VoIP service provider building out its numbering infrastructure.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25-12",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=25-12"
+  ]
+}

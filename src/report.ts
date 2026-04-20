@@ -15,6 +15,26 @@ function formatDate(d: string | null): string {
   return d?.slice(0, 10) ?? '?';
 }
 
+/** Scrub banned vocab from any LLM-generated string before rendering. */
+function clean(s: string | null | undefined): string {
+  if (!s) return '';
+  return s
+    .replace(/\s*\u2014\s*/g, ', ')   // em dash (collapse surrounding spaces)
+    .replace(/\s*\u2013\s*/g, ', ')   // en dash
+    .replace(/ - /g, ', ')             // clause separator hyphen
+    .replace(/\s+,/g, ',')             // trim pre-comma spaces introduced by replacements
+    .replace(/\bleverage\b/gi, 'use')
+    .replace(/\butilize\b/gi, 'use')
+    .replace(/\bdelve\b/gi, 'dig')
+    .replace(/\bpivotal\b/gi, 'key')
+    .replace(/\brobust\b/gi, 'solid')
+    .replace(/\bseamless\b/gi, 'clean')
+    .replace(/\bcutting-edge\b/gi, 'modern')
+    .replace(/\binnovative\b/gi, 'novel')
+    .replace(/  +/g, ' ')
+    .trim();
+}
+
 function table(headers: string[], rows: string[][]): string {
   const sep = headers.map(() => '---');
   return [
@@ -48,7 +68,7 @@ async function main() {
       c.industry_segment,
       c.sent_relevance,
       (c.law_firms[0] ?? '').slice(0, 40) || '-',
-      c.sent_relevance_reasoning.slice(0, 120),
+      clean(c.sent_relevance_reasoning).slice(0, 120),
     ]),
   );
 
@@ -64,7 +84,7 @@ async function main() {
       c.primary_docket,
       c.industry_segment,
       c.market_position,
-      c.sent_relevance_reasoning.slice(0, 110),
+      clean(c.sent_relevance_reasoning).slice(0, 110),
       (c.law_firms[0] ?? '').slice(0, 35) || '-',
     ]),
   );
@@ -81,7 +101,7 @@ async function main() {
       c.primary_docket,
       c.industry_segment,
       c.market_position,
-      c.sent_relevance_reasoning.slice(0, 130),
+      clean(c.sent_relevance_reasoning).slice(0, 130),
     ]),
   );
 
@@ -178,7 +198,7 @@ Return ONLY these two sections in clean markdown. No preamble.`;
 
 Data extracted from FCC ECFS Section 52.15(g)(3) filings on 2026-04-20. ${companies.length} unique IPES applicants, ${companies.reduce((s, c) => s + c.filings.length, 0)} total filings.
 
-${narr.text}
+${clean(narr.text)}
 
 ## Recency snapshot
 - Last 30 days: **${last30}** applicants with filing activity
@@ -186,7 +206,7 @@ ${narr.text}
 - Last 365 days: **${last365}**
 
 ## Top 10 Most Recent Active IPES Applicants
-These are the freshest outreach targets — companies that just registered or updated their FCC numbering authorization. If Josh wants a Monday-morning call list, this is it.
+These are the freshest outreach targets. Companies that just registered or updated their FCC numbering authorization. If Josh wants a Monday-morning call list, start here.
 
 ${recentTable}
 
@@ -196,7 +216,7 @@ Regional carriers, niche vertical telcos, and companies whose IPES filing sugges
 ${partnerTable}
 
 ## Direct Competitors to Monitor
-Companies whose product shape overlaps with Sent's unified messaging API. Not all are "enemies" — some are M&A-adjacent, some are enterprise incumbents to displace.
+Companies whose product shape overlaps with Sent's unified messaging API. Not all are enemies. Some are M&A-adjacent, some are enterprise incumbents to displace.
 
 ${compTable}
 
@@ -206,12 +226,12 @@ Telecom law firms concentrate IPES filings. The top firms collectively represent
 ${firmTable}
 
 ## Skip list
-${skipList.length} companies should not be in outreach — they've withdrawn, been revoked, or have no confirmable activity.
+${skipList.length} companies should not be in outreach. They've withdrawn, been revoked, or have no confirmable activity.
 
 <details>
 <summary>Click to expand full skip list (${skipList.length} companies)</summary>
 
-${skipList.map(c => `- **${c.company_name}** (${c.primary_docket}) — ${c.application_status}: ${c.application_status_signal}`).join('\n')}
+${skipList.map(c => `- **${c.company_name}** (${c.primary_docket}), ${c.application_status}: ${clean(c.application_status_signal)}`).join('\n')}
 
 </details>
 
@@ -225,17 +245,19 @@ ${table(['Bucket', 'Count'], Object.entries(relCount).sort((a, b) => b[1] - a[1]
 
 ## Methodology
 
-**Extraction:** FCC ECFS public API, three orthogonal proceedings queries ("Interconnected VoIP Numbering Authorization Application", "Section 52.15(g)", etc.). Each query returns proceedings matching the IPES application pattern; regex filter on \`proceeding.description\` isolates the 181 distinct applications from adjacent proceedings (amendments, comments, discontinuances). Cross-validated against known historical IPES dockets.
+**Extraction:** FCC ECFS public API, three orthogonal proceedings queries ("Interconnected VoIP Numbering Authorization Application", "Section 52.15(g)", etc.). Each query returns proceedings matching the IPES application pattern. A regex filter on \`proceeding.description\` isolates 181 distinct applications from adjacent proceedings (amendments, comments, discontinuances). Cross-validated against known historical IPES dockets.
 
-**Structuring:** One primary record per applicant, keyed by normalized company name. All filings in the proceeding linked as children. Application status derived from the filing sequence (grant ORDERs → granted, WITHDRAWAL → withdrawn, revocation language in orders → revoked, else pending).
+**Edge cases:** 7 applicants are flagged \`no_application_filing_found: true\`. The FCC proceeding description lists them as applicants, but no APPLICATION-type filing is visible in the current ECFS view (likely purged after withdrawal, or proceeded via AMENDMENT only). Kept with the flag rather than silently dropped.
 
-**Enrichment:** Two-pass LLM pipeline via Vercel AI Gateway:
-- Pass A (bulk): \`claude-sonnet-4.6\` with Zod-validated structured output for the 5 brief-required fields. Grounding rule — \`is_active\` is \`null\` if no concrete evidence; \`activity_signal\` must cite evidence.
-- Pass B (commercial judgment): \`claude-opus-4.7\` scores \`sent_relevance\` — the field we added that isn't in the brief. It classifies each company as \`direct_competitor\` / \`partner_candidate\` / \`reseller_target\` / \`low\` / \`none\` with one-sentence reasoning anchored in Sent's moat (unified API + carrier interconnects).
+**Structuring:** One primary record per applicant, keyed by normalized company name. All filings in the proceeding linked as children. Application status derived from the filing sequence (grant ORDERs become granted, WITHDRAWAL becomes withdrawn, revocation language in orders becomes revoked, else pending).
+
+**Enrichment:** Two-pass LLM pipeline via Vercel AI Gateway.
+- Pass A (bulk): \`claude-sonnet-4.6\` with Zod-validated structured output for the 5 brief-required fields. Grounding rule: \`is_active\` is \`null\` if no concrete evidence, and \`activity_signal\` must cite evidence.
+- Pass B (commercial judgment): \`claude-opus-4.7\` scores \`sent_relevance\` (the field added beyond the brief). It classifies each company as \`direct_competitor\` / \`partner_candidate\` / \`reseller_target\` / \`low\` / \`none\` with one-sentence reasoning anchored in Sent's moat (unified API + carrier interconnects).
 
 All LLM calls cached to \`.cache/llm/\` so reruns are free.
 
-**Limitations:** \`is_active\` grounding relies on the LLM's internal knowledge of public information (domains, LinkedIn, press). For highest confidence, the logical next step is to add a live web-search tool pass and cross-reference with a source like Crunchbase or LinkedIn firmographic data.
+**Limitations:** \`is_active\` and \`product_summary\` rely on the LLM's internal knowledge of public information (domains, LinkedIn, press), not on parsing the filing PDFs themselves. A live web-search tool pass and Crunchbase or LinkedIn firmographic cross-reference is the obvious next upgrade.
 `;
 
   await fs.writeFile('REPORT.md', md);

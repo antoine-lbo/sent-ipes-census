@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC filing granted in 2023 confirms the entity existed and received VoIP numbering authorization, but no independent web presence, LinkedIn profile, press coverage, or product listings for 'Versatel, LLC' or '46 Labs Communications' could be confirmed as of 2025. Insufficient evidence to assert continued operations.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Versatel, LLC doing business as 46 Labs Communications is an interconnected VoIP provider that obtained FCC numbering authorization to directly access telephone numbers, likely offering cloud communications or CPaaS services. The '46 Labs' branding suggests a technology-oriented communications platform, though specific product details are not publicly documented.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1228023000000",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=23-7"
+  ]
+}

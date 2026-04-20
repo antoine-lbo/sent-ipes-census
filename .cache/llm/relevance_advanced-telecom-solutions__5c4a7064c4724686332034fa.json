@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "A voice-only interconnected VoIP provider focused on PSTN telephony is adjacent legacy voice infrastructure and doesn't naturally consume Sent's unified messaging API or benefit from its channel-aware routing across SMS/WhatsApp/RCS/iMessage."
+}

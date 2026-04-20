@@ -1,0 +1,11 @@
+{
+  "is_active": true,
+  "activity_signal": "Active FCC docket 25-112 with filings as recently as 2025-09-25, including a pending Interconnected VoIP Numbering Authorization application under Section 52.15(g)(3), indicating ongoing regulatory engagement in 2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "ConnectTo Communications, Inc. is an interconnected VoIP provider seeking direct number access through FCC authorization, likely offering hosted voice and unified communications services to business customers. The company appears to be in early-stage regulatory buildout for VoIP numbering capabilities.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25112",
+    "https://ecfs.fcc.gov/api/v1/filings?proceedings_name=25-112"
+  ]
+}

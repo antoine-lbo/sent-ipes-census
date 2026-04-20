@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found of Low Latency Communications, LLC operating as a branded product or service in 2025-2026. The FCC docket filings from 2025 (BellSouth copper retirement notice and 3.7-4.2 GHz earth station waiver order) appear to be unrelated proceedings that appeared in the same docket search, not filings by this company. No company website, LinkedIn presence, or industry mentions could be confirmed.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Low Latency Communications, LLC is an interconnected VoIP provider that obtained FCC numbering authorization to directly access telephone numbers, suggesting it offers voice-over-IP communications services. The company's name implies a focus on low-latency voice or real-time communications infrastructure.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1112162773219",
+    "https://www.fcc.gov/ecfs/proceedings/20-391"
+  ]
+}

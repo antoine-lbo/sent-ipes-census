@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC docket 23-130 shows a 2023 filing and a 2023-10-31 comment, but no independent web presence, LinkedIn profile, or industry mentions for '3 Com, LLC' (distinct from the legacy 3Com networking brand) could be confirmed. Insufficient evidence to assert active operations in 2025-2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "3 Com, LLC is an interconnected VoIP provider that applied for FCC numbering authorization under Section 52.15(g)(3), indicating it offers or intends to offer VoIP telephony services with direct access to PSTN telephone numbers. The specific product portfolio beyond VoIP numbering services is not publicly documented.",
+  "market_position": "Unknown",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10308207824119",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=23-130"
+  ]
+}

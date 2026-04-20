@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "IPitomy Communications website (ipitomy.com) remains active as of 2025, offering cloud PBX and UCaaS solutions. The company is a known SMB-focused IP PBX and hosted VoIP vendor with ongoing product presence and partner channel activity.",
+  "industry_segment": "UCaaS",
+  "product_summary": "IPitomy Communications offers cloud-hosted PBX and unified communications solutions, including IP phone systems, SIP trunking, and call center features primarily targeting small and medium-sized businesses. Their platform supports on-premise and cloud deployment models sold through a reseller/dealer channel.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.ipitomy.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1031085",
+    "https://www.linkedin.com/company/ipitomy-communications"
+  ]
+}

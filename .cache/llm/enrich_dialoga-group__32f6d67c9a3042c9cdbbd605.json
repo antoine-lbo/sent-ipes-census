@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 16-280 shows a public notice as recently as 2023-11-08, indicating ongoing regulatory engagement. Dialoga Group is a known cloud communications/CPaaS provider with an active web presence at dialoga.com offering contact center and VoIP services.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Dialoga Group offers cloud-based communications services including VoIP, virtual phone numbers, and contact center solutions targeting businesses that need inbound/outbound voice capabilities. Their platform provides programmable telephony and interconnected VoIP services across multiple markets.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.dialoga.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-280",
+    "https://www.linkedin.com/company/dialoga-group"
+  ]
+}

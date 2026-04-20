@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found confirming Hadlo Technologies, LLC is actively operating in 2025-2026. The FCC docket 18-293 shows a 2018 VoIP numbering authorization application and a latest filing date of 2025-12-03, but that filing appears to be an unrelated FCC order (3.7-4.2 GHz Incumbent Earth Station Waivers) associated with the docket rather than company activity. No public website, LinkedIn presence, press coverage, or product information could be confirmed for Hadlo Technologies, LLC.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Hadlo Technologies, LLC filed for FCC Interconnected VoIP numbering authorization in 2018, indicating it operates or planned to operate as a VoIP service provider. Beyond this regulatory filing, no detailed product or service information is publicly available.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1091300040",
+    "https://www.fcc.gov/ecfs/search/search-filings?proceedings_name=18-293"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Telnyx is a well-known CPaaS provider actively operating as of 2025; their website telnyx.com is live, they have published blog posts and product updates in 2024-2025, and they are widely covered in industry press as a growing cloud communications platform.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Telnyx is a cloud communications platform offering programmable voice, messaging, SIP trunking, elastic SIM/IoT connectivity, and networking services via APIs. They provide developers and enterprises with direct carrier-grade infrastructure for building real-time communications applications.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://telnyx.com",
+    "https://www.linkedin.com/company/telnyx",
+    "https://techcrunch.com/2021/10/05/telnyx-raises-500m-at-a-1-8b-valuation-to-build-out-its-cloud-communications-platform/",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-172"
+  ]
+}

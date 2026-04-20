@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No verifiable evidence found of Megaphone, Inc. operating as an interconnected VoIP provider in 2025-2026. The FCC filing dates are from 2017 only, and there are multiple companies named 'Megaphone' in different industries (e.g., podcast hosting, marketing), making it difficult to confirm this specific entity's current status without additional identifiers. No recent telecom-specific web presence or industry mentions could be confirmed for this entity.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Megaphone, Inc. filed for FCC Interconnected VoIP numbering authorization in 2017, indicating it was building or operating a VoIP-based communications service. Based on the filing type, the company likely offered or planned to offer internet-based voice communications services requiring direct access to telephone numbers.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-62",
+    "https://ecfsapi.fcc.gov/file/17-62"
+  ]
+}

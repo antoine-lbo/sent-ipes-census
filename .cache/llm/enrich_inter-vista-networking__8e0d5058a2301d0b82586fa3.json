@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No verifiable evidence of current operations found. The company's last FCC filing was a letter in April 2020, and no active website, LinkedIn presence, recent industry mentions, or other signals of ongoing business activity in 2024-2025 could be confirmed. The company appears to be a small or early-stage VoIP provider with limited public footprint.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Inter Vista Networking, Inc. is an interconnected VoIP provider that obtained FCC numbering authorization to assign telephone numbers to end users. The company appears to offer VoIP-based communications services, likely targeting small business or residential customers.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-44"
+  ]
+}

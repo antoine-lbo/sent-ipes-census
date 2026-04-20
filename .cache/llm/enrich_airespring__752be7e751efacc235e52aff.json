@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "AireSpring's official website (airespring.com) is active as of 2025, listing current UCaaS, SD-WAN, MPLS, and managed services offerings. The company is regularly mentioned in industry press and partner program announcements through 2024-2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "AireSpring is a nationwide telecommunications and managed services provider offering UCaaS (hosted voice/PBX), SD-WAN, MPLS, SIP trunking, and cloud connectivity solutions. The company serves business customers through a channel-partner model, providing integrated voice, data, and managed network services.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.airespring.com",
+    "https://www.linkedin.com/company/airespring",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1080122246"
+  ]
+}

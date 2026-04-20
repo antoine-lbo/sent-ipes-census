@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC filing dated 2024-12-23 (docket 20-42) confirms ongoing regulatory activity. Quality Voice & Data Inc. (qvd.com) is an active provider with a public website and LinkedIn presence as of 2024-2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Quality Voice & Data Inc. provides cloud-based voice and data communications services, including VoIP numbering, outbound calling, and messaging solutions primarily targeting businesses needing automated or high-volume call delivery. They offer services such as ringless voicemail, voice broadcasting, and related CPaaS capabilities.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.qvd.com",
+    "https://www.linkedin.com/company/quality-voice-data",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-42"
+  ]
+}

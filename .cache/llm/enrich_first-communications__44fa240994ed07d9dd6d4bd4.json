@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "First Communications, LLC maintains an active web presence at firstcomm.com offering UCaaS and business communications services; FCC VoIP numbering authorization granted as recently as 2023, and the company continues to appear in industry directories and LinkedIn as an active telecom provider serving business customers.",
+  "industry_segment": "UCaaS",
+  "product_summary": "First Communications offers cloud-based unified communications, hosted VoIP, SIP trunking, and MPLS networking services primarily to mid-market and enterprise business customers across the United States. Their portfolio includes hosted PBX, contact center, and managed network solutions.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.firstcomm.com",
+    "https://www.linkedin.com/company/first-communications",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1212829773085"
+  ]
+}

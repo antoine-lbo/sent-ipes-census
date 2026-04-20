@@ -12,5 +12,6 @@
   "application_status_signal": "Public notices issued, presumed granted (last PN 2020-09-28)",
   "law_firms": [],
   "attorneys": [],
-  "filing_count": 8
+  "filing_count": 8,
+  "no_application_filing_found": false
 }

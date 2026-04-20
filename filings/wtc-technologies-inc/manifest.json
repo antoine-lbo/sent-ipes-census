@@ -15,5 +15,6 @@
   "attorneys": [
     "Tony S. Lee"
   ],
-  "filing_count": 7
+  "filing_count": 7,
+  "no_application_filing_found": false
 }

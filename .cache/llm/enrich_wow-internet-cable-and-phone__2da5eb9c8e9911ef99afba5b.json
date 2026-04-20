@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "WOW! (Wide Open West) is a publicly traded cable operator (NYSE: WOW) that continues to operate as of 2025, offering internet, cable TV, and phone services across multiple US markets. Recent FCC filings as late as 2025-12-03 reference WOW in related proceedings, and the company's website and investor relations pages confirm ongoing operations.",
+  "industry_segment": "Carrier",
+  "product_summary": "WOW! Internet, Cable and Phone (Wide Open West) is a US cable multiple system operator (MSO) providing residential and business broadband internet, cable television, and VoIP phone services across select Midwestern and Southeastern US markets. The company holds FCC Interconnected VoIP numbering authorization to directly obtain telephone numbers for its VoIP-based phone service.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.wowway.com",
+    "https://investor.wowway.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1061500000000",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=WOW&type=10-K&dateb=&owner=include&count=40"
+  ]
+}

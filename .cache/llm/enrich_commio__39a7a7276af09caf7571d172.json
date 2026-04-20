@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Commio's website (commio.io) is active as of 2025, offering CPaaS/trunking services. The company is well-known in the CPaaS space and has been referenced in industry publications and partner ecosystems through 2024-2025.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Commio (formerly thinQ) provides a cloud-based CPaaS platform offering SIP trunking, SMS/MMS messaging, and voice API services, enabling businesses and resellers to manage inbound/outbound communications with carrier-grade reliability. Their platform gives customers direct access to Tier 1 carrier routes with real-time analytics and number management tools.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://commio.io",
+    "https://www.linkedin.com/company/commio",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1042516220"
+  ]
+}

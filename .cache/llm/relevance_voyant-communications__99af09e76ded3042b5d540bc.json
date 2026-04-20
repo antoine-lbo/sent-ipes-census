@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "Voyant is a legacy enterprise voice/UCaaS provider (SIP trunking, hosted PBX, SD-WAN) with no messaging API product shape, making it adjacent infrastructure rather than a natural fit for Sent's unified messaging API or carrier-powered reseller motion."
+}

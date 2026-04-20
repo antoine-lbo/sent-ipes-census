@@ -15,5 +15,6 @@
   "attorneys": [
     "Matt W. Dean"
   ],
-  "filing_count": 8
+  "filing_count": 8,
+  "no_application_filing_found": false
 }

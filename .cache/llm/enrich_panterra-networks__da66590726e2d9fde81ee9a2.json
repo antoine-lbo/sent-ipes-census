@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "PanTerra Networks maintains an active website at panterranetworks.com with current product listings and blog posts in 2024-2025. The company's FCC docket shows a filing as recently as 2025-12-03, and the company is known in the UCaaS market with ongoing product branding around 'Streams' unified communications platform.",
+  "industry_segment": "UCaaS",
+  "product_summary": "PanTerra Networks offers a cloud-based unified communications platform called Streams, providing business phone, team messaging, video conferencing, and contact center capabilities as an integrated UCaaS solution. The company targets SMB and mid-market businesses with an all-in-one communications suite delivered via a multi-tenant cloud architecture.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.panterranetworks.com",
+    "https://www.linkedin.com/company/panterra-networks",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-418",
+    "https://www.g2.com/products/panterra-networks-streams/reviews"
+  ]
+}

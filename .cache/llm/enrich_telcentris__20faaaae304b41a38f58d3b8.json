@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "Telcentris operates the Voxox brand, a cloud communications platform. Their website voxox.com and LinkedIn presence show active operations as of 2024-2025, and the FCC docket shows a filing as recently as 2025-12-03 (though that specific order may be incidental). Voxox/Telcentris continues to market UCaaS and CPaaS services publicly.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Telcentris, operating under the Voxox brand, provides cloud communications services including CPaaS APIs, UCaaS, and wholesale VoIP solutions for businesses and developers. Their platform enables SMS, voice, and fax communications via APIs as well as hosted PBX and unified communications products.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.voxox.com",
+    "https://www.linkedin.com/company/voxox",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20-157"
+  ]
+}

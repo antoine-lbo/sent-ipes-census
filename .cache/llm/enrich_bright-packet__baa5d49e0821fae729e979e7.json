@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for Bright Packet, Inc. The FCC docket 18-299 was granted in 2019, but subsequent filings (2020, 2025) appear to be unrelated FCC proceedings (3.7-4.2 GHz earth station and BellSouth copper retirement notices) that were coincidentally associated with the same docket number rather than activity by Bright Packet itself. No concrete evidence of ongoing operations in 2025-2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Bright Packet, Inc. filed for FCC Interconnected VoIP numbering authorization under Section 52.15(g)(3), indicating it intended to provide or resell VoIP telephony services with direct access to telephone numbers. No further product details are publicly available.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/18-299"
+  ]
+}

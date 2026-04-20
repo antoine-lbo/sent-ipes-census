@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 25-128 shows active filings through 2025-09-29, with a public notice issued 2025-08-28 and supplemental filings in June 2025, confirming ongoing regulatory activity. Clear Rate Communications is a known Michigan-based telecom provider with an active web presence at clearrate.com.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Clear Rate Communications offers business voice, internet, and unified communications services including hosted VoIP, SIP trunking, and broadband solutions primarily targeting small and mid-sized businesses across the United States. The company operates as a facilities-based and resale provider seeking direct number assignment authority via FCC Interconnected VoIP authorization.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25-128",
+    "https://www.clearrate.com",
+    "https://www.linkedin.com/company/clear-rate-communications"
+  ]
+}

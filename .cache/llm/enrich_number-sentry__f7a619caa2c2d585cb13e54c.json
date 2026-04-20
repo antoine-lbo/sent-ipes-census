@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for Number Sentry, LLC. The FCC docket 22-22 shows an interconnected VoIP numbering authorization granted in 2022, and the latest filing dated 2025-12-03 appears to be an unrelated FCC order (3.7-4.2 GHz spectrum waiver) rather than a company-specific filing. Insufficient evidence to confirm active operations in 2025-2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Number Sentry, LLC is an interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), suggesting it offers VoIP-based communications services with direct access to telephone numbers. The company name implies a focus on number management, monitoring, or protection services within the VoIP ecosystem.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/22-22"
+  ]
+}
