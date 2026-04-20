@@ -1,0 +1,30 @@
+{
+  "name": "sent-ipes-census",
+  "version": "1.0.0",
+  "description": "FCC ECFS IPES 52.15(g) extraction + enrichment for Sent GTM",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "extract": "tsx --env-file=.env src/extract.ts",
+    "structure": "tsx --env-file=.env src/structure.ts",
+    "download": "tsx --env-file=.env src/download-docs.ts",
+    "enrich": "tsx --env-file=.env src/enrich.ts",
+    "report": "tsx --env-file=.env src/report.ts",
+    "all": "bash scripts/run-all.sh"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.71",
+    "@ai-sdk/gateway": "^3.0.104",
+    "@ai-sdk/google": "^3.0.64",
+    "ai": "^6.0.168",
+    "p-limit": "^7.3.0",
+    "undici": "^8.1.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  },
+  "packageManager": "pnpm@10.12.4"
+}

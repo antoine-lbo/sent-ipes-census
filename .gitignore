@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.local
+*.log
+.DS_Store
+dist/
+# data/, filings/, .cache/llm/ are intentionally committed — they ARE the deliverables
