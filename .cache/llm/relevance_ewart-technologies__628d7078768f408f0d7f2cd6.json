@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "reseller_target",
+  "sent_relevance_reasoning": "Ewart is a small VoIP/CPaaS startup with FCC numbering authority but minimal market presence, making it a plausible white-label reseller target that could leverage Sent's carrier-grade unified messaging API rather than build its own channel stack."
+}

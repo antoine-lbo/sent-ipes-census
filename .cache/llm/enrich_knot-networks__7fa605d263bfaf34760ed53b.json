@@ -1,0 +1,10 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC docket 26-76 shows an Interconnected VoIP Numbering Authorization application filed 2026-03-28 with supplements filed 2026-04-08, indicating active regulatory engagement in early 2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Knot Networks, LLC is an interconnected VoIP provider seeking direct access to telephone numbers via FCC Section 52.15(g)(3) authorization. The company appears to be an early-stage VoIP or cloud communications provider building out numbering capabilities.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/26-76"
+  ]
+}

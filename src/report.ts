@@ -53,9 +53,13 @@ async function main() {
 
   // ==== Deterministic sections ====
 
+  // GTM-facing filter: exclude flagged companies (no_application_filing_found) from
+  // outreach-ready tables. They stay in the skip list + methodology only.
+  const gtmReady = (c: any) => !c.no_application_filing_found;
+
   // Top 10 most recent active applicants
   const recent = companies
-    .filter(c => c.is_active !== false && c.application_status !== 'withdrawn' && c.application_status !== 'revoked')
+    .filter(c => gtmReady(c) && c.is_active !== false && c.application_status !== 'withdrawn' && c.application_status !== 'revoked')
     .sort((a, b) => (b.latest_filing_date ?? '').localeCompare(a.latest_filing_date ?? ''))
     .slice(0, 10);
   const recentTable = table(
@@ -74,7 +78,7 @@ async function main() {
 
   // Partnership candidates (top 10)
   const partners = companies
-    .filter(c => c.sent_relevance === 'partner_candidate' && c.is_active !== false)
+    .filter(c => gtmReady(c) && c.sent_relevance === 'partner_candidate' && c.is_active !== false)
     .sort((a, b) => (b.latest_filing_date ?? '').localeCompare(a.latest_filing_date ?? ''))
     .slice(0, 10);
   const partnerTable = table(
@@ -91,7 +95,7 @@ async function main() {
 
   // Direct competitors (top 10)
   const competitors = companies
-    .filter(c => c.sent_relevance === 'direct_competitor' && c.is_active !== false)
+    .filter(c => gtmReady(c) && c.sent_relevance === 'direct_competitor' && c.is_active !== false)
     .sort((a, b) => (b.latest_filing_date ?? '').localeCompare(a.latest_filing_date ?? ''))
     .slice(0, 10);
   const compTable = table(
@@ -105,9 +109,10 @@ async function main() {
     ]),
   );
 
-  // Attorney cluster map
+  // Attorney cluster map — only count GTM-ready companies (excludes the 7 flagged)
   const firmCount = new Map<string, EnrichedCompany[]>();
   for (const c of companies) {
+    if (!gtmReady(c)) continue;
     for (const lf of c.law_firms) {
       if (!firmCount.has(lf)) firmCount.set(lf, []);
       firmCount.get(lf)!.push(c);

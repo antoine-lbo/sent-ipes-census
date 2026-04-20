@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "A 2024-01-17 comment filing in FCC docket 19-189 indicates some continued engagement with the FCC process, but no public website, LinkedIn presence, press coverage, or other independent evidence of active commercial operations in 2025-2026 could be confirmed. The company name yields no recognizable branded product or industry mentions.",
+  "industry_segment": "CPaaS",
+  "product_summary": "The Voice Application Network LLC is an interconnected VoIP provider that obtained FCC numbering authorization, suggesting it offers voice application services or hosted VoIP solutions, likely enabling businesses to integrate voice capabilities into their workflows or applications.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/19-189"
+  ]
+}

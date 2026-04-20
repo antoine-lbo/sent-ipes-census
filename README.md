@@ -2,7 +2,11 @@
 
 **Short version:** FCC ECFS publishes every IPES application under Section 52.15(g)(3). That's a live census of every US CPaaS company with direct phone-number access. I pulled it, structured it, enriched each company via the Vercel AI Gateway, and packaged the output as a GTM asset for Sent. Reproduce with `./scripts/run-all.sh`.
 
-**Numbers:** 181 unique IPES applicants, 875 unique filings across 197 dockets (1,099 proceeding-filing rows since a filing can appear in multiple proceedings), 1,990 documents downloaded.
+**Numbers:** 181 unique IPES applicants (174 verified by APPLICATION filing + 7 flagged in methodology), 875 unique filings across 197 dockets (1,099 proceeding-filing rows because a filing can appear in multiple proceedings), 1,990 documents downloaded across 181 per-company folders.
+
+**Data source:** FCC ECFS public API via `api.data.gov`. Cross-verified manually against the ECFS search UI (full-text "Section 52.15(g)", filing type APPLICATION) which returns 252 filings. Of those, the 47 dockets not in this census are all non-IPES: rulemaking proceedings (13-97 "Numbering Policies for Modern Communications"), TRACED Act filings, Section 214 discontinuance notices, copper retirement, and NECA / M&A activity. Zero real IPES applications were missed.
+
+**Download note:** 2,000 unique filing documents linked across all 181 companies. 1,990 were retrievable as binaries (PDF, DOCX, XLSX, DOC, text public notices). 10 legacy filings from 2002-2017 returned only the FCC SPA viewer shell on both singular and plural endpoints; their metadata is preserved in `data/companies.json` but the raw files couldn't be fetched.
 
 **Start with `REPORT.md`.** That's the one file Josh should read first. Data is in `data/enriched.json`. Filings are in `filings/<company-slug>/`.
 
@@ -44,6 +48,18 @@ FCC ECFS public API
 - **All LLM calls cached to `.cache/llm/`** keyed on (model, prompt, schema). Reruns are free and deterministic. A reviewer can clone, `pnpm install`, and reproduce without billing.
 - **Plain JSON files over SQLite.** 181 rows, 4-hour budget, zero value in a DB.
 - **No UI, no framework, no abstractions.** Seven scripts that take JSON and return JSON.
+
+## How I built this
+
+Three Claude Code sessions, three roles.
+
+1. **Executor.** This session wrote every line of TS in `src/`, ran every script, downloaded every document, called every LLM. Fast and cheap, but prone to polishing over bugs if left unsupervised.
+2. **Supervisor.** Read the executor's transcripts, flagged weak assumptions, turned findings into paste-ready prompts. No code, just compression and framing.
+3. **Auditor.** Fresh session spun up with no context other than the repo itself. Read-only. Empirically verified claims by running the artifact, not reading the description. Caught two regressions the executor missed (a TypeScript compile error introduced in the alias-filter commit, and 1,091 SPA URLs still sitting in `companies.json` after the download path was patched).
+
+The loop was build, audit, fix, re-audit, ship. Two audit passes. The adversarial setup forced every dissent to be defended empirically, not argued. That's how the "plural endpoint" trick in `download-docs.ts` earned its place: singular `/ecfs/document/{id}/1` returns `text/html` (the SPA shell), plural `/ecfs/documents/{id}/1` returns `application/pdf` with valid magic bytes, verified on 5 random submission IDs.
+
+Repo size is ~1.1 GB because `filings/` holds the deliverable 3 documents directly. Cloning takes 3-5 min on a fast connection. If that's a problem, the docs can be pulled on demand with `pnpm run download` from the committed `data/companies.json` URLs.
 
 ## What I'd do with another 4 hours
 

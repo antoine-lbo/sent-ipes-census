@@ -1,0 +1,12 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC Interconnected VoIP Numbering Authorization application filed 2025-03-06, with supplements through 2025-09-29 and public notices issued as recently as 2025-09-29, confirming active regulatory engagement in 2025.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Clear Rate Communications is a Michigan-based provider of business telecommunications services including hosted VoIP, unified communications, internet, and managed network solutions primarily targeting small and mid-sized businesses. The company offers cloud-based phone systems and connectivity services under its own brand.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.clearrate.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/25-128",
+    "https://www.linkedin.com/company/clear-rate-communications"
+  ]
+}

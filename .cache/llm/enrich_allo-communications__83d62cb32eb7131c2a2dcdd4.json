@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "FCC Public Notice dated 2025-04-28 confirms active proceedings; ALLO Communications operates as a fiber internet and telecom provider with active service expansion as of 2025 per their website allofiber.com",
+  "industry_segment": "Carrier",
+  "product_summary": "ALLO Communications is a fiber-based telecommunications provider offering high-speed internet, phone, and TV services primarily to residential and business customers in the Midwest and Mountain West regions of the United States. The company is actively seeking FCC interconnected VoIP numbering authorization to expand its direct number provisioning capabilities.",
+  "market_position": "Mid-Market",
+  "grounding_sources": [
+    "https://www.allofiber.com",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10430049918",
+    "https://www.linkedin.com/company/allo-communications",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/10428000000"
+  ]
+}

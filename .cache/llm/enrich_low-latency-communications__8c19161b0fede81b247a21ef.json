@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found confirming Low Latency Communications, LLC is actively operating in 2025-2026. The FCC docket shows a 2020 VoIP numbering authorization application (granted ~2021), but subsequent filings in 2025 (BellSouth copper retirement notice, 3.7-4.2 GHz earth station waiver) appear unrelated to this company and likely co-mingled in the docket. No company website, LinkedIn presence, or industry mentions could be confirmed.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Low Latency Communications, LLC is an interconnected VoIP provider that obtained FCC numbering authorization to offer voice-over-IP services. Based on the company name and filing type, it likely provides low-latency VoIP or hosted communications services, though specific product details are not publicly documented.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/1112162773",
+    "https://www.fcc.gov/ecfs/proceedings/20-391"
+  ]
+}

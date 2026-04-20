@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import { resolveDocUrl } from './download-docs.ts';
 
 /**
  * Group raw filings into a primary company record per IPES applicant.
@@ -115,15 +116,21 @@ async function main() {
     const ALIAS_TYPES = new Set(['APPLICATION', 'AMENDMENT', 'SUPPLEMENT', 'WITHDRAWAL']);
     const NOISE_RX = /(bureau|fcc|wireline|consumer\s+and\s+governmental|department\s+of\s+justice|public\s+notice|^order$|^petition$|^reply\s+|^comments?\s+(of|on)|^letter\s+from)/i;
     const STOPWORDS = new Set(['the', 'and', 'for', 'inc', 'llc', 'corp', 'ltd', 'pllc', 'llp', 'co', 'company']);
-    const applicantWords = new Set(applicant.toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !STOPWORDS.has(w)));
+    const applicantWords = new Set(applicant.toLowerCase().split(/[^a-z0-9]+/).filter((w: string) => w.length >= 4 && !STOPWORDS.has(w)));
     const sharesApplicantWord = (name: string) => {
-      const words = name.toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !STOPWORDS.has(w));
-      return words.some(w => applicantWords.has(w));
+      const words = name.toLowerCase().split(/[^a-z0-9]+/).filter((w: string) => w.length >= 4 && !STOPWORDS.has(w));
+      return words.some((w: string) => applicantWords.has(w));
+    };
+    // Reject person-name patterns (First Last, ALL CAPS owner names)
+    const looksLikePersonName = (name: string) => {
+      const parts = name.trim().split(/\s+/);
+      if (parts.length < 2 || parts.length > 4) return false;
+      return parts.every(p => /^[A-Z][a-z]+$/.test(p) || /^[A-Z]+$/.test(p));
     };
     c.aliases.add(applicant);
     if (ALIAS_TYPES.has(f.submission_type) && f.filer_name && f.filer_name !== applicant) {
       const cand = f.filer_name.trim();
-      if (cand.length >= 2 && cand.length <= 80 && !NOISE_RX.test(cand) && sharesApplicantWord(cand)) {
+      if (cand.length >= 2 && cand.length <= 80 && !NOISE_RX.test(cand) && !looksLikePersonName(cand) && sharesApplicantWord(cand)) {
         c.aliases.add(cand);
       }
     }
@@ -135,9 +142,20 @@ async function main() {
       if (lf) c.law_firms.add(normalizeLawFirm(lf));
     }
     for (const doc of f.documents ?? []) {
-      if (doc.src) c.primary_document_urls.add(doc.src);
+      // Transform SPA wrapper URLs to binary URLs so clicking these returns a real doc,
+      // same fix as downloads. See resolveDocUrl() docstring.
+      if (doc.src) c.primary_document_urls.add(resolveDocUrl(doc.src));
     }
-    c.filings.push(f);
+    // Also normalize URLs inside the per-filing documents array so downstream
+    // consumers of companies.json get binary URLs too.
+    const normalizedFiling = {
+      ...f,
+      documents: (f.documents ?? []).map((doc: any) => ({
+        ...doc,
+        src: doc.src ? resolveDocUrl(doc.src) : doc.src,
+      })),
+    };
+    c.filings.push(normalizedFiling);
   }
 
   // Build company records

@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No evidence found of Invoxio, Inc. operating in 2025-2026. FCC filings are limited to 2017, and no known branded product, website, LinkedIn presence, or industry mentions could be confirmed beyond that period. The company may have been an early-stage VoIP startup that did not scale or rebranded.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Invoxio, Inc. filed for FCC Interconnected VoIP numbering authorization in 2017, indicating it was building or operating a VoIP communications platform requiring direct number access. The company appears to have been developing CPaaS or hosted VoIP services leveraging direct inward dialing capabilities.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/17-217"
+  ]
+}

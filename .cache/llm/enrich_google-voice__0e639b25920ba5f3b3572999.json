@@ -1,0 +1,13 @@
+{
+  "is_active": true,
+  "activity_signal": "Google Voice remains an active product offered by Google LLC in 2025, available at voice.google.com for consumers and as part of Google Workspace for business users. Google is a publicly traded company (Alphabet Inc.) with ongoing product development and broad market presence.",
+  "industry_segment": "UCaaS",
+  "product_summary": "Google Voice is a cloud-based telephony service offering VoIP calling, SMS, and voicemail for consumers and businesses, with deeper integration into Google Workspace for enterprise and SMB customers. It provides virtual phone numbers, call forwarding, and unified communications features accessible via web and mobile apps.",
+  "market_position": "Enterprise",
+  "grounding_sources": [
+    "https://voice.google.com",
+    "https://workspace.google.com/products/voice/",
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200307",
+    "https://abc.xyz/"
+  ]
+}

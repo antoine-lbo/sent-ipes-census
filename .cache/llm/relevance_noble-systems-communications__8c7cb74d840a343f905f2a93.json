@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "partner_candidate",
+  "sent_relevance_reasoning": "Noble's contact center platform sends high-volume omnichannel messages (reminders, notifications, outreach) and could embed Sent's unified API to power SMS/WhatsApp/RCS/iMessage more cheaply than their current CPaaS stack, leveraging Sent's carrier interconnects."
+}

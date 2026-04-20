@@ -1,0 +1,10 @@
+{
+  "is_active": null,
+  "activity_signal": "No evidence found of Mix Networks, Inc. operating in 2025-2026. FCC filings are from 2016-2017 and the company has no identifiable web presence, LinkedIn profile, or recent industry mentions discoverable. Last FCC activity was a comment filed 2017-11-28. Insufficient evidence to confirm ongoing operations.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Mix Networks, Inc. is an interconnected VoIP provider that obtained FCC numbering authorization under Section 52.15(g)(3), enabling direct access to telephone numbers for VoIP services. The company appears to have been an early-stage VoIP/CPaaS operator with limited public footprint.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-108"
+  ]
+}

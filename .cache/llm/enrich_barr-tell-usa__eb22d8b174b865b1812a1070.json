@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "FCC docket 16-252 was withdrawn in April 2020, and a new application was filed in December 2022 with supplements through June 2023, indicating continued regulatory pursuit. However, no public website, LinkedIn presence, or independent industry mention for 'Barr Tell USA, Inc.' could be confirmed to verify active commercial operations in 2025-2026. The most recent FCC filing is from June 2023, which is suggestive but not conclusive of current activity.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Barr Tell USA, Inc. is an interconnected VoIP provider seeking FCC numbering authorization under Section 52.15(g)(3), indicating it offers or intends to offer VoIP-based communications services with direct access to telephone numbers. The company appears to be in the process of establishing regulatory standing to operate as a VoIP numbering authority in the U.S. market.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/16-252",
+    "https://www.fcc.gov/ecfs/proceedings/16-252"
+  ]
+}

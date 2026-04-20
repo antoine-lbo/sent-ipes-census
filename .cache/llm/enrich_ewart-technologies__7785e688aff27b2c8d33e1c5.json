@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent web presence, LinkedIn profile, or industry mentions found for Ewart Technologies, Inc. The 2025 filings in docket 20-314 (BellSouth copper retirement notice and a 3.7-4.2 GHz earth station waiver order) appear to be unrelated proceedings that coincidentally share the same docket number rather than filings by Ewart Technologies itself. The FCC VoIP numbering authorization was granted circa 2021, but there is no corroborating evidence of ongoing operations in 2025-2026.",
+  "industry_segment": "CPaaS",
+  "product_summary": "Ewart Technologies, Inc. filed for FCC Interconnected VoIP numbering authorization, indicating it provides or planned to provide VoIP-based communications services with direct access to telephone numbers. The company appears to be a small or startup-stage VoIP/CPaaS provider with limited public market presence.",
+  "market_position": "Startup",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200917",
+    "https://www.fcc.gov/ecfs/proceedings/20-314"
+  ]
+}

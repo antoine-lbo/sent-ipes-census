@@ -1,0 +1,11 @@
+{
+  "is_active": null,
+  "activity_signal": "No independent evidence found of TNC Communications, Inc. operating in 2025-2026. The 2025 filings in the docket (May 2025 copper retirement notice and December 2025 order) appear to be unrelated BellSouth and spectrum proceedings that landed in the same docket, not TNC-specific activity. No company website, LinkedIn profile, or industry mentions found to confirm ongoing operations.",
+  "industry_segment": "UCaaS",
+  "product_summary": "TNC Communications, Inc. is an interconnected VoIP provider that obtained FCC numbering authorization to directly access telephone numbers for its VoIP services. The company appears to offer voice communications services, likely targeting small to mid-sized customers.",
+  "market_position": "SMB",
+  "grounding_sources": [
+    "https://www.fcc.gov/ecfs/search/search-filings/filing/20200709",
+    "https://www.fcc.gov/ecfs/proceedings/20-231"
+  ]
+}

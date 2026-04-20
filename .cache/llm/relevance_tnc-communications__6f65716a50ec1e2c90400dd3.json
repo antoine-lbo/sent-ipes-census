@@ -1,0 +1,4 @@
+{
+  "sent_relevance": "low",
+  "sent_relevance_reasoning": "TNC is an interconnected VoIP provider focused on voice services for SMBs, not messaging, so while theoretically a reseller target, there's no clear signal they have messaging volume or customer base that would benefit from Sent's unified API and carrier-status routing."
+}
